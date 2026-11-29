@@ -1,0 +1,19 @@
+region,variable,date,value,n_images,n_pixels
+Alpine wet meadows,NDVI,2017-01-01,0.3995,97,36622
+Alpine wet meadows,NDVI,2018-01-01,0.4446,122,36622
+Alpine wet meadows,NDVI,2019-01-01,0.4292,122,36622
+Alpine wet meadows,NDVI,2020-01-01,0.4191,122,36622
+Alpine wet meadows,NDVI,2021-01-01,0.4427,123,36622
+Alpine wet meadows,NDVI,2022-01-01,0.4122,123,36622
+Alpine wet meadows,NDVI,2023-01-01,0.4452,123,36622
+Alpine wet meadows,NDVI,2024-01-01,0.4265,124,36622
+Alpine wet meadows,NDVI,2025-01-01,0.4605,181,36622
+Alpine wet meadows,LSWI,2017-01-01,0.0732,97,36622
+Alpine wet meadows,LSWI,2018-01-01,0.1855,122,36622
+Alpine wet meadows,LSWI,2019-01-01,0.1159,122,36622
+Alpine wet meadows,LSWI,2020-01-01,0.1124,122,36622
+Alpine wet meadows,LSWI,2021-01-01,0.1183,123,36622
+Alpine wet meadows,LSWI,2022-01-01,0.1034,123,36622
+Alpine wet meadows,LSWI,2023-01-01,0.1289,123,36622
+Alpine wet meadows,LSWI,2024-01-01,0.1264,124,36622
+Alpine wet meadows,LSWI,2025-01-01,0.1156,181,36622

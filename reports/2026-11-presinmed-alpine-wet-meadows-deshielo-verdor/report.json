@@ -1,0 +1,500 @@
+{
+ "schema": 1,
+ "id": "2026-11-presinmed-alpine-wet-meadows-deshielo-verdor",
+ "title": "Does an earlier snowmelt make the alpine wet meadows of Sierra Nevada greener or browner?",
+ "question": null,
+ "summary": "Browner and drier. From 1985 to 2025, the earlier the snow melted from the alpine wet meadows, the less green and the less moist they were in July-September (Pearson r of the melt-out day = 0.58 with greenness, NDVI, and 0.55 with moisture, LSWI): they behave as water-limited meadows, not temperature-limited ones. Summer rain partly makes up for it.",
+ "answer": "On average over 1985-2025 (Landsat), the snow melted from the alpine wet meadows on day 139 (19 May). The\nearliest melts were on day 67 (8 March) in 1995 and day 78 (19 March) in 2023, and the latest at the end of June\n(day 182) in 2004. It now melts earlier: on 27 May on average in 1985-1994 and on 6 May in 2016-2025, 6.1 days\nearlier per decade, although the trend falls just short of significance (Mann-Kendall p = 0.06; Sen's line from\n31 May in 1985 to 7 May in 2025).\n\nYears with an earlier snowmelt were followed by browner, drier summers. The correlation between the melt-out day\nand the July-September mean of the alpine wet meadows is Pearson r = +0.58 for greenness (NDVI) and +0.55 for\nmoisture (LSWI); 40 summers, p < 0.001. The early melts of 1995 (day 67), 2008 (108) and 2005 (112) were\nfollowed by three of the four driest summers of the 40 (LSWI 0.03 to 0.04; NDVI 0.28 to 0.29). The late melts of\n2004 (day 182), 2013 and 2018 (172), 1996 (169) and 2010 (167) were followed by moist summers (LSWI 0.13 to 0.18,\nhighest in 2010); only the late melt of 1985 (day 177, from seven images) was followed by a dry summer.\n\nThis is how water-limited meadows respond. An earlier snowmelt lengthens their growing season, but it also takes\naway the meltwater sooner, just as the summer drought begins. Temperature-limited meadows, such as many\ngrasslands in the Alps, respond the other way: an earlier snowmelt gives them more growth (Choler, 2015,\nhttps://doi.org/10.5194/bg-12-3885-2015).\n\nSummer rain matters too. Together, in a linear model, the melt-out day and May-August precipitation (mostly rain;\nERA5-Land) explain half of the year-to-year variation in NDVI and 39 % of that in LSWI. The melt-out day has a\nslightly larger effect than rain on NDVI (standardised coefficients +0.51 and +0.42) and almost twice as large an\neffect on LSWI (+0.51 and +0.29). The clearest case is 2023: the second-earliest snowmelt of the 40 years, yet a\nsummer of normal greenness and moisture after the wettest May-August of the series (306 mm, compared with a\nmedian of 121 mm). Excluding 2023, r rises to 0.64 with NDVI and 0.62 with LSWI.",
+ "method": "Data: MonitorEO's snow melt-out day (SMOD), computed from the Landsat 5, 7 (until May 2003), 8 and 9 snow maps\n(Collection 2, 30 m; with the terrain-shadow rule) for 1 January to 31 August of each year, 1985-2025. In each\npixel it is the date of the first clear snow-free image after the last snowy one; the values are averaged over\nthe alpine wet meadows. The same was computed with Sentinel-2 (20 m, 2017-2025) as a check. Greenness (NDVI) and\nmoisture (LSWI, also called NDMI) for July to September of each year, from Landsat and Sentinel-2 (2012 has no\nLandsat images). May-August precipitation (mostly rain): ERA5-Land (about 11 km), averaged over the high\nmountains above 2000 m. Study area: the patches of 0.1 ha or more in the alpine wet meadow map of the Espacio\nNatural Sierra Nevada above 2000 m (B. P. Cazorla, October 2026, unpublished; 873 of its 1,006 ha), taken\ntogether and in three bands of mean patch elevation (Copernicus DEM): 2000-2400 m (182 ha), 2400-2700 m (485 ha)\nand above 2700 m (207 ha). MODIS is not used: its 500 m pixels are much larger than the alpine wet meadows.\nPython, monitoreo.services: time_series and download_image; about three hours of computation in Google Earth\nEngine.\n\nYear-to-year correlations (Pearson r) use anomalies: the value of each year minus the mean of its Landsat era\n(1985-2011, Landsat 5 and 7; 2013-2025, Landsat 8 and 9), because Landsat 8 gives higher NDVI and LSWI than\nLandsat 5 and 7 (see the 40-year greenness report); with the raw values, r = 0.36 with NDVI and 0.48 with LSWI.\nModel of melt-out day and rain: a linear regression of the same anomalies, with each variable standardised.\nTrend of the melt-out day: Mann-Kendall test and Sen's slope. Map: mean melt-out day of 2017-2025 in each 20 m\npixel (Sentinel-2), computed in 39 blocks of 4 × 4 km around the alpine wet meadows (download_image) and clipped\nto the pixels the meadows touch, because Earth Engine ran out of memory with their 2,315 patches as the region.",
+ "sections": [
+  {
+   "title": "By elevation",
+   "text": "The answer is the same at every elevation. The snow melts from the alpine wet meadows below 2400 m on day 114 on average (24 April), from those between 2400 and 2700 m on day 138 and from those above 2700 m on day 162 (11 June). In all three bands an earlier snowmelt goes with a browner summer (r = 0.53, 0.52 and 0.51 with NDVI) and a drier one (r = 0.47, 0.45 and 0.64 with LSWI), so even the highest meadows, with the shortest snow-free season, are limited more by water than by temperature. In the map of all the alpine wet meadows (Sentinel-2, 2017-2025), the median pixel becomes free of snow on 27 April (day 117), and snowmelt comes 8.8 days later for every 100 m of elevation: day 96 (6 April) below 2400 m, 116 between 2400 and 2700 m, 139 between 2700 and 3000 m and 154 (3 June) above 3000 m. That is earlier than the Landsat mean (day 139, 19 May) because the snow has melted earlier in the last decade (6 May on average in 2016-2025) and because Landsat, with one image every 8 to 16 days, detects the melt about a week later than Sentinel-2 (see Robustness checks)."
+  },
+  {
+   "title": "Robustness checks",
+   "text": "Landsat revisits each site every 16 days (every 8 in 1999-2003 and since 2022), so its melt-out day can be up to two weeks late, and later still with clouds. Sentinel-2, with an image every 2 to 5 days, provides a check: from 2017 to 2025 the Landsat melt-out day tracks the Sentinel-2 one from year to year (r = 0.77; 0.91 above 2700 m) and comes 7 days later on average, ranging from 27 days earlier (2020) to 30 days later (2021). Errors like these weaken correlations rather than strengthen them. The relationship holds without the five years with fewer than eight Landsat images from January to August (1985, 2006, 2008, 2011 and 2013: r = 0.59 with NDVI and 0.61 with LSWI), within Landsat 5 and 7 alone (1985-2011: r = 0.63 and 0.59), and when any single year is left out (r no lower than 0.53 and 0.51, the minimum when 1995 is left out). With Landsat 8 and 9 alone (2013-2025) it is weaker and not significant (r = 0.44 and 0.48; 13 summers, including 2023). Snow missed by the quality bands in July, in years of late melt, would raise the LSWI of those summers; using only August and September, when the snow has left every alpine wet meadow, the relationship is about the same (r = 0.57 and 0.52). Sentinel-2 alone, with its nine summers, gives the same sign (r = 0.36 with NDVI and 0.41 with LSWI), but the correlations are not significant because of 2023; without 2023, r = 0.69 and 0.78."
+  },
+  {
+   "title": "Compared with snow cover frequency",
+   "text": "The share of the October-July period under snow (snow cover frequency from Landsat; see the snow cover report) is only weakly related to moisture in the following summer (r = 0.11, p = 0.49, 1985-2025; 0.19 on the anomalies within each Landsat era). The melt-out day is: what matters for the meadows in summer is when the snow disappears rather than how much of the season it covers."
+  },
+  {
+   "title": "Why it matters for PRESINMED",
+   "text": "PRESINMED expects less snow and more drought to dry out the alpine wet meadows. This report shows the mechanism: in Sierra Nevada these meadows are water-limited, so a spring in which the snow melts early tends to bring a browner, drier summer unless it rains. Snowmelt is coming earlier (by three weeks between 1985-1994 and 2016-2025, although the trend falls just short of significance) and snow cover is becoming less frequent (−3.7 percentage points per decade since 1984). The yearly melt-out day is therefore a candidate essential variable for monitoring the meadows, and those whose moisture depends least on it (fed by springs or groundwater) are the refuges to look for in the field."
+  },
+  {
+   "title": "Caveats",
+   "text": "These are correlations between years, not an experiment: other factors that vary with snowmelt (spring temperature, rain) may contribute, and the model with rain accounts for only the most obvious one. The Landsat melt-out day is uncertain by up to two weeks, and the trend may partly reflect the more frequent Landsat revisits since 2022 (with two satellites), which bring forward the date of the first snow-free image. LSWI measures the water in vegetation and at the soil surface, not deeper soil moisture, and it has not been calibrated in the field. The ERA5-Land precipitation is for cells about 11 km wide. The melt-out day is counted from 1 January: an alpine wet meadow with no snow after January gets an early day. In the map, a 20 m pixel at the edge of a small alpine wet meadow also includes the surrounding land."
+  },
+  {
+   "title": "Photo",
+   "text": "The image of this report in the catalogue is a crop of “Agua y nieve en los borreguiles”, by Granadaruralsur (Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Agua_y_nieve_en_los_borreguiles.jpg), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); the crop is shared under the same licence."
+  }
+ ],
+ "region": {
+  "name": "Sierra Nevada",
+  "full_name": "Alpine wet meadows of the Espacio Natural Sierra Nevada (above 2000 m)",
+  "area_km2": 8.7,
+  "bounds": [
+   -3.475494,
+   36.977848,
+   -2.842026,
+   37.194958
+  ]
+ },
+ "variables": [
+  {
+   "variable": "SMOD",
+   "sensor": "Landsat",
+   "name": "Snow melt-out day",
+   "unit": "day of year"
+  },
+  {
+   "variable": "SMOD",
+   "sensor": "Sentinel-2",
+   "name": "Snow melt-out day",
+   "unit": "day of year"
+  }
+ ],
+ "analyses": [
+  {
+   "id": "series",
+   "name": "Time series"
+  },
+  {
+   "id": "map",
+   "name": "Map"
+  }
+ ],
+ "periods": [
+  [
+   "1985-01-01",
+   "2025-08-31"
+  ],
+  [
+   "2017-01-01",
+   "2025-08-31"
+  ]
+ ],
+ "years": [
+  1985,
+  2025
+ ],
+ "published": "2026-11-29",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "PRESINMED, Sierra Nevada, November 2026",
+ "keywords": [
+  "PRESINMED",
+  "alpine wet meadows",
+  "snowmelt",
+  "melt-out day",
+  "SMOD",
+  "NDVI",
+  "LSWI",
+  "Landsat",
+  "Sentinel-2",
+  "water limitation"
+ ],
+ "tags": [
+  "PRESINMED",
+  "Alpine wet meadows",
+  "Snow",
+  "Greenness",
+  "Moisture"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Melt-out day of the alpine wet meadows, 1985-2025 (Landsat)",
+   "caption": "Day of the year on which the snow melts (1 = 1 January), averaged over the alpine wet meadows, with Sen's line through the 40 values (2012 has no images).",
+   "tool": "time_series",
+   "csv": "data/d_smod_landsat.csv",
+   "png": "files/d_smod_landsat.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "regiones/borreguiles_01ha.geojson",
+      "name_field": "name"
+     },
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "melt",
+     "scale": 30
+    },
+    "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"SMOD\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-08-31\", step=\"annual\", metric=\"melt\", scale=30)"
+   },
+   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15,
+    17,
+    18
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    }
+   ],
+   "sen": [
+    {
+     "region": "Alpine wet meadows (patches of 0.1 ha or more)",
+     "trend": null,
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "period": "1985-2025",
+     "origin": 1985,
+     "from": 1985,
+     "to": 2025,
+     "slope": -0.6085980989777937,
+     "intercept": 151.20598189722853,
+     "p_value": 0.05909746039064206,
+     "significant": false
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "series_two",
+   "title": "Melt-out day and greenness (NDVI) of the following summer, 1985-2025",
+   "caption": "Melt-out day on the left axis; mean July-September NDVI on the right (Landsat; from 2013, Landsat 8 and 9 give higher values; see the 40-year greenness report).",
+   "tool": null,
+   "csv": "data/d_smod_ndvi_landsat.csv",
+   "png": null,
+   "unit": "",
+   "step": "annual",
+   "call": null,
+   "ylabel": "Melt-out day, day of year",
+   "variables": [
+    "Melt-out day",
+    "July-September NDVI"
+   ],
+   "other_ylabel": "NDVI",
+   "references": [
+    18
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "chart",
+   "chart": "series_two",
+   "title": "Melt-out day and moisture (LSWI) of the following summer, 1985-2025",
+   "caption": "Melt-out day on the left axis; mean July-September LSWI on the right (Landsat; from 2013, Landsat 8 and 9 give slightly higher values).",
+   "tool": null,
+   "csv": "data/d_smod_lswi_landsat.csv",
+   "png": null,
+   "unit": "",
+   "step": "annual",
+   "call": null,
+   "ylabel": "Melt-out day, day of year",
+   "variables": [
+    "Melt-out day",
+    "July-September LSWI"
+   ],
+   "other_ylabel": "LSWI",
+   "references": [
+    18
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Melt-out day of the alpine wet meadows by elevation band and its correlation with summer greenness and moisture, 1985-2025",
+   "caption": "Mean melt-out day of each elevation band (Landsat 1985-2025, Sentinel-2 2017-2025) and its Pearson correlation with July-September Landsat NDVI and LSWI (39 or 40 summers; anomalies within each Landsat era).",
+   "tool": null,
+   "csv": "data/d_tabla_altitud.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    18
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "map",
+   "title": "Mean melt-out day of the alpine wet meadows, 2017-2025 (Sentinel-2)",
+   "caption": "Day of the year on which each 20 m pixel becomes free of snow, averaged over the nine years, in all the alpine wet meadows: light colours, early melt; dark blue, late melt. The map opens where the meadows are densest (around the Veleta and the headwaters of the Dílar); the ⤢ button shows them all.",
+   "tool": "download_image",
+   "cog": "maps/d_smod_mapa_humedales.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "value",
+     "label": "Snow melt-out day",
+     "unit": "day of year",
+     "legend": {
+      "type": "continuous",
+      "min": 71.33333587646484,
+      "max": 163.88888549804688,
+      "palette": [
+       "#ffffd9",
+       "#edf8b1",
+       "#c7e9b4",
+       "#7fcdbb",
+       "#41b6c4",
+       "#1d91c0",
+       "#225ea8",
+       "#253494",
+       "#081d58"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the file"
+     },
+     "stats": {
+      "min": 8.333333015441895,
+      "max": 196.6666717529297,
+      "p_low": 71.33333587646484,
+      "p_high": 163.88888549804688,
+      "mean": 116.53133956412277,
+      "count": 42753
+     }
+    }
+   ],
+   "band": "value",
+   "significance": null,
+   "images": 1457,
+   "call": {
+    "tool": "download_image",
+    "args": {
+     "region": {
+      "file": "regiones/bloques_4km.geojson",
+      "name_field": "name"
+     },
+     "variable": "SMOD",
+     "sensor": "Sentinel-2",
+     "start": "2017-01-01",
+     "end": "2025-08-31",
+     "metric": "melt",
+     "tile": 256,
+     "workers": 6
+    },
+    "python": "mo.download_image(region={\"file\": \"regiones/bloques_4km.geojson\", \"name_field\": \"name\"}, variable=\"SMOD\", sensor=\"Sentinel-2\", start=\"2017-01-01\", end=\"2025-08-31\", metric=\"melt\", tile=256, workers=6)"
+   },
+   "crs": "EPSG:32630",
+   "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    457800.0,
+    4092520.0,
+    514020.0,
+    4116500.0
+   ],
+   "bounds": [
+    -3.475494,
+    36.977848,
+    -2.842026,
+    37.194958
+   ],
+   "size": [
+    2811,
+    1199
+   ],
+   "resolution": 20.0,
+   "basemap": "pnoa",
+   "view": [
+    -3.4391,
+    37.0266,
+    -3.3494,
+    37.0629
+   ],
+   "references": [
+    1,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "data/d_smod_landsat.csv",
+   "title": "Table (CSV): Melt-out day of the alpine wet meadows, 1985-2025 (Landsat)",
+   "type": "CSV",
+   "bytes": 5117
+  },
+  {
+   "path": "files/d_smod_landsat.png",
+   "title": "Chart (PNG): Melt-out day of the alpine wet meadows, 1985-2025 (Landsat)",
+   "type": "PNG",
+   "bytes": 118597
+  },
+  {
+   "path": "data/d_smod_ndvi_landsat.csv",
+   "title": "Table (CSV): Melt-out day and greenness (NDVI) of the following summer, 1985-2025",
+   "type": "CSV",
+   "bytes": 4455
+  },
+  {
+   "path": "data/d_smod_lswi_landsat.csv",
+   "title": "Table (CSV): Melt-out day and moisture (LSWI) of the following summer, 1985-2025",
+   "type": "CSV",
+   "bytes": 4458
+  },
+  {
+   "path": "data/d_tabla_altitud.csv",
+   "title": "Table (CSV): Melt-out day of the alpine wet meadows by elevation band and its correlation with summer greenness and moisture, 1985-2025",
+   "type": "CSV",
+   "bytes": 349
+  },
+  {
+   "path": "maps/d_smod_mapa_humedales.tif",
+   "title": "Map (GeoTIFF): Mean melt-out day of the alpine wet meadows, 2017-2025 (Sentinel-2)",
+   "type": "GeoTIFF",
+   "bytes": 456175
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Barrou Dumont, Z., Gascoin, S., Inglada, J., Dietz, A., Köhler, J., Lafaysse, M., Monteiro, D., Carmagnola, C., Bayle, A., Dedieu, J.-P., Hagolle, O., & Choler, P. (2025). Trends in the annual snow melt-out day over the French Alps and Pyrenees from 38 years of high-resolution satellite data (1986–2023). The Cryosphere, 19(7), 2407–2429.",
+   "doi": "10.5194/tc-19-2407-2025",
+   "url": "https://doi.org/10.5194/tc-19-2407-2025"
+  },
+  {
+   "citation": "Chander, G., Markham, B. L., & Helder, D. L. (2009). Summary of current radiometric calibration coefficients for Landsat MSS, TM, ETM+, and EO-1 ALI sensors. Remote Sensing of Environment, 113(5), 893–903.",
+   "doi": "10.1016/j.rse.2009.01.007",
+   "url": "https://doi.org/10.1016/j.rse.2009.01.007"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1982). Landsat 4-5 Thematic Mapper Level-1, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P918ROHC",
+   "url": "https://doi.org/10.5066/P918ROHC"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-1, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9TU80IG",
+   "url": "https://doi.org/10.5066/P9TU80IG"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9C7I13B",
+   "url": "https://doi.org/10.5066/P9C7I13B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-1, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P975CC9B",
+   "url": "https://doi.org/10.5066/P975CC9B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-1C TOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-742ikth",
+   "url": "https://doi.org/10.5270/S2_-742ikth"
+  },
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "Farr, T. G., Rosen, P. A., Caro, E., Crippen, R., Duren, R., Hensley, S., Kobrick, M., Paller, M., Rodriguez, E., Roth, L., Seal, D., Shaffer, S., Shimada, J., Umland, J., Werner, M., Oskin, M., Burbank, D., & Alsdorf, D. (2007). The Shuttle Radar Topography Mission. Reviews of Geophysics, 45(2), RG2004.",
+   "doi": "10.1029/2005RG000183",
+   "url": "https://doi.org/10.1029/2005RG000183"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gascoin, S., Grizonnet, M., Bouchet, M., Salgues, G., & Hagolle, O. (2019). Theia Snow collection: high-resolution operational snow cover maps from Sentinel-2 and Landsat-8 data. Earth System Science Data, 11(2), 493–514.",
+   "doi": "10.5194/essd-11-493-2019",
+   "url": "https://doi.org/10.5194/essd-11-493-2019"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hall, D. K., Riggs, G. A., & Salomonson, V. V. (1995). Development of methods for mapping global snow cover using moderate resolution imaging spectroradiometer data. Remote Sensing of Environment, 54(2), 127–140.",
+   "doi": "10.1016/0034-4257(95)00137-P",
+   "url": "https://doi.org/10.1016/0034-4257(95)00137-P"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "NASA JPL (2013). NASA Shuttle Radar Topography Mission Global 1 arc second [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MEaSUREs/SRTM/SRTMGL1.003",
+   "url": "https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "Landsat Collection 2 Level-1 data courtesy of the U.S. Geological Survey",
+  "Contains modified Copernicus Sentinel data 2017-2025",
+  "PNOA orthophoto CC BY 4.0 scne.es (Instituto Geográfico Nacional, Spain)"
+ ]
+}

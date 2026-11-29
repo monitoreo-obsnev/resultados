@@ -1,0 +1,394 @@
+{
+ "schema": 1,
+ "id": "2026-11-presinmed-sierra-nevada-clima",
+ "title": "Are the high mountains of Sierra Nevada getting warmer and drier?",
+ "question": null,
+ "summary": "Warmer, yes; drier, only in part. Since 1951 the air has warmed by 0.29 °C per decade (about 2.2 °C in 75 years), with a significant trend in 11 of the 12 months. Precipitation shows no significant trend, but the climatic water deficit has grown by 18 mm per decade since 1958.",
+ "answer": "Mean air temperature over the high mountains of Sierra Nevada (above 2000 m) has risen by 0.29 °C per decade\nsince 1951 (Mann-Kendall p < 0.001; Sen's line from 8.5 °C in 1951 to 10.7 °C in 2025). The 2011-2025 mean is\n10.7 °C, compared with 8.8 °C in 1951-1980, and 2022 was the warmest year (11.8 °C). Every month has warmed,\nsignificantly in all but September and most strongly in June (+0.44 °C per decade), October (+0.43 °C) and July\n(+0.39 °C). This warming at both ends of the summer suggests that the summer drought now starts earlier and ends\nlater.\n\nAnnual precipitation varies widely from year to year (341 mm in 2005, 1,030 mm in 1996) and has fallen by about\n10 mm per decade, but this trend is not significant (p = 0.18). With higher temperatures and no increase in\nprecipitation, the climatic water deficit from TerraClimate (the evaporative demand not met by precipitation) has\ngrown by 18 mm per decade from 1958 to 2024 (p < 0.001): its mean rose from 429 mm a year in 1958-1987 to 515 mm\na year in 2010-2024, with a peak of 640 mm in 2022.",
+ "method": "Data: monthly mean air temperature and precipitation from ERA5-Land (0.1°, about 11 km), 1951-2025, and the\nmonthly climatic water deficit from TerraClimate (about 4.6 km), 1958-2024. Region: the Espacio Natural Sierra\nNevada above 2000 m (551 km²; REDIAM boundaries, Copernicus DEM). Python, monitoreo.services: trend_table and\ntime_series; about 10 minutes of computation in Google Earth Engine.\n\nAnnual and monthly values are averaged over the region; each annual value is the mean of the 12 monthly values\n(their sum for precipitation and deficit). Trends: Mann-Kendall test (significant if p < 0.05) and Sen's slope.",
+ "sections": [
+  {
+   "title": "Why it matters for PRESINMED",
+   "text": "The guiding hypothesis of PRESINMED is that warming and, above all, less water and less snow will shrink alpine wet meadows and snowbeds. These series are the climate side of that hypothesis: the drivers against which the other reports in this collection interpret the snow, greenness and moisture of the alpine wet meadows. The cells of these climate datasets are several kilometres wide, far larger than any alpine wet meadow, so this report covers the whole of the high mountains in which the meadows lie."
+  },
+  {
+   "title": "Caveats",
+   "text": "ERA5-Land is a reanalysis and TerraClimate an interpolated climatology, both on cells several kilometres wide: they smooth the relief, so their absolute values correspond to the mean elevation of each cell, not to the summits. They are used here for trends and year-to-year differences, not for local temperature or precipitation."
+  },
+  {
+   "title": "Photo",
+   "text": "The image of this report in the catalogue is a crop of “From left to right, north faces of Alcazaba (3371), Mulhacen (3478) and Veleta (3398)”, by Andrés Martín Rodríguez (Wikimedia Commons, https://commons.wikimedia.org/wiki/File:From_left_to_right,_north_faces_of_Alcazaba_(3371),_Mulhacen_(3478)_and_Veleta_(3398)._Sierra_Nevada_National_Park_(Spain)_(32021683360).jpg), licensed CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); the crop is shared under the same licence."
+  }
+ ],
+ "region": {
+  "name": "Sierra Nevada",
+  "full_name": "High mountains of the Espacio Natural Sierra Nevada (above 2000 m)",
+  "area_km2": 551
+ },
+ "variables": [
+  {
+   "variable": "TMEAN",
+   "sensor": "ERA5-Land",
+   "name": "Mean air temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "PRECIP",
+   "sensor": "ERA5-Land",
+   "name": "Precipitation",
+   "unit": "mm/month"
+  },
+  {
+   "variable": "CWD",
+   "sensor": "TerraClimate",
+   "name": "Climatic water deficit",
+   "unit": "mm/month"
+  }
+ ],
+ "analyses": [
+  {
+   "id": "series",
+   "name": "Time series"
+  },
+  {
+   "id": "trend",
+   "name": "Trend"
+  }
+ ],
+ "periods": [
+  [
+   "1951-01-01",
+   "2025-12-31"
+  ],
+  [
+   "1958-01-01",
+   "2024-12-31"
+  ]
+ ],
+ "years": [
+  1951,
+  2025
+ ],
+ "published": "2026-11-29",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "PRESINMED, Sierra Nevada, November 2026",
+ "keywords": [
+  "PRESINMED",
+  "climate change",
+  "temperature",
+  "precipitation",
+  "water deficit",
+  "drought",
+  "high mountains"
+ ],
+ "tags": [
+  "PRESINMED",
+  "Climate",
+  "Temperature",
+  "Drought",
+  "High mountains"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Mean annual air temperature, 1951-2025 (ERA5-Land)",
+   "caption": "Annual mean of the monthly mean temperatures, averaged over the high mountains above 2000 m, with Sen's line.",
+   "tool": "time_series",
+   "csv": "data/clima_temp_anual.csv",
+   "png": "files/clima_temp_anual.png",
+   "unit": "°C",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "regiones/alta_montana_2000m.geojson",
+      "name_field": "name"
+     },
+     "variable": "TMEAN",
+     "sensor": "ERA5-Land",
+     "start": "1951-01-01",
+     "end": "2025-12-31",
+     "step": "annual"
+    },
+    "python": "mo.time_series(region={\"file\": \"regiones/alta_montana_2000m.geojson\", \"name_field\": \"name\"}, variable=\"TMEAN\", sensor=\"ERA5-Land\", start=\"1951-01-01\", end=\"2025-12-31\", step=\"annual\")"
+   },
+   "references": [
+    2,
+    5,
+    6,
+    7
+   ],
+   "manual": [
+    {
+     "variable": "TMEAN",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ],
+   "sen": [
+    {
+     "region": "High mountains (above 2000 m)",
+     "trend": null,
+     "start": "1951-01-01",
+     "end": "2025-12-31",
+     "period": "1951-2025",
+     "origin": 1951,
+     "from": 1951,
+     "to": 2025,
+     "slope": 0.029410158201508024,
+     "intercept": 8.513649101189388,
+     "p_value": 2.821556910354336e-11,
+     "significant": true
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Temperature trend by month, 1951-2025",
+   "caption": "Mann-Kendall test and Sen's slope for each month over the 75 years; significant months in colour.",
+   "tool": "trend_table",
+   "csv": "data/clima_temp_meses.csv",
+   "png": "files/clima_temp_meses.png",
+   "unit": "°C",
+   "step": "monthly",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "regiones/alta_montana_2000m.geojson",
+      "name_field": "name"
+     },
+     "variable": "TMEAN",
+     "sensor": "ERA5-Land",
+     "start": "1951-01-01",
+     "end": "2025-12-31",
+     "step": "monthly"
+    },
+    "python": "mo.trend_table(region={\"file\": \"regiones/alta_montana_2000m.geojson\", \"name_field\": \"name\"}, variable=\"TMEAN\", sensor=\"ERA5-Land\", start=\"1951-01-01\", end=\"2025-12-31\", step=\"monthly\")"
+   },
+   "slope_unit": "°C/year",
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "manual": [
+    {
+     "variable": "TMEAN",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Annual precipitation, 1951-2025 (ERA5-Land)",
+   "caption": "Annual total of monthly precipitation, averaged over the high mountains.",
+   "tool": "time_series",
+   "csv": "data/clima_precip_anual.csv",
+   "png": "files/clima_precip_anual.png",
+   "unit": "mm",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "regiones/alta_montana_2000m.geojson",
+      "name_field": "name"
+     },
+     "variable": "PRECIP",
+     "sensor": "ERA5-Land",
+     "start": "1951-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "sum"
+    },
+    "python": "mo.time_series(region={\"file\": \"regiones/alta_montana_2000m.geojson\", \"name_field\": \"name\"}, variable=\"PRECIP\", sensor=\"ERA5-Land\", start=\"1951-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"sum\")"
+   },
+   "references": [
+    2,
+    5,
+    6,
+    7
+   ],
+   "manual": [
+    {
+     "variable": "PRECIP",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Annual climatic water deficit, 1958-2024 (TerraClimate)",
+   "caption": "Annual total of the monthly deficit (reference evapotranspiration minus actual evapotranspiration).",
+   "tool": "time_series",
+   "csv": "data/clima_deficit_anual.csv",
+   "png": "files/clima_deficit_anual.png",
+   "unit": "mm",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "regiones/alta_montana_2000m.geojson",
+      "name_field": "name"
+     },
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "start": "1958-01-01",
+     "end": "2024-12-31",
+     "step": "annual",
+     "metric": "sum"
+    },
+    "python": "mo.time_series(region={\"file\": \"regiones/alta_montana_2000m.geojson\", \"name_field\": \"name\"}, variable=\"CWD\", sensor=\"TerraClimate\", start=\"1958-01-01\", end=\"2024-12-31\", step=\"annual\", metric=\"sum\")"
+   },
+   "references": [
+    1,
+    2,
+    7
+   ],
+   "manual": [
+    {
+     "variable": "CWD",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "data/clima_temp_anual.csv",
+   "title": "Table (CSV): Mean annual air temperature, 1951-2025 (ERA5-Land)",
+   "type": "CSV",
+   "bytes": 8489
+  },
+  {
+   "path": "files/clima_temp_anual.png",
+   "title": "Chart (PNG): Mean annual air temperature, 1951-2025 (ERA5-Land)",
+   "type": "PNG",
+   "bytes": 99493
+  },
+  {
+   "path": "data/clima_temp_meses.csv",
+   "title": "Table (CSV): Temperature trend by month, 1951-2025",
+   "type": "CSV",
+   "bytes": 2824
+  },
+  {
+   "path": "files/clima_temp_meses.png",
+   "title": "Chart (PNG): Temperature trend by month, 1951-2025",
+   "type": "PNG",
+   "bytes": 179651
+  },
+  {
+   "path": "data/clima_precip_anual.csv",
+   "title": "Table (CSV): Annual precipitation, 1951-2025 (ERA5-Land)",
+   "type": "CSV",
+   "bytes": 8330
+  },
+  {
+   "path": "files/clima_precip_anual.png",
+   "title": "Chart (PNG): Annual precipitation, 1951-2025 (ERA5-Land)",
+   "type": "PNG",
+   "bytes": 125321
+  },
+  {
+   "path": "data/clima_deficit_anual.csv",
+   "title": "Table (CSV): Annual climatic water deficit, 1958-2024 (TerraClimate)",
+   "type": "CSV",
+   "bytes": 7403
+  },
+  {
+   "path": "files/clima_deficit_anual.png",
+   "title": "Chart (PNG): Annual climatic water deficit, 1958-2024 (TerraClimate)",
+   "type": "PNG",
+   "bytes": 112671
+  },
+  {
+   "path": "files/alta_montana_2000m.geojson",
+   "title": "Region (GeoJSON)",
+   "type": "GEOJSON",
+   "bytes": 218251
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Abatzoglou, J. T., Dobrowski, S. Z., Parks, S. A., & Hegewisch, K. C. (2018). TerraClimate, a high-resolution global dataset of monthly climate and climatic water balance from 1958–2015. Scientific Data, 5, 170191.",
+   "doi": "10.1038/sdata.2017.191",
+   "url": "https://doi.org/10.1038/sdata.2017.191"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Muñoz Sabater, J. (2019). ERA5-Land monthly averaged data from 1950 to present [Data set]. Copernicus Climate Change Service (C3S) Climate Data Store (CDS).",
+   "doi": "10.24381/cds.68d2bb30",
+   "url": "https://doi.org/10.24381/cds.68d2bb30"
+  },
+  {
+   "citation": "Muñoz-Sabater, J., Dutra, E., Agustí-Panareda, A., Albergel, C., Arduini, G., Balsamo, G., Boussetta, S., Choulga, M., Harrigan, S., Hersbach, H., Martens, B., Miralles, D. G., Piles, M., Rodríguez-Fernández, N. J., Zsoter, E., Buontempo, C., & Thépaut, J.-N. (2021). ERA5-Land: a state-of-the-art global reanalysis dataset for land applications. Earth System Science Data, 13(9), 4349–4383.",
+   "doi": "10.5194/essd-13-4349-2021",
+   "url": "https://doi.org/10.5194/essd-13-4349-2021"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  }
+ ],
+ "credits": [
+  "Contains modified Copernicus Climate Change Service information 1951-2025; neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains"
+ ]
+}
