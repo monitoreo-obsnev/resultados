@@ -1,4 +1,4 @@
-llamada,sector,variable,serie,n,tau,p,sen_por_ano,media_1985_1999,media_2013_2025,ha
+call,sector,variable,series,n,tau,p,sen_per_year,mean_1985_1999,mean_2013_2025,ha
 ring_LSWI_L_CL,CL,LSWI,affected,39,0.287449,0.010331,0.001835,0.195879,0.24501,453.725641
 ring_LSWI_L_CL,CL,LSWI,control,39,0.128205,0.255494,0.000775,0.123886,0.144857,4937.433765
 ring_LSWI_L_CL,CL,LSWI,affected - control,39,0.368421,0.001001,0.000859,0.071993,0.100154,4937.433765

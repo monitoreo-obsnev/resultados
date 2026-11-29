@@ -1,33 +1,34 @@
 {
  "schema": 1,
  "id": "2026-11-everest-c03-pinsapar",
- "title": "¿Dónde pierde verdor o sufre estrés hídrico el pinsapar de la Sierra de las Nieves desde 1985, y qué rodales se mantienen estables?",
+ "lang": "en",
+ "title": "Where has the pinsapo fir forest of the Sierra de las Nieves been losing greenness or suffering water stress since 1985, and which stands remain stable?",
  "question": null,
- "summary": "El pinsapar no pierde verdor en conjunto: de 1985 a 2025 su NDVI de verano sube en todas las franjas, orientaciones y sustratos, como el quejigar de control, aunque por encima de 1.400 m sube bastante menos. En 2017-2025 (Sentinel-2, 9 veranos) solo destacan por encima del azar las umbrías de 1.000-1.400 m y los rodales más densos, con un 8-10 % de su superficie en declive o estrés; el 4,6 % del conjunto está en el nivel que daría el azar. 2023 fue el verano de más estrés hídrico relativo en 40 años, y el déficit hídrico y la temperatura máxima suben. Caso parcial: sin análisis por píxel de Landsat. Los candidatos a clara, semilla y plantación son hipótesis para revisar en el campo.",
- "answer": "Resumen para la gestión. (1) El pinsapar del parque no pierde verdor en conjunto: lo gana. En los 40 veranos de 1985 a 2025 (Landsat) el NDVI sube de forma significativa en todas las franjas de altitud, orientaciones y sustratos, como en el quejigar vecino que se usó de control. Parte de esa subida es artificial (el cambio de Landsat 5/7 a 8/9), pero el contraste con el control se mantiene: el pinsapar por debajo de 1.200 m sube algo más que el quejigar, entre 1.200 y 1.400 m igual o algo menos, y por encima de 1.400 m, donde es más ralo, bastante menos. Dentro de cada era de satélite (1985-2011 y 2013-2025) el verdor también sube, así que no es solo el cambio de sensor. (2) El declive reciente (2017-2025, Sentinel-2) no se puede afirmar para el conjunto: en 9 veranos, píxel a píxel y con p < 0,05 sin corregir, un 4-4,5 % de los píxeles saldría en «declive o estrés» solo por azar, y el pinsapar tiene un 4,6 % (57,7 ha de las 1.244 ha cartografiadas). Lo que sí destaca por encima del azar son las umbrías de 1.000-1.400 m (8-10 % de su superficie, frente a 1-3,5 % en las solanas y por encima de 1.400 m) y los rodales más densos (cubierta arbórea de 85 % o más: 9,6 % en declive o estrés), aunque con los píxeles vecinos correlacionados esa diferencia es orientativa; coincide con lo que la dendroecología atribuye a la competencia en rodales densos (Linares et al., 2010). (3) El verano de 2023 fue el de más estrés hídrico relativo del pinsapar en 40 años (MSI sin tendencia, z = +2,76; quejigar +1,77), seguido de 1999 y 2005; en verdor, los peores veranos fueron 1998, 2017 y 2023. Aun así, dentro de cada era de satélite el verdor sube y el MSI baja: los episodios secos no han invertido la tendencia de conjunto. (4) Por encima de 1.400 m el pinsapar sigue ganando verdor y pierde estrés hídrico (el MSI baja en el 28 % de la superficie y sube solo en el 0,3 %). (5) El clima empuja hacia más estrés: el déficit hídrico climático (TerraClimate) sube 2,7 mm por año (p = 0,02) y la temperatura máxima de verano (ERA5-Land) 0,064 °C por año (p < 0,001) entre 1985 y 2024-2025; la precipitación no tiene tendencia significativa.\n\nQué hacer, como hipótesis para comprobar en el campo. (1) Las claras tienen más sentido en los rodales densos (cubierta de 70 % o más) por debajo de 1.200 m que ya muestran declive o estrés: 16,9 ha candidatas. (2) La recogida de semilla y la protección como refugio, en rodales estables, densos (70 % o más) y altos (dosel de 10 m o más): 94,2 ha. (3) La plantación asistida, en sitios estables por encima de 1.200 m con poca cubierta arbórea en 2000: 181,1 ha. El «refugio estable» (361,3 ha, el 29 %) exige una pendiente del NDVI de 0 o más y un CV del EVI por debajo de la mediana, así que cerca de un 25 % de los píxeles lo sería por construcción: es una selección relativa dentro del pinsapar, no una prueba de que haya refugios, y los candidatos heredan estas reservas. El sustrato no se puede comparar bien dentro del parque: solo 39 ha de pinsapar están sobre peridotitas (el pinsapar de peridotitas de Sierra Bermeja queda fuera).\n\nTendencia del verdor de 1985 a 2025 (Landsat, por estrato). Pendiente de Sen del NDVI de verano, todas significativas (p ≤ 0,0005, Hamed y Rao), frente a 0,00398 por año del quejigar. Por debajo de 1.000 m: 0,00468 en umbría, 0,00421 en solana y 0,00441 en este/oeste; de 1.000 a 1.200 m: 0,00423, 0,00451 y 0,00438; de 1.200 a 1.400 m: 0,00391, 0,00394 y 0,00364; por encima de 1.400 m: 0,00320, 0,00230 y 0,00252; peridotitas: 0,00508. El NDVI de partida (intercepto en 1985) es más bajo por encima de 1.400 m (0,25-0,33) que por debajo (0,35-0,43): son rodales más abiertos. Dentro de cada era de sensor, el NDVI del pinsapar sube +0,0026 por año (1985-2011) y +0,0022 (2013-2025), y el del quejigar +0,0031 y +0,0013; el MSI del pinsapar baja −0,0025 y −0,0047 por año, y el del quejigar −0,0028 y −0,0030.\n\nDinámica reciente de 2017 a 2025 (Sentinel-2, 124.443 píxeles de 10 m, 9 veranos). Pendiente mediana del NDVI +0,00083 por año; el NDVI baja de forma significativa en el 3,7 % y sube en el 10,1 %; el MSI sube (más estrés) en el 1,6 % y baja en el 16,6 %. Clases: declive o estrés 57,7 ha, intermedio 825,5 ha y refugio estable 361,3 ha. Por franja y orientación, el mayor % en declive o estrés está en las umbrías de 1.000-1.200 m (10,3 % de 81,1 ha) y de 1.200-1.400 m (8,3 % de 163,9 ha), y el mayor % de refugio en las solanas de 1.000-1.200 m (50,2 %) y de 1.200-1.400 m (48,8 %). Por densidad (cubierta arbórea de 2000, Hansen), el % en declive o estrés va del 2,1 % (cubierta por debajo del 50 %) al 4,5 %, el 5,9 % y el 9,6 % (85 % o más), y el refugio baja del 34,5 % al 18,3 %; por altura del dosel (ETH, 2020), del 1,6 % (menos de 5 m) al 7,3 % (15 m o más). La pendiente del NDVI se correlaciona (Spearman) −0,32 con la cubierta, −0,26 con la altura del dosel, +0,26 con la altitud y −0,52 con la pendiente del MSI. Apenas hay diferencia entre crestas (4,5 %) y vaguadas (4,1 %), ni entre calizas, dolomías y detríticas (4,6 %) y peridotitas (4,3 %). El CV entre años del EVI anual de 2018-2025 tiene una mediana del 4,6 % (del 3,0 % en las solanas de 1.000-1.400 m al 6,8 % en las umbrías por debajo de 1.000 m).\n\nSequías. Restando la recta de Sen de cada serie dentro de cada era de sensor, los veranos con menos verdor del pinsapar fueron 1998 (z = −2,08), 2017 (−1,48), 2023 (−1,28), 1988 (−1,21), 2004 (−1,18) y 2005 (−1,05); en 2017 y 2023 el pinsapar cae más que el quejigar (−1,07 y −0,62). En estrés hídrico (MSI), 2023 (+2,76; quejigar +1,77), 1999 (+2,03), 2005 (+1,37), 1995 (+1,20; quejigar +2,66) y 1998 (+1,09); en 2023 el estrés del pinsapar sube más que el del quejigar (z de la diferencia +1,26). La humedad del dosel (TCW) sube dentro de cada era en el pinsapar (+0,00048 por año en 1985-2011 y +0,00103 en 2013-2025) más que en el quejigar (+0,00044 y +0,00056); sus veranos más secos fueron 2015 (−2,29), 1985 (−2,23), 1999 (−1,96), 1997 (−1,40) y 2023 (−1,33). 1998-1999 y 2023 aparecen en los tres índices, 2005 en dos y 2017 solo en el verdor; 2012 no se puede evaluar (sin Landsat). El mapa z de Sentinel-2 del verano de 2023 frente a 2018-2021 muestra el descenso extendido por casi todo el pinsapar.\n\nClima del parque (contexto; píxeles de 4,6 y 11 km). Déficit hídrico climático (CWD) anual: +2,73 mm por año (p = 0,020, 1985-2024); precipitación anual: −1,36 mm por año (p = 0,44, 1985-2024), ambas de TerraClimate; temperatura máxima de junio-agosto: +0,064 °C por año (p = 0,0001, ERA5-Land, 1985-2025).\n\nEstado del caso: parcial (revisión de 2026-11-28). Los productos por píxel de Landsat fallaron por la memoria de Earth Engine y las tendencias del MSI y el TCW por estrato se cancelaron: el análisis por píxel es solo de Sentinel-2 (2017-2025). Es un borrador, aún no revisado por los gestores del parque ni contrastado en el campo.",
- "method": "Región: no se pudo usar el mapa de pinsapares de la REDIAM ni el Mapa Forestal (MFE25, cuya descarga pide un captcha). Se usaron las 3.589 presencias de Abies pinsapo dentro del parque del conjunto de la REDIAM publicado en GBIF (que recopila VEGE10, MUCVA2007 e IFN3): un búfer de 50 m, su unión y las manchas de al menos 3 ha, 1.245,1 ha de pinsapar. Control: lo mismo con 1.311 presencias de Quercus faginea, sin lo que está a menos de 60 m del pinsapar: 198,9 ha de quejigar. El clima se calculó sobre el parque (WDPA 555700945).\n\nLitología: peridotitas (peridotitas, lherzolitas y serpentinitas) del Mapa Geológico 1:200.000 del IGME, que no cubre el norte del parque, y de las Litologías 1:1.000.000 del IGME; el resto, rocas carbonatadas y detríticas. Pinsapar sobre peridotitas: 39,3 ha; sobre calizas, dolomías y detríticas: 1.205,7 ha.\n\nEstratos (con la altitud y la orientación del Copernicus DEM, 30 m): franjas de menos de 1.000, 1.000-1.200, 1.200-1.400 y 1.400 m o más; umbría (315-45°), solana (135-225°) y este/oeste; las peridotitas en un solo estrato: 13 estratos de pinsapar más el quejigar. La altitud del pinsapar va de 640 a 1.762 m.\n\nImágenes (image_count, verano del 15 de junio al 15 de septiembre): Landsat con 3 a 19,8 observaciones válidas por píxel y verano en 1985-2025, salvo 2012, sin datos (hueco entre Landsat 5 y 8); Sentinel-2 con 21 a 50 en 2017-2025.\n\nTendencias largas por estrato: trend_table del NDVI de Landsat armonizado, 1985-2025, paso anual, mediana del verano, test de Hamed y Rao (autocorrelación), media espacial por estrato.\n\nDinámica reciente por píxel (Sentinel-2, 10 m): download_trend del NDVI y del MSI, verano de 2017-2025, mediana anual, Mann-Kendall y Sen; download_image del EVI con la media anual (integral aproximada) y su CV entre años (estabilidad), y del CV dentro del año (estacionalidad) y su CV entre años, 2018-2025. Con ellos y las capas fijas (altitud, orientación, TWI de MERIT Hydro, cubierta arbórea de 2000 de Hansen y altura del dosel de 2020 de ETH) se clasificó cada píxel del pinsapar fuera de MonitorEO: declive o estrés = el NDVI con una tendencia negativa significativa (p < 0,05) o el MSI con una tendencia positiva significativa; refugio estable = ni lo uno ni lo otro, la pendiente del NDVI de 0 o más y el CV entre años del EVI por debajo de la mediana del pinsapar (4,62 %); intermedio = el resto. Candidatos: clara = declive o estrés, por debajo de 1.200 m y cubierta de 70 % o más; semilla y refugio = refugio, cubierta de 70 % o más y dosel de 10 m o más; plantación asistida = refugio, cubierta por debajo del 50 % y 1.200 m o más.\n\nSequías y anomalías: anomalies (z de cada verano frente a todos los veranos de 1985-2025, umbral |z| ≥ 1,5) del NDVI, el MSI y el TCW de Landsat en el pinsapar y en el quejigar; anomalías sin tendencia calculadas fuera de MonitorEO (se resta la recta de Sen de cada serie dentro de cada era de sensor y se estandarizan los residuos); compare_map con z de Sentinel-2 del verano de 2023 frente a 2018-2021. Clima: trend_table del CWD y la precipitación anuales de TerraClimate (1985-2024) y de la temperatura máxima de junio-agosto de ERA5-Land (1985-2025), con el test de Hamed y Rao.\n\nLlamadas: 24 con respuesta válida a MonitorEO 0.3.96-0.3.98 y 13 que fallaron por la memoria de Earth Engine (5 más no se lanzaron), el 2026-11-28.",
+ "summary": "Main results (partial case). The pinsapo fir forest (Abies pinsapo) is not losing greenness as a whole: from 1985 to 2025 (Landsat) its summer NDVI rises significantly in all elevation bands, aspects and substrates, like the neighbouring Portuguese oak forest (Quercus faginea) used as control, and it also rises within each satellite era, so it is not only the change of sensor; above 1,400 m, where the forest is sparser, it rises much less than the oak forest. In the last nine summers (2017-2025, Sentinel-2), 4.6 % of the fir forest (57.7 ha of 1,244 ha) comes out as «decline or stress», the level that chance would give; only the north-facing slopes at 1,000-1,400 m (8-10 % of their area) and the densest stands (9.6 %) stand out above it. 2023 was the summer of highest relative water stress in 40 years (z = +2.76), followed by 1999 and 2005, but the dry episodes have not reversed the overall trend. Climate pushes towards more stress: the climatic water deficit rises by 2.7 mm per year and the maximum summer temperature by 0.064 °C per year, with no trend in precipitation. Main caveats: there is no official map of the fir forest (the area was rebuilt from GBIF occurrences); the per-pixel Landsat analysis failed because of the memory of Earth Engine, so the per-pixel analysis is only from Sentinel-2, with 9 summers; the per-pixel classes are at the level of chance (the «stable refuge», about 25 % by construction) and serve to rank stands, not to assert decline or stability; and nothing has been checked in the field.",
+ "answer": "(1) The pinsapo fir forest of the park is not losing greenness as a whole: it is gaining it. Over the 40 summers from 1985 to 2025 (Landsat) the NDVI rises significantly in all elevation bands, aspects and substrates, as in the neighbouring Portuguese oak forest (Quercus faginea) that was used as control. Part of that rise is artificial (the change from Landsat 5/7 to 8/9), but the contrast with the control holds: the fir forest below 1,200 m rises somewhat more than the oak forest, between 1,200 and 1,400 m the same or slightly less, and above 1,400 m, where it is sparser, much less. Within each satellite era (1985-2011 and 2013-2025) greenness also rises, so it is not only the change of sensor. (2) Recent decline (2017-2025, Sentinel-2) cannot be asserted for the whole: in 9 summers, pixel by pixel and with p < 0.05 uncorrected, 4-4.5 % of the pixels would come out as «decline or stress» by chance alone, and the fir forest has 4.6 % (57.7 ha of the 1,244 ha mapped). What does stand out above chance are the north-facing slopes at 1,000-1,400 m (8-10 % of their area, against 1-3.5 % on the south-facing slopes and above 1,400 m) and the densest stands (tree cover of 85 % or more: 9.6 % in decline or stress), although with correlated neighbouring pixels that difference is indicative; it matches what dendroecology attributes to competition in dense stands (Linares et al., 2010). (3) The summer of 2023 was the one with the highest relative water stress of the fir forest in 40 years (detrended MSI, z = +2.76; oak forest +1.77), followed by 1999 and 2005; in greenness, the worst summers were 1998, 2017 and 2023. Even so, within each satellite era greenness rises and the MSI falls: the dry episodes have not reversed the overall trend. (4) Above 1,400 m the fir forest keeps gaining greenness and losing water stress (the MSI falls in 28 % of the area and rises in only 0.3 %). (5) Climate pushes towards more stress: the climatic water deficit (TerraClimate) rises by 2.7 mm per year (p = 0.02) and the maximum summer temperature (ERA5-Land) by 0.064 °C per year (p < 0.001) between 1985 and 2024-2025; precipitation has no significant trend.\n\nThe «stable refuge» (361.3 ha, 29 %) requires an NDVI slope of 0 or more and an EVI CV below the median, so about 25 % of the pixels would be one by construction: it is a relative selection within the fir forest, not proof that refuges exist. Substrate cannot be compared well within the park: only 39 ha of fir forest lie on peridotites (the peridotite fir forest of Sierra Bermeja is outside).\n\nGreenness trend from 1985 to 2025 (Landsat, per stratum). Sen's slope of the summer NDVI, all significant (p ≤ 0.0005, Hamed and Rao), against 0.00398 per year for the oak forest. Below 1,000 m: 0.00468 on north-facing slopes, 0.00421 on south-facing slopes and 0.00441 on east/west-facing slopes; from 1,000 to 1,200 m: 0.00423, 0.00451 and 0.00438; from 1,200 to 1,400 m: 0.00391, 0.00394 and 0.00364; above 1,400 m: 0.00320, 0.00230 and 0.00252; peridotites: 0.00508. The starting NDVI (intercept in 1985) is lower above 1,400 m (0.25-0.33) than below (0.35-0.43): they are more open stands. Within each sensor era, the NDVI of the fir forest rises by +0.0026 per year (1985-2011) and +0.0022 (2013-2025), and that of the oak forest by +0.0031 and +0.0013; the MSI of the fir forest falls by −0.0025 and −0.0047 per year, and that of the oak forest by −0.0028 and −0.0030.\n\nRecent dynamics from 2017 to 2025 (Sentinel-2, 124,443 pixels of 10 m, 9 summers). Median NDVI slope +0.00083 per year; the NDVI falls significantly in 3.7 % and rises in 10.1 %; the MSI rises (more stress) in 1.6 % and falls in 16.6 %. Classes: decline or stress 57.7 ha, intermediate 825.5 ha and stable refuge 361.3 ha. By elevation band and aspect, the highest % in decline or stress is on the north-facing slopes of 1,000-1,200 m (10.3 % of 81.1 ha) and of 1,200-1,400 m (8.3 % of 163.9 ha), and the highest % of refuge on the south-facing slopes of 1,000-1,200 m (50.2 %) and of 1,200-1,400 m (48.8 %). By density (tree cover of 2000, Hansen), the % in decline or stress goes from 2.1 % (cover below 50 %) to 4.5 %, 5.9 % and 9.6 % (85 % or more), and the refuge falls from 34.5 % to 18.3 %; by canopy height (ETH, 2020), from 1.6 % (less than 5 m) to 7.3 % (15 m or more). The NDVI slope correlates (Spearman) −0.32 with cover, −0.26 with canopy height, +0.26 with elevation and −0.52 with the MSI slope. There is hardly any difference between ridges (4.5 %) and hollows (4.1 %), or between limestones, dolomites and detrital rocks (4.6 %) and peridotites (4.3 %). The interannual CV of the annual EVI of 2018-2025 has a median of 4.6 % (from 3.0 % on the south-facing slopes of 1,000-1,400 m to 6.8 % on the north-facing slopes below 1,000 m).\n\nDroughts. Subtracting Sen's line of each series within each sensor era, the summers with the least greenness of the fir forest were 1998 (z = −2.08), 2017 (−1.48), 2023 (−1.28), 1988 (−1.21), 2004 (−1.18) and 2005 (−1.05); in 2017 and 2023 the fir forest drops more than the oak forest (−1.07 and −0.62). In water stress (MSI), 2023 (+2.76; oak forest +1.77), 1999 (+2.03), 2005 (+1.37), 1995 (+1.20; oak forest +2.66) and 1998 (+1.09); in 2023 the stress of the fir forest rises more than that of the oak forest (z of the difference +1.26). Canopy moisture (TCW) rises within each era in the fir forest (+0.00048 per year in 1985-2011 and +0.00103 in 2013-2025) more than in the oak forest (+0.00044 and +0.00056); its driest summers were 2015 (−2.29), 1985 (−2.23), 1999 (−1.96), 1997 (−1.40) and 2023 (−1.33). 1998-1999 and 2023 appear in the three indices, 2005 in two and 2017 only in greenness; 2012 cannot be assessed (no Landsat). The Sentinel-2 z map of the summer of 2023 against 2018-2021 shows the decline spread over almost the whole fir forest.\n\nClimate of the park (context; pixels of 4.6 and 11 km). Annual climatic water deficit (CWD): +2.73 mm per year (p = 0.020, 1985-2024); annual precipitation: −1.36 mm per year (p = 0.44, 1985-2024), both from TerraClimate; maximum temperature of June-August: +0.064 °C per year (p = 0.0001, ERA5-Land, 1985-2025).\n\nStatus of the case: partial (review of 2026-11-28). The per-pixel Landsat products failed because of the memory of Earth Engine and the MSI and TCW trends per stratum were cancelled: the per-pixel analysis is only from Sentinel-2 (2017-2025). It is a draft, not yet reviewed by the park staff nor checked in the field.",
+ "method": "Region: neither the map of pinsapo fir forests of REDIAM nor the Spanish Forest Map (Mapa Forestal de España, MFE25, whose download asks for a captcha) could be used. The 3,589 occurrences of Abies pinsapo within the park of the REDIAM dataset published in GBIF (which compiles VEGE10, MUCVA2007 and IFN3) were used: a buffer of 50 m, their union and the patches of at least 3 ha, 1,245.1 ha of fir forest. Control: the same with 1,311 occurrences of Quercus faginea, without what is less than 60 m from the fir forest: 198.9 ha of oak forest. Climate was computed over the park (WDPA 555700945).\n\nLithology: peridotites (peridotites, lherzolites and serpentinites) of the Geological Map of Spain 1:200,000 of IGME, which does not cover the north of the park, and of the Lithologies 1:1,000,000 of IGME; the rest, carbonate and detrital rocks. Fir forest on peridotites: 39.3 ha; on limestones, dolomites and detrital rocks: 1,205.7 ha.\n\nStrata (with the elevation and aspect of the Copernicus DEM, 30 m): bands below 1,000, 1,000-1,200, 1,200-1,400 and 1,400 m or more; north-facing (315-45°), south-facing (135-225°) and east/west-facing; the peridotites in a single stratum: 13 strata of fir forest plus the oak forest. The elevation of the fir forest ranges from 640 to 1,762 m.\n\nImages (image_count, summer from 15 June to 15 September): Landsat with 3 to 19.8 valid observations per pixel and summer in 1985-2025, except 2012, without data (gap between Landsat 5 and 8); Sentinel-2 with 21 to 50 in 2017-2025.\n\nLong trends per stratum: trend_table of the harmonized Landsat NDVI, 1985-2025, annual step, summer median, Hamed and Rao test (autocorrelation), spatial mean per stratum.\n\nRecent per-pixel dynamics (Sentinel-2, 10 m): download_trend of NDVI and MSI, summer of 2017-2025, annual median, Mann-Kendall and Sen; download_image of the EVI with the annual mean (approximate integral) and its interannual CV (stability), and of the within-year CV (seasonality) and its interannual CV, 2018-2025. With them and the fixed layers (elevation, aspect, TWI of MERIT Hydro, tree cover of 2000 from Hansen and canopy height of 2020 from ETH) each pixel of the fir forest was classified outside MonitorEO: decline or stress = NDVI with a significant negative trend (p < 0.05) or MSI with a significant positive trend; stable refuge = neither, an NDVI slope of 0 or more and the interannual CV of the EVI below the median of the fir forest (4.62 %); intermediate = the rest.\n\nDroughts and anomalies: anomalies (z of each summer against all the summers of 1985-2025, threshold |z| ≥ 1.5) of the Landsat NDVI, MSI and TCW in the fir forest and in the oak forest; detrended anomalies computed outside MonitorEO (Sen's line of each series within each sensor era is subtracted and the residuals standardized); compare_map with z of Sentinel-2 of the summer of 2023 against 2018-2021. Climate: trend_table of the annual CWD and precipitation of TerraClimate (1985-2024) and of the maximum temperature of June-August of ERA5-Land (1985-2025), with the Hamed and Rao test.\n\nCalls: 24 with a valid response from MonitorEO and 13 that failed because of the memory of Earth Engine (5 more were not launched), on 2026-11-28.",
  "sections": [
   {
-   "title": "Limitaciones y lo que no se pudo hacer",
-   "text": "No hay mapa oficial de pinsapares: la región se reconstruyó con las presencias de la REDIAM en GBIF; incluye píxeles mezclados con quejigo, pino, matorral y roca, y no distingue la densidad del rodal. Las hectáreas son de esa reconstrucción, no del inventario.\n\nNo se pudo calcular Landsat por píxel: todas las descargas de tendencia, CV y z por píxel de Landsat (1985-2025, 1985-2011 y 2013-2025; con y sin armonizado; Mann-Kendall o Hamed y Rao; media o mediana; región entera o partida en dos) superaron la memoria de Earth Engine. También fallaron dos estadísticas por estrato de Sentinel-2 (CV y media del EVI), que se resumieron localmente desde los GeoTIFF. Por eso el análisis por píxel es solo de Sentinel-2 (2017-2025, 9 veranos: tendencias cortas, sensibles a los años extremos) y el largo es por estratos. Tampoco salieron las tendencias del TCW y del MSI de Landsat por estrato (se cancelaron: cada una tardaba unos 48 minutos con la cuota compartida); el MSI y el TCW largos solo están en las anomalías del pinsapar y el control.\n\nClases por píxel con 9 veranos: Mann-Kendall por píxel con n = 9 y p < 0,05 da un 2,3 % de falsos descensos del NDVI y otro tanto de falsos aumentos del MSI (simulación de la revisión); el «declive o estrés» del conjunto (4,6 %) está en ese nivel y el «refugio» (29 %) está cerca del 25 % que da su propia definición. Sirven para ordenar rodales dentro del pinsapar, no para afirmar declive ni estabilidad; los extremos de la serie (2017, seco, al principio; 2023 y 2025 al final) pesan mucho en tendencias tan cortas.\n\nEl salto de Landsat 5/7 a 8/9 infla las tendencias largas; se interpreta la diferencia con el quejigar, que también es un bosque (caducifolio) y responde a la sequía a su manera: no es un control perfecto. 2012 no tiene Landsat (de 2012-05-05 a 2013-03-18): su sequía no se ve, y Sentinel-2 empieza en 2017.\n\nDensidad: la cubierta arbórea de Hansen es de 2000 y la altura del dosel de ETH de 2020, ambas de satélite; la densidad real necesita el IFN o el LiDAR del PNOA. Los candidatos a clara, semilla y plantación son hipótesis para revisar en el campo, no prescripciones.\n\nLitología: no se pudo descargar el MAGNA 50 / GEODE 50; se usaron el 1:200.000 (que no cubre el norte del parque) y el 1:1.000.000. Dentro del parque solo hay 39 ha de pinsapar sobre peridotitas; comparar calizas y peridotitas necesitaría el pinsapar de Sierra Bermeja (fuera del parque).\n\nNo se usó el SPEI, que sí está en MonitorEO (SPEIbase, 0,5°, hasta 2024), sino el CWD, la precipitación y la temperatura máxima; no se calcularon tipos funcionales de ecosistema por píxel. No se ha validado en el campo: no se usaron parcelas de mortalidad, la Red SEDA, el historial de claras ni series dendrocronológicas (no se encontraron en abierto)."
+   "title": "Limitations and what could not be done",
+   "text": "There is no official map of the pinsapo fir forest: the region was rebuilt from the REDIAM occurrences in GBIF; it includes pixels mixed with oak, pine, shrubland and rock, and it does not distinguish stand density. The hectares are those of that reconstruction, not of the inventory.\n\nLandsat could not be computed per pixel: all the per-pixel downloads of trend, CV and z of Landsat (1985-2025, 1985-2011 and 2013-2025; with and without harmonization; Mann-Kendall or Hamed and Rao; mean or median; whole region or split in two) exceeded the memory of Earth Engine. Two statistics per stratum of Sentinel-2 (CV and mean of the EVI) also failed, and were summarized locally from the GeoTIFFs. That is why the per-pixel analysis is only from Sentinel-2 (2017-2025, 9 summers: short trends, sensitive to extreme years) and the long one is per stratum. The Landsat TCW and MSI trends per stratum did not come out either (they were cancelled: each took about 48 minutes with the shared quota); the long MSI and TCW are only in the anomalies of the fir forest and the control.\n\nPer-pixel classes with 9 summers: per-pixel Mann-Kendall with n = 9 and p < 0.05 gives 2.3 % false declines of the NDVI and as many false increases of the MSI (simulation of the review); the «decline or stress» of the whole (4.6 %) is at that level and the «refuge» (29 %) is close to the 25 % given by its own definition. They serve to rank stands within the fir forest, not to assert decline or stability; the ends of the series (2017, dry, at the start; 2023 and 2025 at the end) weigh heavily in such short trends.\n\nThe jump from Landsat 5/7 to 8/9 inflates long trends; the difference with the oak forest is interpreted, which is also a forest (deciduous) and responds to drought in its own way: it is not a perfect control. 2012 has no Landsat (from 2012-05-05 to 2013-03-18): its drought is not seen, and Sentinel-2 starts in 2017.\n\nDensity: the Hansen tree cover is from 2000 and the ETH canopy height from 2020, both from satellite; real density needs the National Forest Inventory (IFN) or the PNOA LiDAR.\n\nLithology: MAGNA 50 / GEODE 50 could not be downloaded; the 1:200,000 (which does not cover the north of the park) and the 1:1,000,000 were used. Within the park there are only 39 ha of fir forest on peridotites; comparing limestones and peridotites would need the fir forest of Sierra Bermeja (outside the park).\n\nThe SPEI, which MonitorEO does have (SPEIbase, 0.5°, up to 2024), was not used, but the CWD, precipitation and maximum temperature; ecosystem functional types per pixel were not computed. It has not been validated in the field: mortality plots, the SEDA network (forest damage network), the thinning history and tree-ring series were not used (they were not found openly available)."
   },
   {
-   "title": "Qué se ha comprobado y qué no",
-   "text": "Comprobado: cada cifra sale de una respuesta de MonitorEO, de sus ficheros, de las zonas o del análisis local del caso; las superficies de las zonas se recalcularon en EPSG:25830, y se comprobó el número de imágenes por verano. Una revisión independiente recalculó las tendencias por estrato y su diferencia con el control, las tablas por franja, orientación, cubierta, dosel, litología y TWI, los candidatos, las anomalías sin tendencia, el CV del EVI por estrato, el número de imágenes y el clima, y coinciden. Los DOI de la literatura se verificaron con scite (verify_papers).\n\nNo comprobado: que las presencias de GBIF delimiten bien el pinsapar (no hay un mapa oficial con que contrastarlo); las clases y los candidatos en el campo; la sensibilidad de las clases a los umbrales (p < 0,05 y la mediana del CV).\n\nCorrecciones de la revisión de 2026-11-28: el caso pasa de completado a parcial; el declive de 2017-2025 (4,6 %) se presentaba como una señal y está en el nivel esperable por azar, y el refugio estable es en torno a un 25 % por construcción; una primera versión decía que el SPEI no está en MonitorEO, y lo está."
+   "title": "What was checked and what was not",
+   "text": "Checked: every figure comes from a response of MonitorEO, from its files, from the zones or from the local analysis of the case; the areas of the zones were recomputed in EPSG:25830, and the number of images per summer was checked. An independent review recomputed the trends per stratum and their difference with the control, the tables by elevation band, aspect, cover, canopy, lithology and TWI, the detrended anomalies, the EVI CV per stratum, the number of images and the climate, and they match. The DOIs of the literature were verified with scite (verify_papers).\n\nNot checked: that the GBIF occurrences delimit the fir forest well (there is no official map to compare with); the classes in the field; the sensitivity of the classes to the thresholds (p < 0.05 and the median of the CV).\n\nCorrections from the review of 2026-11-28: the case goes from completed to partial; the decline of 2017-2025 (4.6 %) was presented as a signal and it is at the level expected by chance, and the stable refuge is about 25 % by construction; a first version said that the SPEI is not in MonitorEO, and it is."
   },
   {
-   "title": "Qué dice la literatura",
-   "text": "La dendroecología del pinsapar relaciona el decaimiento y la mortalidad recientes con la interacción entre el clima y el aumento de la cubierta forestal (Linares et al., 2009) y muestra que la competencia en los rodales densos reduce su capacidad de adaptarse al estrés climático (Linares et al., 2010), como sugiere aquí el mayor % en declive o estrés de los rodales más densos y altos. Lechuga et al. (2019) estudian con claras experimentales la limitación de carbono y la sensibilidad a la sequía del pinsapar a distintas altitudes y niveles de competencia. Ariza Salamanca et al. (2024) cartografían las tipologías de los pinsapares con imágenes multiespectrales y LiDAR aéreo, el tipo de mapa que falta aquí. Cabello et al. (2012) proponen la dimensión funcional de los ecosistemas, medida desde el satélite (como la estabilidad del EVI), para la conservación. El MSI es de Hunt y Rock (1989), el TCW de Crist (1985), el test de tendencia de Hamed y Rao (1998) y la pendiente de Sen (1968).\n\nAriza Salamanca, A. J., González-Moreno, P., López-Quintanilla, J. B., et al. (2024). Large-scale mapping of complex forest typologies using multispectral imagery and low-density airborne LiDAR: a case study in pinsapo fir forests. Remote Sensing. https://doi.org/10.3390/rs16173182\n\nCabello, J., et al. (2012). The ecosystem functioning dimension in conservation: insights from remote sensing. Biodiversity and Conservation. https://doi.org/10.1007/s10531-012-0370-7\n\nCrist, E. P. (1985). A TM Tasseled Cap equivalent transformation for reflectance factor data. Remote Sensing of Environment, 17, 301–306. https://doi.org/10.1016/0034-4257(85)90102-6\n\nHamed, K. H., y Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204, 182–196. https://doi.org/10.1016/S0022-1694(97)00125-X\n\nHunt, E. R., Jr., y Rock, B. N. (1989). Detection of changes in leaf water content using near- and middle-infrared reflectances. Remote Sensing of Environment, 30, 43–54. https://doi.org/10.1016/0034-4257(89)90046-1\n\nLechuga, V., Carraro, V., Viñegla, B., et al. (2019). Carbon limitation and drought sensitivity at contrasting elevation and competition of Abies pinsapo forests. Does experimental thinning enhance water supply and carbohydrates? Forests. https://doi.org/10.3390/f10121132\n\nLinares, J. C., Camarero, J. J., y Carreira, J. A. (2009). Interacting effects of changes in climate and forest cover on mortality and growth of the southernmost European fir forests. Global Ecology and Biogeography. https://doi.org/10.1111/j.1466-8238.2009.00465.x\n\nLinares, J. C., Camarero, J. J., y Carreira, J. A. (2010). Competition modulates the adaptation capacity of forests to climatic stress: insights from recent growth decline and death in relict stands of the Mediterranean fir Abies pinsapo. Journal of Ecology. https://doi.org/10.1111/j.1365-2745.2010.01645.x\n\nSen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63, 1379–1389. https://doi.org/10.1080/01621459.1968.10480934"
+   "title": "What the literature says",
+   "text": "The dendroecology of the pinsapo fir relates recent dieback and mortality to the interaction between climate and the increase of forest cover (Linares et al., 2009) and shows that competition in dense stands reduces their capacity to adapt to climatic stress (Linares et al., 2010), as the higher % in decline or stress of the densest and tallest stands suggests here. Lechuga et al. (2019) study with experimental thinning the carbon limitation and drought sensitivity of the pinsapo fir at different elevations and levels of competition. Ariza Salamanca et al. (2024) map the typologies of the pinsapo fir forests with multispectral imagery and airborne LiDAR, the kind of map that is missing here. Cabello et al. (2012) propose the functional dimension of ecosystems, measured from satellite (such as the stability of the EVI), for conservation. The MSI is from Hunt and Rock (1989), the TCW from Crist (1985), the trend test from Hamed and Rao (1998) and the slope from Sen (1968).\n\nAriza Salamanca, A. J., González-Moreno, P., López-Quintanilla, J. B., et al. (2024). Large-scale mapping of complex forest typologies using multispectral imagery and low-density airborne LiDAR: a case study in pinsapo fir forests. Remote Sensing. https://doi.org/10.3390/rs16173182\n\nCabello, J., et al. (2012). The ecosystem functioning dimension in conservation: insights from remote sensing. Biodiversity and Conservation. https://doi.org/10.1007/s10531-012-0370-7\n\nCrist, E. P. (1985). A TM Tasseled Cap equivalent transformation for reflectance factor data. Remote Sensing of Environment, 17, 301–306. https://doi.org/10.1016/0034-4257(85)90102-6\n\nHamed, K. H., and Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204, 182–196. https://doi.org/10.1016/S0022-1694(97)00125-X\n\nHunt, E. R., Jr., and Rock, B. N. (1989). Detection of changes in leaf water content using near- and middle-infrared reflectances. Remote Sensing of Environment, 30, 43–54. https://doi.org/10.1016/0034-4257(89)90046-1\n\nLechuga, V., Carraro, V., Viñegla, B., et al. (2019). Carbon limitation and drought sensitivity at contrasting elevation and competition of Abies pinsapo forests. Does experimental thinning enhance water supply and carbohydrates? Forests. https://doi.org/10.3390/f10121132\n\nLinares, J. C., Camarero, J. J., and Carreira, J. A. (2009). Interacting effects of changes in climate and forest cover on mortality and growth of the southernmost European fir forests. Global Ecology and Biogeography. https://doi.org/10.1111/j.1466-8238.2009.00465.x\n\nLinares, J. C., Camarero, J. J., and Carreira, J. A. (2010). Competition modulates the adaptation capacity of forests to climatic stress: insights from recent growth decline and death in relict stands of the Mediterranean fir Abies pinsapo. Journal of Ecology. https://doi.org/10.1111/j.1365-2745.2010.01645.x\n\nSen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63, 1379–1389. https://doi.org/10.1080/01621459.1968.10480934"
   },
   {
-   "title": "Fuentes y datos externos",
-   "text": "Presencias de Abies pinsapo y de Quercus faginea en GBIF: GBIF.org, Localización de táxones botánicos de interés para la identificación de hábitats de la REDIAM, https://doi.org/10.15470/zatyqi (CC BY 4.0; 4,3 y 2,1 MB): la región del pinsapar y el control.\n\nIGME, Mapa Geológico de España 1:200.000 (litologías; https://mapas.igme.es/gis/rest/services/Cartografia_Geologica/IGME_Geologico_200/MapServer/9) y Litologías 1:1.000.000 (https://mapas.igme.es/gis/rest/services/Cartografia_Geologica/IGME_Litologias_1M/MapServer/0).\n\nNo usados: la corología de Abies pinsapo de Caudullo et al. (2018; https://doi.org/10.6084/m9.figshare.5100664.v4), demasiado gruesa, y el MFE25 de Andalucía (MITECO, 885 MB), no descargado porque pide un captcha. Límite del parque en las figuras: © OpenStreetMap contributors (ODbL).\n\nCálculos con MonitorEO (Observatorio de Cambio Global de Sierra Nevada, 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al., 2017, https://doi.org/10.1016/j.rse.2017.06.031). Las referencias de cada variable, conjunto de datos y método, y los créditos de los datos, son los que devolvió MonitorEO y se listan al final de la página."
+   "title": "Sources and external data",
+   "text": "Occurrences of Abies pinsapo and Quercus faginea in GBIF: GBIF.org, Localización de táxones botánicos de interés para la identificación de hábitats de la REDIAM (location of botanical taxa of interest for habitat identification), https://doi.org/10.15470/zatyqi (CC BY 4.0; 4.3 and 2.1 MB): the region of the fir forest and the control.\n\nIGME, Geological Map of Spain 1:200,000 (lithologies; https://mapas.igme.es/gis/rest/services/Cartografia_Geologica/IGME_Geologico_200/MapServer/9) and Lithologies 1:1,000,000 (https://mapas.igme.es/gis/rest/services/Cartografia_Geologica/IGME_Litologias_1M/MapServer/0).\n\nNot used: the chorology of Abies pinsapo of Caudullo et al. (2018; https://doi.org/10.6084/m9.figshare.5100664.v4), too coarse, and the MFE25 of Andalusia (MITECO, 885 MB), not downloaded because it asks for a captcha. Park boundary in the figures: © OpenStreetMap contributors (ODbL).\n\nComputed with MonitorEO (Observatorio de Cambio Global de Sierra Nevada, 2026, https://doi.org/10.5281/zenodo.23814894) and Google Earth Engine (Gorelick et al., 2017, https://doi.org/10.1016/j.rse.2017.06.031). The references of each variable, dataset and method, and the credits of the data, are those returned by MonitorEO and are listed at the end of the page."
   }
  ],
  "region": {
   "name": "Sierra de las Nieves",
-  "full_name": "Pinsapar del Parque Nacional de la Sierra de las Nieves (Málaga, España)",
-  "designation": "Parque Nacional",
+  "full_name": "Pinsapo fir forest of Sierra de las Nieves National Park (Málaga, Spain)",
+  "designation": "National Park",
   "wdpa_id": 555700945,
   "area_km2": 229.8,
   "bounds": [
@@ -142,24 +143,22 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "collection": "EVEREST · case studies applied to management (November 2026)",
  "keywords": [
-  "pinsapar",
+  "pinsapo fir forest",
   "Abies pinsapo",
-  "quejigar",
-  "verdor",
+  "Portuguese oak forest",
+  "greenness",
   "NDVI",
   "MSI",
   "TCW",
-  "estrés hídrico",
-  "sequía",
-  "refugios",
-  "claras",
-  "regeneración",
+  "water stress",
+  "drought",
+  "refuges",
   "Sierra de las Nieves"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -173,11 +172,11 @@
   {
    "id": "r1",
    "kind": "figure",
-   "title": "Clases del pinsapar en 2017-2025 y candidatos para la gestión",
-   "caption": "Izquierda: cada píxel de 10 m del pinsapar en declive o estrés hídrico (rojo), intermedio (gris) o refugio estable (verde), según las tendencias del NDVI y el MSI de Sentinel-2 de 2017-2025 y la estabilidad del EVI. Derecha: candidatos a clara (naranja; declive, por debajo de 1.200 m y cubierta de 70 % o más), a semilla y refugio (verde) y a plantación asistida (morado). Con 9 veranos, el 4,6 % en declive o estrés del conjunto está en el nivel del azar y el refugio es en torno a un 25 % por construcción: es una ordenación relativa para revisar en el campo.",
+   "title": "Classes of the pinsapo fir forest in 2017-2025",
+   "caption": "Each 10 m pixel of the fir forest in decline or water stress (red), intermediate (grey) or stable refuge (green), according to the trends of the Sentinel-2 NDVI and MSI of 2017-2025 and the stability of the EVI. With 9 summers, the 4.6 % in decline or stress of the whole is at the level of chance and the refuge is about 25 % by construction: it is a relative ranking within the fir forest, not checked in the field.",
    "tool": null,
-   "image": "files/mapa_clases_candidatos.png",
-   "file": "files/mapa_clases_candidatos.png",
+   "image": "files/mapa_clases_pinsapar.png",
+   "file": "files/mapa_clases_pinsapar.png",
    "call": null,
    "references": [
     17
@@ -186,8 +185,8 @@
   {
    "id": "r2",
    "kind": "map",
-   "title": "Mapa de las clases del pinsapar (Sentinel-2, 2017-2025)",
-   "caption": "Declive o estrés (57,7 ha), intermedio (825,5 ha) y refugio estable (361,3 ha), píxel a píxel (10 m). Ordenación relativa con 9 veranos, no prueba de declive ni de estabilidad.",
+   "title": "Map of the classes of the pinsapo fir forest (Sentinel-2, 2017-2025)",
+   "caption": "Decline or stress (57.7 ha), intermediate (825.5 ha) and stable refuge (361.3 ha), pixel by pixel (10 m). Relative ranking with 9 summers, not proof of decline or of stability.",
    "tool": null,
    "cog": "maps/clases_pinsapar.tif",
    "nodata": -9999,
@@ -204,15 +203,15 @@
       ],
       "classes": [
        {
-        "label": "Declive o estrés",
+        "label": "Decline or stress",
         "color": "#c0392b"
        },
        {
-        "label": "Intermedio",
+        "label": "Intermediate",
         "color": "#bdbdbd"
        },
        {
-        "label": "Refugio estable",
+        "label": "Stable refuge",
         "color": "#1a9850"
        }
       ]
@@ -257,81 +256,9 @@
   },
   {
    "id": "r3",
-   "kind": "map",
-   "title": "Mapa de los candidatos para la gestión, hipótesis para revisar en el campo",
-   "caption": "Clara: 16,9 ha (declive o estrés, por debajo de 1.200 m y cubierta de 70 % o más). Semilla y refugio: 94,2 ha (refugio, cubierta de 70 % o más y dosel de 10 m o más). Plantación asistida: 181,1 ha (refugio, cubierta por debajo del 50 % y 1.200 m o más).",
-   "tool": null,
-   "cog": "maps/candidatos_gestion.tif",
-   "nodata": -9999,
-   "bands": [
-    {
-     "name": "1 clara, 2 semilla y refugio, 4 plantación asistida",
-     "label": "1 clara, 2 semilla y refugio, 4 plantación asistida",
-     "unit": "",
-     "legend": {
-      "type": "breaks",
-      "breaks": [
-       1.5,
-       3.0
-      ],
-      "classes": [
-       {
-        "label": "Clara",
-        "color": "#f28e2b"
-       },
-       {
-        "label": "Semilla y refugio",
-        "color": "#1a9850"
-       },
-       {
-        "label": "Plantación asistida",
-        "color": "#6a3d9a"
-       }
-      ]
-     },
-     "stats": {
-      "min": 1.0,
-      "max": 4.0,
-      "p_low": 1.0,
-      "p_high": 4.0,
-      "mean": 3.181606598897902,
-      "count": 29217
-     }
-    }
-   ],
-   "band": "1 clara, 2 semilla y refugio, 4 plantación asistida",
-   "significance": null,
-   "images": null,
-   "call": null,
-   "crs": "EPSG:25830",
-   "proj4": "+proj=utm +zone=30 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
-   "extent": [
-    316310.0,
-    4056430.0,
-    328530.0,
-    4068830.0
-   ],
-   "bounds": [
-    -5.057575,
-    36.635732,
-    -4.917989,
-    36.749732
-   ],
-   "size": [
-    1222,
-    1240
-   ],
-   "resolution": 10.0,
-   "basemap": "pnoa",
-   "references": [
-    17
-   ]
-  },
-  {
-   "id": "r4",
    "kind": "figure",
-   "title": "Declive o estrés y refugio por franja de altitud, densidad y orientación",
-   "caption": "% de la superficie de cada franja de altitud, clase de cubierta arbórea de 2000 (Hansen) y orientación en declive o estrés (rojo) y en refugio estable (verde). El declive o estrés sube con la densidad (del 2,1 % al 9,6 %) y es mayor en las umbrías; el refugio, al revés.",
+   "title": "Decline or stress and refuge by elevation band, density and aspect",
+   "caption": "% of the area of each elevation band, tree cover class of 2000 (Hansen) and aspect in decline or stress (red) and in stable refuge (green). Decline or stress rises with density (from 2.1 % to 9.6 %) and is higher on north-facing slopes; refuge, the other way round.",
    "tool": null,
    "image": "files/barras_clases.png",
    "file": "files/barras_clases.png",
@@ -341,11 +268,11 @@
    ]
   },
   {
-   "id": "r5",
+   "id": "r4",
    "kind": "chart",
    "chart": "table",
-   "title": "Clases y tendencias de 2017-2025 por franja de altitud y orientación",
-   "caption": "Por franja y orientación: hectáreas, pendiente mediana del NDVI y del MSI por año, % con el NDVI a la baja o al alza y con el MSI al alza o a la baja de forma significativa, mediana del CV entre años del EVI (%) y % en declive o estrés y en refugio. Las umbrías de 1.000-1.200 m (10,3 %) y de 1.200-1.400 m (8,3 %) son las que más destacan.",
+   "title": "Classes and trends of 2017-2025 by elevation band and aspect",
+   "caption": "By elevation band and aspect: hectares, median slope of the NDVI and of the MSI per year, % with the NDVI going down or up and with the MSI going up or down significantly, median of the interannual CV of the EVI (%) and % in decline or stress and in refuge. The north-facing slopes of 1,000-1,200 m (10.3 %) and of 1,200-1,400 m (8.3 %) stand out most.",
    "tool": null,
    "csv": "data/resumen_por_franja_x_orientacion.csv",
    "png": null,
@@ -354,13 +281,30 @@
    "call": null,
    "references": [
     17
-   ]
+   ],
+   "region_labels": {
+    "<1000|umbria|calizas_dolomias_y_detriticas": "North-facing, below 1,000 m",
+    "<1000|solana|calizas_dolomias_y_detriticas": "South-facing, below 1,000 m",
+    "<1000|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, below 1,000 m",
+    "1000-1200|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,000-1,200 m",
+    "1000-1200|solana|calizas_dolomias_y_detriticas": "South-facing, 1,000-1,200 m",
+    "1000-1200|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,000-1,200 m",
+    "1200-1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,200-1,400 m",
+    "1200-1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,200-1,400 m",
+    "1200-1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,200-1,400 m",
+    ">=1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,400 m or more",
+    ">=1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,400 m or more",
+    ">=1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,400 m or more",
+    "peridotitas": "Peridotites",
+    "pinsapar": "Pinsapo fir forest",
+    "quejigar_control": "Control oak forest"
+   }
   },
   {
-   "id": "r6",
+   "id": "r5",
    "kind": "map",
-   "title": "Tendencia del verdor de verano de cada píxel del pinsapar (NDVI de Sentinel-2, 2017-2025)",
-   "caption": "Pendiente de Sen de la mediana del NDVI del 15 de junio al 15 de septiembre, con el p-valor de Mann-Kendall (en gris lo no significativo). Mediana de +0,00083 por año; baja de forma significativa en el 3,7 % y sube en el 10,1 %. Con 9 veranos, alrededor del 2,3 % de los píxeles saldría a la baja por azar.",
+   "title": "Trend of the summer greenness of each pixel of the fir forest (Sentinel-2 NDVI, 2017-2025)",
+   "caption": "Sen's slope of the median NDVI from 15 June to 15 September, with the Mann-Kendall p-value (non-significant in grey). Median of +0.00083 per year; it falls significantly in 3.7 % and rises in 10.1 %. With 9 summers, about 2.3 % of the pixels would come out falling by chance.",
    "tool": "download_trend",
    "cog": "maps/trend_NDVI_Sentinel-2_annual_2017-01-01_2025-12-31.tif",
    "nodata": -9999,
@@ -430,8 +374,8 @@
     },
     {
      "name": "z",
-     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
-     "unit": "1",
+     "label": "Mann-Kendall Z",
+     "unit": "",
      "legend": {
       "type": "continuous",
       "min": -2.9192018508911133,
@@ -616,10 +560,10 @@
    ]
   },
   {
-   "id": "r7",
+   "id": "r6",
    "kind": "map",
-   "title": "Tendencia del estrés hídrico de verano de cada píxel del pinsapar (MSI de Sentinel-2, 2017-2025)",
-   "caption": "El MSI sube cuando la hoja tiene menos agua: sube de forma significativa en el 1,6 % del pinsapar y baja en el 16,6 %; por encima de 1.400 m baja en el 28 % y sube solo en el 0,3 %.",
+   "title": "Trend of the summer water stress of each pixel of the fir forest (Sentinel-2 MSI, 2017-2025)",
+   "caption": "The MSI rises when the leaf has less water: it rises significantly in 1.6 % of the fir forest and falls in 16.6 %; above 1,400 m it falls in 28 % and rises in only 0.3 %.",
    "tool": "download_trend",
    "cog": "maps/trend_MSI_Sentinel-2_annual_2017-01-01_2025-12-31.tif",
    "nodata": -9999,
@@ -689,8 +633,8 @@
     },
     {
      "name": "z",
-     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
-     "unit": "1",
+     "label": "Mann-Kendall Z",
+     "unit": "",
      "legend": {
       "type": "continuous",
       "min": -3.127716302871704,
@@ -876,11 +820,11 @@
    ]
   },
   {
-   "id": "r8",
+   "id": "r7",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del verdor de verano de cada estrato del pinsapar y del quejigar (NDVI de Landsat armonizado, 1985-2025)",
-   "caption": "Pendiente de Sen del NDVI del 15 de junio al 15 de septiembre de los 13 estratos (franja de altitud × orientación, y las peridotitas) y del quejigar de control (0,00398 por año), todas significativas (p ≤ 0,0005, Hamed y Rao). Por encima de 1.400 m sube bastante menos (0,00230-0,00320) que el quejigar; por debajo de 1.200 m, algo más.",
+   "title": "Trend of the summer greenness of each stratum of the fir forest and of the oak forest (harmonized Landsat NDVI, 1985-2025)",
+   "caption": "Sen's slope of the NDVI from 15 June to 15 September of the 13 strata (elevation band × aspect, and the peridotites) and of the control oak forest (0.00398 per year), all significant (p ≤ 0.0005, Hamed and Rao). Above 1,400 m it rises much less (0.00230-0.00320) than the oak forest; below 1,200 m, somewhat more.",
    "tool": "trend_table",
    "csv": "data/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
    "png": "files/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
@@ -928,6 +872,23 @@
     21,
     22
    ],
+   "region_labels": {
+    "<1000|umbria|calizas_dolomias_y_detriticas": "North-facing, below 1,000 m",
+    "<1000|solana|calizas_dolomias_y_detriticas": "South-facing, below 1,000 m",
+    "<1000|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, below 1,000 m",
+    "1000-1200|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,000-1,200 m",
+    "1000-1200|solana|calizas_dolomias_y_detriticas": "South-facing, 1,000-1,200 m",
+    "1000-1200|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,000-1,200 m",
+    "1200-1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,200-1,400 m",
+    "1200-1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,200-1,400 m",
+    "1200-1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,200-1,400 m",
+    ">=1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,400 m or more",
+    ">=1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,400 m or more",
+    ">=1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,400 m or more",
+    "peridotitas": "Peridotites",
+    "pinsapar": "Pinsapo fir forest",
+    "quejigar_control": "Control oak forest"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -938,11 +899,11 @@
    ]
   },
   {
-   "id": "r9",
+   "id": "r8",
    "kind": "chart",
    "chart": "series",
-   "title": "Verdor de cada verano del pinsapar y del quejigar (NDVI de Landsat, 1985-2025)",
-   "caption": "Mediana del NDVI de verano y su anomalía z frente a los 40 veranos con datos (en la tabla). La z está dominada por la tendencia: los veranos de 1985-1998 salen negativos y los de 2014-2025 positivos, en el pinsapar y en el control por igual. Sin la tendencia, los peores veranos del pinsapar fueron 1998, 2017 y 2023.",
+   "title": "Greenness of each summer of the fir forest and of the oak forest (Landsat NDVI, 1985-2025)",
+   "caption": "Median summer NDVI and its z anomaly against the 40 summers with data (in the table). The z is dominated by the trend: the summers of 1985-1998 come out negative and those of 2014-2025 positive, in the fir forest and in the control alike. Without the trend, the worst summers of the fir forest were 1998, 2017 and 2023.",
    "tool": "anomalies",
    "csv": "data/anomalies_NDVI_Landsat_annual_1985-01-01_2025-12-31.csv",
    "png": "files/anomalies_NDVI_Landsat_annual_1985-01-01_2025-12-31.png",
@@ -982,6 +943,23 @@
     20,
     22
    ],
+   "region_labels": {
+    "<1000|umbria|calizas_dolomias_y_detriticas": "North-facing, below 1,000 m",
+    "<1000|solana|calizas_dolomias_y_detriticas": "South-facing, below 1,000 m",
+    "<1000|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, below 1,000 m",
+    "1000-1200|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,000-1,200 m",
+    "1000-1200|solana|calizas_dolomias_y_detriticas": "South-facing, 1,000-1,200 m",
+    "1000-1200|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,000-1,200 m",
+    "1200-1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,200-1,400 m",
+    "1200-1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,200-1,400 m",
+    "1200-1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,200-1,400 m",
+    ">=1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,400 m or more",
+    ">=1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,400 m or more",
+    ">=1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,400 m or more",
+    "peridotitas": "Peridotites",
+    "pinsapar": "Pinsapo fir forest",
+    "quejigar_control": "Control oak forest"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -992,11 +970,11 @@
    ]
   },
   {
-   "id": "r10",
+   "id": "r9",
    "kind": "chart",
    "chart": "series",
-   "title": "Estrés hídrico de cada verano del pinsapar y del quejigar (MSI de Landsat, 1985-2025)",
-   "caption": "Mediana del MSI de verano (más alto, más estrés). Restando la tendencia de cada era de sensor, 2023 es el verano de más estrés relativo del pinsapar en 40 años (z = +2,76; quejigar +1,77), seguido de 1999 (+2,03) y 2005 (+1,37).",
+   "title": "Water stress of each summer of the fir forest and of the oak forest (Landsat MSI, 1985-2025)",
+   "caption": "Median summer MSI (higher, more stress). Subtracting the trend of each sensor era, 2023 is the summer of highest relative stress of the fir forest in 40 years (z = +2.76; oak forest +1.77), followed by 1999 (+2.03) and 2005 (+1.37).",
    "tool": "anomalies",
    "csv": "data/anomalies_MSI_Landsat_annual_1985-01-01_2025-12-31.csv",
    "png": "files/anomalies_MSI_Landsat_annual_1985-01-01_2025-12-31.png",
@@ -1036,6 +1014,23 @@
     17,
     20
    ],
+   "region_labels": {
+    "<1000|umbria|calizas_dolomias_y_detriticas": "North-facing, below 1,000 m",
+    "<1000|solana|calizas_dolomias_y_detriticas": "South-facing, below 1,000 m",
+    "<1000|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, below 1,000 m",
+    "1000-1200|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,000-1,200 m",
+    "1000-1200|solana|calizas_dolomias_y_detriticas": "South-facing, 1,000-1,200 m",
+    "1000-1200|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,000-1,200 m",
+    "1200-1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,200-1,400 m",
+    "1200-1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,200-1,400 m",
+    "1200-1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,200-1,400 m",
+    ">=1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,400 m or more",
+    ">=1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,400 m or more",
+    ">=1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,400 m or more",
+    "peridotitas": "Peridotites",
+    "pinsapar": "Pinsapo fir forest",
+    "quejigar_control": "Control oak forest"
+   },
    "manual": [
     {
      "variable": "MSI",
@@ -1046,11 +1041,11 @@
    ]
   },
   {
-   "id": "r11",
+   "id": "r10",
    "kind": "chart",
    "chart": "series",
-   "title": "Humedad del dosel de cada verano del pinsapar y del quejigar (TCW de Landsat, 1985-2025)",
-   "caption": "Mediana de la humedad del Tasseled Cap en verano. Sin la tendencia, los veranos más secos del pinsapar fueron 2015 (z = −2,29), 1985 (−2,23), 1999 (−1,96), 1997 (−1,40) y 2023 (−1,33).",
+   "title": "Canopy moisture of each summer of the fir forest and of the oak forest (Landsat TCW, 1985-2025)",
+   "caption": "Median Tasseled Cap wetness in summer. Without the trend, the driest summers of the fir forest were 2015 (z = −2.29), 1985 (−2.23), 1999 (−1.96), 1997 (−1.40) and 2023 (−1.33).",
    "tool": "anomalies",
    "csv": "data/anomalies_TCW_Landsat_annual_1985-01-01_2025-12-31.csv",
    "png": "files/anomalies_TCW_Landsat_annual_1985-01-01_2025-12-31.png",
@@ -1090,6 +1085,23 @@
     17,
     20
    ],
+   "region_labels": {
+    "<1000|umbria|calizas_dolomias_y_detriticas": "North-facing, below 1,000 m",
+    "<1000|solana|calizas_dolomias_y_detriticas": "South-facing, below 1,000 m",
+    "<1000|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, below 1,000 m",
+    "1000-1200|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,000-1,200 m",
+    "1000-1200|solana|calizas_dolomias_y_detriticas": "South-facing, 1,000-1,200 m",
+    "1000-1200|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,000-1,200 m",
+    "1200-1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,200-1,400 m",
+    "1200-1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,200-1,400 m",
+    "1200-1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,200-1,400 m",
+    ">=1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,400 m or more",
+    ">=1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,400 m or more",
+    ">=1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,400 m or more",
+    "peridotitas": "Peridotites",
+    "pinsapar": "Pinsapo fir forest",
+    "quejigar_control": "Control oak forest"
+   },
    "manual": [
     {
      "variable": "TCW",
@@ -1100,10 +1112,10 @@
    ]
   },
   {
-   "id": "r12",
+   "id": "r11",
    "kind": "figure",
-   "title": "Anomalía del verdor del verano seco de 2023 (z del NDVI de Sentinel-2 frente a 2018-2021)",
-   "caption": "z del NDVI de verano de 2023 frente a 2018-2021 en el pinsapar: en rojo, menos verde que lo normal; en verde, más (de −5,2 a +5,2). El descenso se extiende por casi todo el pinsapar. Imagen de Earth Engine (vista previa, sin leyenda ni cifras por píxel).",
+   "title": "Greenness anomaly of the dry summer of 2023 (z of the Sentinel-2 NDVI against 2018-2021)",
+   "caption": "z of the summer NDVI of 2023 against 2018-2021 in the fir forest: red, less green than normal; green, more (from −5.2 to +5.2). The decline extends over almost the whole fir forest. Earth Engine image (preview, without a legend or values per pixel).",
    "tool": "compare_map",
    "image": "files/anomaly_NDVI_Sentinel-2_median.png",
    "file": "files/anomaly_NDVI_Sentinel-2_median.png",
@@ -1147,10 +1159,10 @@
    ]
   },
   {
-   "id": "r13",
+   "id": "r12",
    "kind": "map",
-   "title": "Estabilidad del verdor de cada píxel del pinsapar (CV entre años del EVI anual de Sentinel-2, 2018-2025)",
-   "caption": "Coeficiente de variación entre años de la media anual del EVI: más bajo, más estable. Mediana del 4,6 % (del 3,0 % en las solanas de 1.000-1.400 m al 6,8 % en las umbrías por debajo de 1.000 m); los píxeles por debajo de la mediana y sin tendencias de declive o estrés son el «refugio estable».",
+   "title": "Stability of the greenness of each pixel of the fir forest (interannual CV of the annual Sentinel-2 EVI, 2018-2025)",
+   "caption": "Interannual coefficient of variation of the annual mean EVI: lower, more stable. Median of 4.6 % (from 3.0 % on the south-facing slopes of 1,000-1,400 m to 6.8 % on the north-facing slopes below 1,000 m); the pixels below the median and without trends of decline or stress are the «stable refuge».",
    "tool": "download_image",
    "cog": "maps/EVI_Sentinel-2_mean_2018-01-01_2025-12-31.tif",
    "nodata": -9999,
@@ -1254,11 +1266,11 @@
    ]
   },
   {
-   "id": "r14",
+   "id": "r13",
    "kind": "chart",
    "chart": "trends",
-   "title": "Déficit hídrico climático anual en el parque (CWD de TerraClimate, 1985-2024)",
-   "caption": "+2,73 mm por año (p = 0,020, Hamed y Rao). Píxeles de 4,6 km, mayores que muchos rodales: solo contexto.",
+   "title": "Annual climatic water deficit in the park (TerraClimate CWD, 1985-2024)",
+   "caption": "+2.73 mm per year (p = 0.020, Hamed and Rao). Pixels of 4.6 km, larger than many stands: context only.",
    "tool": "trend_table",
    "csv": "data/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
    "png": "files/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
@@ -1293,6 +1305,23 @@
     21,
     23
    ],
+   "region_labels": {
+    "<1000|umbria|calizas_dolomias_y_detriticas": "North-facing, below 1,000 m",
+    "<1000|solana|calizas_dolomias_y_detriticas": "South-facing, below 1,000 m",
+    "<1000|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, below 1,000 m",
+    "1000-1200|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,000-1,200 m",
+    "1000-1200|solana|calizas_dolomias_y_detriticas": "South-facing, 1,000-1,200 m",
+    "1000-1200|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,000-1,200 m",
+    "1200-1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,200-1,400 m",
+    "1200-1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,200-1,400 m",
+    "1200-1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,200-1,400 m",
+    ">=1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,400 m or more",
+    ">=1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,400 m or more",
+    ">=1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,400 m or more",
+    "peridotitas": "Peridotites",
+    "pinsapar": "Pinsapo fir forest",
+    "quejigar_control": "Control oak forest"
+   },
    "manual": [
     {
      "variable": "CWD",
@@ -1303,11 +1332,11 @@
    ]
   },
   {
-   "id": "r15",
+   "id": "r14",
    "kind": "chart",
    "chart": "trends",
-   "title": "Temperatura máxima de verano en el parque (junio-agosto, ERA5-Land, 1985-2025)",
-   "caption": "+0,064 °C por año (p = 0,0001, Hamed y Rao). Píxeles de unos 11 km: solo contexto.",
+   "title": "Maximum summer temperature in the park (June-August, ERA5-Land, 1985-2025)",
+   "caption": "+0.064 °C per year (p = 0.0001, Hamed and Rao). Pixels of about 11 km: context only.",
    "tool": "trend_table",
    "csv": "data/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.csv",
    "png": "files/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.png",
@@ -1347,6 +1376,23 @@
     21,
     23
    ],
+   "region_labels": {
+    "<1000|umbria|calizas_dolomias_y_detriticas": "North-facing, below 1,000 m",
+    "<1000|solana|calizas_dolomias_y_detriticas": "South-facing, below 1,000 m",
+    "<1000|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, below 1,000 m",
+    "1000-1200|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,000-1,200 m",
+    "1000-1200|solana|calizas_dolomias_y_detriticas": "South-facing, 1,000-1,200 m",
+    "1000-1200|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,000-1,200 m",
+    "1200-1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,200-1,400 m",
+    "1200-1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,200-1,400 m",
+    "1200-1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,200-1,400 m",
+    ">=1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,400 m or more",
+    ">=1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,400 m or more",
+    ">=1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,400 m or more",
+    "peridotitas": "Peridotites",
+    "pinsapar": "Pinsapo fir forest",
+    "quejigar_control": "Control oak forest"
+   },
    "manual": [
     {
      "variable": "TMAX",
@@ -1357,11 +1403,11 @@
    ]
   },
   {
-   "id": "r16",
+   "id": "r15",
    "kind": "chart",
    "chart": "trends",
-   "title": "Precipitación anual en el parque (TerraClimate, 1985-2024)",
-   "caption": "−1,36 mm por año (p = 0,44): sin tendencia significativa.",
+   "title": "Annual precipitation in the park (TerraClimate, 1985-2024)",
+   "caption": "−1.36 mm per year (p = 0.44): no significant trend.",
    "tool": "trend_table",
    "csv": "data/trend_PRECIP_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
    "png": "files/trend_PRECIP_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
@@ -1396,6 +1442,23 @@
     21,
     23
    ],
+   "region_labels": {
+    "<1000|umbria|calizas_dolomias_y_detriticas": "North-facing, below 1,000 m",
+    "<1000|solana|calizas_dolomias_y_detriticas": "South-facing, below 1,000 m",
+    "<1000|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, below 1,000 m",
+    "1000-1200|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,000-1,200 m",
+    "1000-1200|solana|calizas_dolomias_y_detriticas": "South-facing, 1,000-1,200 m",
+    "1000-1200|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,000-1,200 m",
+    "1200-1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,200-1,400 m",
+    "1200-1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,200-1,400 m",
+    "1200-1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,200-1,400 m",
+    ">=1400|umbria|calizas_dolomias_y_detriticas": "North-facing, 1,400 m or more",
+    ">=1400|solana|calizas_dolomias_y_detriticas": "South-facing, 1,400 m or more",
+    ">=1400|este_oeste|calizas_dolomias_y_detriticas": "East/west-facing, 1,400 m or more",
+    "peridotitas": "Peridotites",
+    "pinsapar": "Pinsapo fir forest",
+    "quejigar_control": "Control oak forest"
+   },
    "manual": [
     {
      "variable": "PRECIP",
@@ -1408,194 +1471,182 @@
  ],
  "files": [
   {
-   "path": "files/mapa_clases_candidatos.png",
-   "title": "Figure (PNG): Clases del pinsapar en 2017-2025 y candidatos para la gestión",
+   "path": "files/mapa_clases_pinsapar.png",
+   "title": "Figure (PNG): Classes of the pinsapo fir forest in 2017-2025",
    "type": "PNG",
-   "bytes": 265582
+   "bytes": 118499
   },
   {
    "path": "maps/clases_pinsapar.tif",
-   "title": "Map (GeoTIFF): Mapa de las clases del pinsapar (Sentinel-2, 2017-2025)",
+   "title": "Map (GeoTIFF): Map of the classes of the pinsapo fir forest (Sentinel-2, 2017-2025)",
    "type": "GeoTIFF",
    "bytes": 69684
   },
   {
-   "path": "maps/candidatos_gestion.tif",
-   "title": "Map (GeoTIFF): Mapa de los candidatos para la gestión, hipótesis para revisar en el campo",
-   "type": "GeoTIFF",
-   "bytes": 40646
-  },
-  {
    "path": "files/barras_clases.png",
-   "title": "Figure (PNG): Declive o estrés y refugio por franja de altitud, densidad y orientación",
+   "title": "Figure (PNG): Decline or stress and refuge by elevation band, density and aspect",
    "type": "PNG",
-   "bytes": 62245
+   "bytes": 59325
   },
   {
    "path": "data/resumen_por_franja_x_orientacion.csv",
-   "title": "Table (CSV): Clases y tendencias de 2017-2025 por franja de altitud y orientación",
+   "title": "Table (CSV): Classes and trends of 2017-2025 by elevation band and aspect",
    "type": "CSV",
-   "bytes": 1354
+   "bytes": 1396
   },
   {
    "path": "maps/trend_NDVI_Sentinel-2_annual_2017-01-01_2025-12-31.tif",
-   "title": "Map (GeoTIFF): Tendencia del verdor de verano de cada píxel del pinsapar (NDVI de Sentinel-2, 2017-2025)",
+   "title": "Map (GeoTIFF): Trend of the summer greenness of each pixel of the fir forest (Sentinel-2 NDVI, 2017-2025)",
    "type": "GeoTIFF",
    "bytes": 3698787
   },
   {
    "path": "maps/trend_MSI_Sentinel-2_annual_2017-01-01_2025-12-31.tif",
-   "title": "Map (GeoTIFF): Tendencia del estrés hídrico de verano de cada píxel del pinsapar (MSI de Sentinel-2, 2017-2025)",
+   "title": "Map (GeoTIFF): Trend of the summer water stress of each pixel of the fir forest (Sentinel-2 MSI, 2017-2025)",
    "type": "GeoTIFF",
    "bytes": 3607855
   },
   {
    "path": "data/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
-   "title": "Table (CSV): Tendencia del verdor de verano de cada estrato del pinsapar y del quejigar (NDVI de Landsat armonizado, 1985-2025)",
+   "title": "Table (CSV): Trend of the summer greenness of each stratum of the fir forest and of the oak forest (harmonized Landsat NDVI, 1985-2025)",
    "type": "CSV",
    "bytes": 3591
   },
   {
    "path": "files/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
-   "title": "Chart (PNG): Tendencia del verdor de verano de cada estrato del pinsapar y del quejigar (NDVI de Landsat armonizado, 1985-2025)",
+   "title": "Chart (PNG): Trend of the summer greenness of each stratum of the fir forest and of the oak forest (harmonized Landsat NDVI, 1985-2025)",
    "type": "PNG",
    "bytes": 164263
   },
   {
    "path": "data/anomalies_NDVI_Landsat_annual_1985-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Verdor de cada verano del pinsapar y del quejigar (NDVI de Landsat, 1985-2025)",
+   "title": "Table (CSV): Greenness of each summer of the fir forest and of the oak forest (Landsat NDVI, 1985-2025)",
    "type": "CSV",
    "bytes": 14359
   },
   {
    "path": "files/anomalies_NDVI_Landsat_annual_1985-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Verdor de cada verano del pinsapar y del quejigar (NDVI de Landsat, 1985-2025)",
+   "title": "Chart (PNG): Greenness of each summer of the fir forest and of the oak forest (Landsat NDVI, 1985-2025)",
    "type": "PNG",
    "bytes": 48086
   },
   {
    "path": "data/anomalies_MSI_Landsat_annual_1985-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Estrés hídrico de cada verano del pinsapar y del quejigar (MSI de Landsat, 1985-2025)",
+   "title": "Table (CSV): Water stress of each summer of the fir forest and of the oak forest (Landsat MSI, 1985-2025)",
    "type": "CSV",
    "bytes": 14120
   },
   {
    "path": "files/anomalies_MSI_Landsat_annual_1985-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Estrés hídrico de cada verano del pinsapar y del quejigar (MSI de Landsat, 1985-2025)",
+   "title": "Chart (PNG): Water stress of each summer of the fir forest and of the oak forest (Landsat MSI, 1985-2025)",
    "type": "PNG",
    "bytes": 46792
   },
   {
    "path": "data/anomalies_TCW_Landsat_annual_1985-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Humedad del dosel de cada verano del pinsapar y del quejigar (TCW de Landsat, 1985-2025)",
+   "title": "Table (CSV): Canopy moisture of each summer of the fir forest and of the oak forest (Landsat TCW, 1985-2025)",
    "type": "CSV",
    "bytes": 14489
   },
   {
    "path": "files/anomalies_TCW_Landsat_annual_1985-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Humedad del dosel de cada verano del pinsapar y del quejigar (TCW de Landsat, 1985-2025)",
+   "title": "Chart (PNG): Canopy moisture of each summer of the fir forest and of the oak forest (Landsat TCW, 1985-2025)",
    "type": "PNG",
    "bytes": 49968
   },
   {
    "path": "files/anomaly_NDVI_Sentinel-2_median.png",
-   "title": "Figure (PNG): Anomalía del verdor del verano seco de 2023 (z del NDVI de Sentinel-2 frente a 2018-2021)",
+   "title": "Figure (PNG): Greenness anomaly of the dry summer of 2023 (z of the Sentinel-2 NDVI against 2018-2021)",
    "type": "PNG",
    "bytes": 79757
   },
   {
    "path": "maps/EVI_Sentinel-2_mean_2018-01-01_2025-12-31.tif",
-   "title": "Map (GeoTIFF): Estabilidad del verdor de cada píxel del pinsapar (CV entre años del EVI anual de Sentinel-2, 2018-2025)",
+   "title": "Map (GeoTIFF): Stability of the greenness of each pixel of the fir forest (interannual CV of the annual Sentinel-2 EVI, 2018-2025)",
    "type": "GeoTIFF",
    "bytes": 820809
   },
   {
    "path": "data/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
-   "title": "Table (CSV): Déficit hídrico climático anual en el parque (CWD de TerraClimate, 1985-2024)",
+   "title": "Table (CSV): Annual climatic water deficit in the park (TerraClimate CWD, 1985-2024)",
    "type": "CSV",
    "bytes": 367
   },
   {
    "path": "files/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
-   "title": "Chart (PNG): Déficit hídrico climático anual en el parque (CWD de TerraClimate, 1985-2024)",
+   "title": "Chart (PNG): Annual climatic water deficit in the park (TerraClimate CWD, 1985-2024)",
    "type": "PNG",
    "bytes": 35660
   },
   {
    "path": "data/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.csv",
-   "title": "Table (CSV): Temperatura máxima de verano en el parque (junio-agosto, ERA5-Land, 1985-2025)",
+   "title": "Table (CSV): Maximum summer temperature in the park (June-August, ERA5-Land, 1985-2025)",
    "type": "CSV",
    "bytes": 375
   },
   {
    "path": "files/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.png",
-   "title": "Chart (PNG): Temperatura máxima de verano en el parque (junio-agosto, ERA5-Land, 1985-2025)",
+   "title": "Chart (PNG): Maximum summer temperature in the park (June-August, ERA5-Land, 1985-2025)",
    "type": "PNG",
    "bytes": 36784
   },
   {
    "path": "data/trend_PRECIP_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
-   "title": "Table (CSV): Precipitación anual en el parque (TerraClimate, 1985-2024)",
+   "title": "Table (CSV): Annual precipitation in the park (TerraClimate, 1985-2024)",
    "type": "CSV",
    "bytes": 391
   },
   {
    "path": "files/trend_PRECIP_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
-   "title": "Chart (PNG): Precipitación anual en el parque (TerraClimate, 1985-2024)",
+   "title": "Chart (PNG): Annual precipitation in the park (TerraClimate, 1985-2024)",
    "type": "PNG",
    "bytes": 31932
   },
   {
    "path": "files/anomalias_sin_tendencia_ndvi.csv",
-   "title": "Anomalías del NDVI de verano sin tendencia, pinsapar y quejigar (CSV)",
+   "title": "Detrended anomalies of the summer NDVI, fir forest and oak forest (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 6320
   },
   {
    "path": "files/anomalias_sin_tendencia_msi.csv",
-   "title": "Anomalías del MSI de verano sin tendencia, pinsapar y quejigar (CSV)",
+   "title": "Detrended anomalies of the summer MSI, fir forest and oak forest (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 6223
   },
   {
    "path": "files/anomalias_sin_tendencia_tcw.csv",
-   "title": "Anomalías del TCW de verano sin tendencia, pinsapar y quejigar (CSV)",
+   "title": "Detrended anomalies of the summer TCW, fir forest and oak forest (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 6318
   },
   {
    "path": "files/resumen_por_cubierta_2000.csv",
-   "title": "Clases y tendencias de 2017-2025 por cubierta arbórea de 2000 (CSV)",
+   "title": "Classes and trends of 2017-2025 by tree cover of 2000 (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 524
   },
   {
    "path": "files/resumen_por_altura_dosel.csv",
-   "title": "Clases y tendencias de 2017-2025 por altura del dosel (CSV)",
+   "title": "Classes and trends of 2017-2025 by canopy height (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 521
   },
   {
    "path": "files/resumen_por_litologia.csv",
-   "title": "Clases y tendencias de 2017-2025 por litología (CSV)",
+   "title": "Classes and trends of 2017-2025 by lithology (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 378
   },
   {
-   "path": "files/resumen_pixeles.json",
-   "title": "Resumen del análisis por píxel (JSON)",
-   "type": "JSON",
-   "bytes": 13329
-  },
-  {
    "path": "files/pinsapar_y_quejigar.gpkg",
-   "title": "El pinsapar reconstruido y el quejigar de control (GeoPackage)",
+   "title": "The rebuilt fir forest and the control oak forest (GeoPackage)",
    "type": "GPKG",
    "bytes": 1204224
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

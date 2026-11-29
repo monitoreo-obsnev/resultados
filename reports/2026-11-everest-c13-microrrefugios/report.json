@@ -1,29 +1,30 @@
 {
  "schema": 1,
  "id": "2026-11-everest-c13-microrrefugios",
- "title": "¿Qué rincones de las cumbres mantienen la nieve hasta tarde y se calientan menos desde 1985, y coinciden con la flora de cumbre y las mariposas de montaña que resisten?",
+ "lang": "en",
+ "title": "Which corners of the summits keep their snow until late and have warmed less since 1985, and do they match the summit flora and mountain butterflies that persist?",
  "question": null,
- "summary": "Resultados principales. En las cumbres de los cuatro parques la nieve se va antes y las noches de verano son más cálidas que hace décadas. El día medio en que se va la nieve (Landsat, 1985-2025) se adelanta entre 0,4 y 0,8 días por año (unas 2 a 4 semanas en 40 años), de forma significativa en los cuatro. La temperatura nocturna de la superficie en julio-agosto (MODIS) sube entre 0,07 y 0,10 °C por año de 2000 a 2021, y MODIS Aqua da una subida parecida de 2003 a 2025 (0,07 a 0,10 °C por año); la cifra de 2000-2025 de MODIS Terra (0,11 a 0,13) está inflada porque su paso nocturno se ha adelantado desde 2022. Aun así quedan refugios: los píxeles de 30 m que hoy pierden la nieve tarde (el 25 % más tardío de su zona), cuyo deshielo no se ha adelantado de forma significativa y cuya superficie de verano se ha calentado menos que la mediana son entre el 4,8 % de la zona de cumbre (Guadarrama, 275 ha) y el 10,5 % (Ordesa, 153 ha); 430 ha en Sierra Nevada y 290 ha en Aigüestortes. Están sobre todo en las laderas norte y este y, salvo en Sierra Nevada, en las vaguadas. Muchos son roca o nieve casi permanente: con plantas (NDVI de verano de 0,1 o más) quedan 23 ha en Sierra Nevada, 39 en Ordesa, 141 en Aigüestortes y 274 en Guadarrama. El cruce con las especies es débil por falta de citas precisas en las cumbres; solo Plantago nivalis aparece en refugios con plantas más de lo esperado (3 de 28 celdas). Los refugios no están validados en campo. Medidas propuestas para los gestores (deducidas de estos resultados, sin evaluar su coste): (1) usar los mapas de refugio para poner los sensores de temperatura del suelo, las parcelas de flora de neveros y los transectos de mariposas y comprobar que son refugios reales; (2) proteger del pisoteo, del pastoreo intensivo y de nuevas pistas las manchas de refugio con plantas (umbrías y vaguadas altas) y recoger en ellas semilla de las especies de neveros para su conservación fuera del parque; y (3) usar el resultado para priorizar, no como delimitación: es relativo dentro de cada parque.",
- "answer": "1. Qué se ha medido. Las zonas de cumbre son los píxeles de cada parque por encima de la cota del piso crioromediterráneo o alpino de cada sierra (elegida por el analista): Sierra Nevada por encima de 2.800 m, Guadarrama de 2.000 m y Ordesa y Aigüestortes de 2.500 m. En cada una se calcularon con MonitorEO las tendencias de la zona y de cada píxel de 30 m del día de deshielo (SMOD) y de la temperatura de la superficie de julio-agosto (LST) de Landsat de 1985 a 2025, la LST nocturna de MODIS y los mapas actuales del deshielo y del verdor de Sentinel-2 y de la LST nocturna de ECOSTRESS. Con ellos se hizo fuera de MonitorEO un índice de refugio por píxel y se cruzó con las citas precisas de flora y mariposas de GBIF.\n\n2. La nieve se va antes en las cuatro cumbres (SMOD de Landsat, 1985-2025; pendiente de Sen y Mann-Kendall de Hamed y Rao). Sierra Nevada −0,61 días por año (p = 0,011), Guadarrama −0,78 (p = 0,045), Ordesa −0,41 (p = 0,034) y Aigüestortes −0,63 (p < 0,001). Los días con nieve (SCD de Landsat, una estimación gruesa) bajan en Sierra Nevada (−0,84 días por año, p = 0,005) y en Guadarrama (−1,48, p = 0,004), y no de forma significativa en Ordesa y Aigüestortes. Píxel a píxel, el deshielo se adelanta de forma significativa en el 16,1 % de la cumbre de Sierra Nevada, el 29,9 % de Guadarrama, el 28,6 % de Ordesa y el 41,8 % de Aigüestortes.\n\n3. Las noches de verano de las cumbres se calientan. La LST nocturna de julio-agosto de MODIS Terra de 2000 a 2025 sube +0,109 °C por año en Sierra Nevada, +0,130 en Guadarrama, +0,117 en Ordesa y +0,108 en Aigüestortes (todas p < 0,001; recálculo con MonitorEO 0.3.100, con MODIS en su malla nativa y el filtro de nieve, que cambian la tendencia en 0,003 °C por año o menos). Pero el paso nocturno de Terra se ha adelantado: estaba hacia las 22,0 h solares en 2000-2021 y pasó a 21,5-21,6 h en 2023, 21,2-21,4 h en 2024 y 20,8-20,9 h en 2025, y un paso más temprano mide una superficie menos enfriada. Sin esos años (2000-2021), la subida es un 20-35 % menor: +0,073 °C por año en Sierra Nevada, +0,104 en Guadarrama, +0,082 en Ordesa y +0,070 en Aigüestortes (p de 0,004 o menos). MODIS Aqua, que no tiene esa deriva, da de 2003 a 2025 +0,068, +0,096, +0,090 y +0,089 °C por año (p de 0,011 o menos): el calentamiento nocturno se confirma con dos satélites, y la cifra fiable es la de hasta 2021 o la de Aqua. La LST diurna de Landsat sube aún más (p. ej. +0,197 °C por año en Sierra Nevada), demasiado para ser solo calentamiento: incluye el salto de Landsat 5 a Landsat 8/9 y la menor nieve, y solo se usa para comparar píxeles dentro de cada zona.\n\n4. Dónde quedan refugios. Refugio estricto: el píxel con el deshielo actual de Sentinel-2 (2017-2025) en el 25 % más tardío de su zona, sin adelanto significativo del deshielo y con una pendiente de la LST de verano no mayor que la mediana de la zona. Son 430,5 ha en Sierra Nevada (9,3 % de las 4.653 ha válidas), 275,1 ha en Guadarrama (4,8 % de 5.758 ha), 152,5 ha en Ordesa (10,5 % de 1.448 ha) y 289,9 ha en Aigüestortes (5,8 % de 4.984 ha). En laderas norte y este frente a sur y oeste: Sierra Nevada 15,4 y 18,6 % frente a 4,2 y 1,6 %; Guadarrama 6,4 y 7,4 % frente a 2,0 y 3,7 %; Ordesa 12,6 y 16,7 % frente a 11,2 y 3,7 %; Aigüestortes 7,3 y 9,8 % frente a 5,4 y 2,0 %. Las laderas este tienen además la menor pendiente de la LST en los cuatro parques. En Guadarrama, Ordesa y Aigüestortes el refugio crece de las crestas a las vaguadas (de 3,7 a 6,2 %, de 5,2 a 18,1 % y de 3,8 a 8,2 %); en Sierra Nevada al revés (12,6 % en crestas y 6,9 % en vaguadas), aunque sus refugios con plantas sí están más en las vaguadas (de 0,3 a 0,8 %).\n\n5. Muchos refugios nivales tienen pocas plantas. Donde la nieve dura más hay menos verdor en verano (Spearman entre el deshielo y el NDVI: −0,50 en Sierra Nevada, −0,17 en Guadarrama, −0,43 en Ordesa y −0,55 en Aigüestortes), como en el «espacio deshielo-biomasa» de Dedieu et al. (2016). Exigiendo además vegetación (NDVI de julio-agosto de 0,1 o más), los refugios con plantas son 23,4 ha en Sierra Nevada (0,5 %), 274,2 ha en Guadarrama (4,8 %, donde casi toda la cumbre es pasto), 38,8 ha en Ordesa (2,7 %) y 141,3 ha en Aigüestortes (2,8 %). Las noches de verano de ECOSTRESS (70 m) son más frías en los refugios que en el resto en Ordesa (7,1 frente a 9,3 °C) y algo en Aigüestortes (9,6 frente a 9,95 °C), pero no en Guadarrama (11,5 °C) ni en Sierra Nevada (6,7 frente a 6,8 °C).\n\n6. Cruce con las especies (GBIF, citas con 100 m de incertidumbre o menos). En Sierra Nevada, 3 de las 28 celdas con Plantago nivalis caen en refugios con plantas, que solo ocupan el 0,5 % de la cumbre (más de lo esperado por azar, binomial p = 0,0004), pero el índice continuo de sus celdas (0,52) no difiere del de la zona (0,49; p = 0,19). Parnassius apollo en Guadarrama (11 celdas) no cae en refugios (índice 0,43 frente a 0,50; p = 0,85). En Ordesa solo hay 3 celdas de Androsace ciliata y 1 de Erebia lefebvrei, y no hay citas útiles de Agriades zullichi ni de P. apollo en Sierra Nevada ni de las especies de Aigüestortes: con tan pocas citas no se puede concluir.",
- "method": "Zonas de cumbre: región de MonitorEO por el ID de la WDPA de cada parque (389011, 555546231, 893 y 196014) con where de ELEVATION de Copernicus por encima de 2.800, 2.000, 2.500 y 2.500 m.\n\nHerramientas de MonitorEO (0.3.96; las tendencias de la LST nocturna de MODIS, también con 0.3.100): image_count del NDSI de Landsat de 1985 a 2025 (1 de enero-31 de agosto; 1.115 a 2.082 escenas por zona) y de la LST nocturna de ECOSTRESS de julio-agosto de 2018 a 2025; trend_table anual (Mann-Kendall modificado de Hamed y Rao y pendiente de Sen) del SMOD (métrica melt), de los SCD (métrica days) y de la LST de julio-agosto (mediana) de Landsat de 1985 a 2025 y de la LST nocturna de julio-agosto de MODIS Terra (MOD11A1) de 2000 a 2025; con 0.3.100, la misma de 2000 a 2025 y de 2000 a 2021 y la de MODIS Aqua (MYD11A1, paso hacia la 01:30) de 2003 a 2025; download_trend (Mann-Kendall, 30 m) del SMOD y de la LST de julio-agosto de Landsat de 1985 a 2025 (en Sierra Nevada la del SMOD dio «User memory limit exceeded» y se partió en dos rectángulos, oeste y este, con la misma cota); download_image del SMOD medio de Sentinel-2 de 2017 a 2025, del NDVI de Sentinel-2 de julio-agosto, de la LST nocturna de ECOSTRESS de julio-agosto de 2018 a 2025 (70 m), de la ELEVATION (Copernicus DEM) y del TWI (MERIT Hydro, 90 m). La revisión del 2026-11-28 añadió la serie anual de la hora de paso nocturna de MOD11A1 (banda Night_view_time) por encima de 2.500 m. Avisos de las herramientas: Sentinel-2 SR empieza el 2017-03-28 y ECOSTRESS el 2018-07-09, así que los primeros días de los periodos pedidos no tienen datos. De las 54 llamadas, 53 terminaron sin error.\n\nÍndice de refugio (fuera de MonitorEO, con Python, en cada píxel con al menos 10 años de dato en las dos tendencias): (a) SMOD de Sentinel-2 en el percentil 75 de la zona o más; (b) sin adelanto significativo del SMOD (no: pendiente negativa con p < 0,05); (c) pendiente de la LST no mayor que la mediana de la zona. Refugio estricto = a, b y c; refugio con plantas = estricto y NDVI de 0,1 o más. Índice continuo de 0 a 1 = media de los rangos percentiles del SMOD actual, de la pendiente del SMOD, de la pendiente de la LST (invertida) y de la LST nocturna de ECOSTRESS (invertida). La orientación se calcula del DEM y el TWI se reparte en terciles de cada zona. Especies: citas de GBIF con incertidumbre de 100 m o menos dentro de los píxeles válidos; se compara el índice de sus celdas con el de la zona (Mann-Whitney) y la parte de celdas en refugio con la de la zona (binomial unilateral, con scipy).",
+ "summary": "Main results (partial case). On the summits of the four parks the snow melts earlier and summer nights are warmer than decades ago. The mean snow melt-out day (Landsat, 1985-2025) is advancing by 0.4 to 0.8 days per year (about 2 to 4 weeks in 40 years), significantly in all four. The night-time land surface temperature in July-August (MODIS) rises by 0.07 to 0.10 °C per year from 2000 to 2021, and MODIS Aqua gives a similar rise from 2003 to 2025 (0.07 to 0.10 °C per year); the 2000-2025 figure of MODIS Terra (0.11 to 0.13) is inflated because its night-time overpass has been getting earlier since 2022. Even so, refuges remain: the 30 m pixels that today lose their snow late (the latest 25 % of their zone), whose melt-out has not advanced significantly and whose summer surface has warmed less than the median make up between 4.8 % of the summit zone (Guadarrama, 275 ha) and 10.5 % (Ordesa, 153 ha); 430 ha in Sierra Nevada and 290 ha in Aigüestortes. They lie mostly on north- and east-facing slopes and, except in Sierra Nevada, in the hollows. Many are rock or almost permanent snow: with plants (summer NDVI of 0.1 or more) there remain 23 ha in Sierra Nevada, 39 in Ordesa, 141 in Aigüestortes and 274 in Guadarrama. The overlap with the species is weak for lack of precise records on the summits; only Plantago nivalis occurs in refuges with plants more often than expected (3 of 28 cells). It is a partial case: the refuges are not validated in the field (no open data of soil temperature sensors or of the GLORIA summits were found) and the GBIF records come from its search API, not from a download with a DOI. The refuges are relative to each summit zone and depend on the chosen thresholds, and the temperature is that of the surface, not of the air.",
+ "answer": "1. What was measured. The summit zones are the pixels of each park above the elevation of the cryoromediterranean or alpine belt of each range (chosen by the analyst): Sierra Nevada above 2,800 m, Guadarrama above 2,000 m and Ordesa and Aigüestortes above 2,500 m. In each one, MonitorEO computed the trends of the zone and of each 30 m pixel of the snow melt-out day (SMOD) and of the July-August land surface temperature (LST) of Landsat from 1985 to 2025, the night-time LST of MODIS, and the current maps of melt-out and greenness of Sentinel-2 and of the night-time LST of ECOSTRESS. With them, a per-pixel refuge index was built outside MonitorEO and crossed with the precise records of flora and butterflies from GBIF.\n\n2. The snow melts earlier on all four summits (Landsat SMOD, 1985-2025; Sen's slope and Mann-Kendall of Hamed and Rao). Sierra Nevada −0.61 days per year (p = 0.011), Guadarrama −0.78 (p = 0.045), Ordesa −0.41 (p = 0.034) and Aigüestortes −0.63 (p < 0.001). The snow cover days (Landsat SCD, a rough estimate) go down in Sierra Nevada (−0.84 days per year, p = 0.005) and in Guadarrama (−1.48, p = 0.004), and not significantly in Ordesa and Aigüestortes. Pixel by pixel, melt-out advances significantly in 16.1 % of the summit of Sierra Nevada, 29.9 % of Guadarrama, 28.6 % of Ordesa and 41.8 % of Aigüestortes.\n\n3. Summer nights on the summits are warming. The July-August night-time LST of MODIS Terra from 2000 to 2025 rises by +0.109 °C per year in Sierra Nevada, +0.130 in Guadarrama, +0.117 in Ordesa and +0.108 in Aigüestortes (all p < 0.001; with MODIS on its native grid and the snow filter). But the night-time overpass of Terra has moved earlier: it was at about 22.0 h solar time in 2000-2021 and moved to 21.5-21.6 h in 2023, 21.2-21.4 h in 2024 and 20.8-20.9 h in 2025, and an earlier overpass measures a surface that has cooled less. Without those years (2000-2021), the rise is 20-35 % smaller: +0.073 °C per year in Sierra Nevada, +0.104 in Guadarrama, +0.082 in Ordesa and +0.070 in Aigüestortes (p < 0.005). MODIS Aqua, which does not have that drift, gives +0.068, +0.096, +0.090 and +0.089 °C per year from 2003 to 2025 (p of 0.011 or less): the night-time warming is confirmed by two satellites, and the reliable figure is the one up to 2021 or that of Aqua. The daytime Landsat LST rises even more (e.g. +0.197 °C per year in Sierra Nevada), too much to be warming alone: it includes the jump from Landsat 5 to Landsat 8/9 and the reduced snow, and it is used only to compare pixels within each zone.\n\n4. Where refuges remain. Strict refuge: a pixel whose current Sentinel-2 melt-out (2017-2025) is in the latest 25 % of its zone, without a significant advance of melt-out and with a summer LST slope no greater than the median of the zone. They cover 430.5 ha in Sierra Nevada (9.3 % of the 4,653 valid ha), 275.1 ha in Guadarrama (4.8 % of 5,758 ha), 152.5 ha in Ordesa (10.5 % of 1,448 ha) and 289.9 ha in Aigüestortes (5.8 % of 4,984 ha). On north- and east-facing slopes against south- and west-facing ones: Sierra Nevada 15.4 and 18.6 % against 4.2 and 1.6 %; Guadarrama 6.4 and 7.4 % against 2.0 and 3.7 %; Ordesa 12.6 and 16.7 % against 11.2 and 3.7 %; Aigüestortes 7.3 and 9.8 % against 5.4 and 2.0 %. East-facing slopes also have the smallest LST slope in all four parks. In Guadarrama, Ordesa and Aigüestortes the refuge share grows from the ridges to the hollows (from 3.7 to 6.2 %, from 5.2 to 18.1 % and from 3.8 to 8.2 %); in Sierra Nevada the other way round (12.6 % on ridges and 6.9 % in hollows), although its refuges with plants are indeed more frequent in the hollows (from 0.3 to 0.8 %).\n\n5. Many snow refuges have few plants. Where snow lasts longer there is less summer greenness (Spearman between melt-out and NDVI: −0.50 in Sierra Nevada, −0.17 in Guadarrama, −0.43 in Ordesa and −0.55 in Aigüestortes), as in the «melt-out-biomass space» of Dedieu et al. (2016). Also requiring vegetation (July-August NDVI of 0.1 or more), the refuges with plants are 23.4 ha in Sierra Nevada (0.5 %), 274.2 ha in Guadarrama (4.8 %, where almost the whole summit is grassland), 38.8 ha in Ordesa (2.7 %) and 141.3 ha in Aigüestortes (2.8 %). ECOSTRESS summer nights (70 m) are colder in the refuges than elsewhere in Ordesa (7.1 against 9.3 °C) and slightly in Aigüestortes (9.6 against 9.95 °C), but not in Guadarrama (11.5 °C) or in Sierra Nevada (6.7 against 6.8 °C).\n\n6. Overlap with the species (GBIF, records with an uncertainty of 100 m or less). In Sierra Nevada, 3 of the 28 cells with Plantago nivalis fall in refuges with plants, which cover only 0.5 % of the summit (more than expected by chance, binomial p = 0.0004), but the continuous index of its cells (0.52) does not differ from that of the zone (0.49; p = 0.19). Parnassius apollo in Guadarrama (11 cells) does not fall in refuges (index 0.43 against 0.50; p = 0.85). In Ordesa there are only 3 cells of Androsace ciliata and 1 of Erebia lefebvrei, and there are no useful records of Agriades zullichi or of P. apollo in Sierra Nevada, nor of the species of Aigüestortes: with so few records no conclusion can be drawn.",
+ "method": "Summit zones: MonitorEO region by the WDPA ID of each park (389011, 555546231, 893 and 196014) with a where on the Copernicus ELEVATION above 2,800, 2,000, 2,500 and 2,500 m.\n\nMonitorEO tools: image_count of the Landsat NDSI from 1985 to 2025 (1 January-31 August; 1,115 to 2,082 scenes per zone) and of the ECOSTRESS night-time LST of July-August from 2018 to 2025; annual trend_table (modified Mann-Kendall of Hamed and Rao and Sen's slope) of the SMOD (metric melt), of the SCD (metric days) and of the July-August LST (median) of Landsat from 1985 to 2025, and of the July-August night-time LST of MODIS Terra (MOD11A1) from 2000 to 2025 and from 2000 to 2021 and of MODIS Aqua (MYD11A1, overpass at about 01:30) from 2003 to 2025, with MODIS reduced on its native sinusoidal grid and the snow filter of MOD10A1 and MYD10A1 of the same day; download_trend (Mann-Kendall, 30 m) of the SMOD and of the July-August LST of Landsat from 1985 to 2025 (in Sierra Nevada the SMOD one gave «User memory limit exceeded» and was split into two rectangles, west and east, with the same elevation threshold); download_image of the mean SMOD of Sentinel-2 from 2017 to 2025, of the July-August Sentinel-2 NDVI, of the July-August ECOSTRESS night-time LST from 2018 to 2025 (70 m), of the ELEVATION (Copernicus DEM) and of the TWI (MERIT Hydro, 90 m). The review of 2026-11-28 added the annual series of the night-time overpass time of MOD11A1 (band Night_view_time) above 2,500 m. Warnings of the tools: Sentinel-2 SR starts on 2017-03-28 and ECOSTRESS on 2018-07-09, so the first days of the requested periods have no data. Of the 54 calls of the main computation, 53 finished without error.\n\nRefuge index (outside MonitorEO, with Python, in each pixel with at least 10 years of data in both trends): (a) Sentinel-2 SMOD at or above the 75th percentile of the zone; (b) no significant advance of the SMOD (not: negative slope with p < 0.05); (c) LST slope no greater than the median of the zone. Strict refuge = a, b and c; refuge with plants = strict and NDVI of 0.1 or more. Continuous index from 0 to 1 = mean of the percentile ranks of the current SMOD, of the SMOD slope, of the LST slope (inverted) and of the ECOSTRESS night-time LST (inverted). Aspect is computed from the DEM and the TWI is split into terciles of each zone. Species: GBIF records with an uncertainty of 100 m or less within the valid pixels; the index of their cells is compared with that of the zone (Mann-Whitney) and the share of cells in refuge with that of the zone (one-sided binomial, with scipy).",
  "sections": [
   {
-   "title": "Lo que no se ha comprobado y las limitaciones",
-   "text": "No hay validación de campo: no se encontraron datos abiertos de sensores de temperatura del suelo ni de las cumbres GLORIA con coordenadas descargables. Los refugios son hipótesis para dirigir el muestreo.\n\nLa LST es la de la superficie, no la del aire ni la del microhábitat. La de Landsat mezcla el salto de sensores (de Landsat 5 a 8/9, y el hueco del 2012-05-05 al 2013-03-18) y píxeles térmicos de 60-120 m remuestreados a 30 m: solo se usa de forma relativa dentro de cada zona. La LST nocturna de MODIS Terra de 2000-2025 está inflada por el adelanto de su hora de paso (unas 1,1 h en 2025); úsese la de 2000-2021 o la de Aqua. No se ha comprobado si la hora de paso de Aqua también cambia en los últimos años, y sus periodos no son idénticos (Aqua desde 2003). Las zonas de cumbre tienen solo unas decenas de píxeles de 1 km de MODIS, así que su media incluye bordes de cumbre.\n\nEl SMOD de Landsat es el día de una imagen (de 8 a 16 días entre pasadas, más con nubes). En Ordesa se descartaron 10.797 píxeles (el 40 % de la zona) por tener menos de 10 años de dato en alguna de las dos tendencias. El SMOD acaba el 31 de agosto: la nieve que no se va antes (neveros, glaciar de Monte Perdido) no tiene dato y no entra en el análisis. El SMOD corrige la sombra con el DEM, pero los píxeles más encajados, justo los refugios, pueden tener deshielos algo retrasados. Los días con nieve de Landsat son una estimación gruesa. El image_count del NDSI solo sirve como número de escenas, y el de la fracción de nieve no se pudo contar. ECOSTRESS tiene pocas noches de verano: 92 imágenes en Sierra Nevada (2019-2025) y 11-33 en los demás parques, con 5 de 8 veranos sin datos válidos.\n\nLas citas de GBIF están sesgadas a los senderos y hay pocas precisas en las cumbres; se obtuvieron con la API de búsqueda de GBIF (2026-11-28; 4.351 registros), sin DOI: para una versión final hay que repetirlas como descarga de GBIF y citar su DOI. No se usaron los transectos del BMS ni las citas de flora amenazada de las comunidades autónomas (no hay descarga abierta directa). El índice da el mismo peso a sus cuatro componentes; otros pesos o umbrales (percentil 75, NDVI 0,1, 10 años) y otras cotas de cumbre cambiarían las hectáreas.\n\nLo que haría falta: sensores de temperatura del suelo y datos de las cumbres GLORIA, las citas de flora amenazada de las comunidades autónomas y los transectos de mariposas, y en MonitorEO un índice de refugio por píxel y la orientación (ASPECT) como variable."
+   "title": "What has not been checked and the limitations",
+   "text": "There is no field validation: no open data of soil temperature sensors or of the GLORIA summits with downloadable coordinates were found. The refuges are hypotheses still to be tested.\n\nThe LST is that of the surface, not of the air or of the microhabitat. The Landsat one mixes the sensor jump (from Landsat 5 to 8/9, and the gap from 2012-05-05 to 2013-03-18) and thermal pixels of 60-120 m resampled to 30 m: it is used only in relative terms within each zone. The 2000-2025 night-time LST of MODIS Terra is inflated by the earlier overpass time (about 1.1 h in 2025); use the 2000-2021 one or that of Aqua. It has not been checked whether the overpass time of Aqua also changes in recent years, and their periods are not identical (Aqua from 2003). The summit zones have only a few tens of 1 km MODIS pixels, so their mean includes summit edges.\n\nThe Landsat SMOD is the date of one image (8 to 16 days between overpasses, more with clouds). In Ordesa 10,797 pixels (40 % of the zone) were discarded for having fewer than 10 years of data in one of the two trends. The SMOD ends on 31 August: snow that does not melt before (snow patches, the Monte Perdido glacier) has no data and does not enter the analysis. The SMOD corrects shadow with the DEM, but the most enclosed pixels, precisely the refuges, may have slightly delayed melt-out dates. The Landsat snow cover days are a rough estimate. The image_count of the NDSI only serves as a number of scenes, and that of the snow cover fraction could not be counted. ECOSTRESS has few summer nights: 92 images in Sierra Nevada (2019-2025) and 11-33 in the other parks, with 5 of 8 summers without valid data.\n\nThe GBIF records are biased towards trails and there are few precise ones on the summits; they were obtained with the GBIF search API (2026-11-28; 4,351 records), without a DOI: for a final version they must be repeated as a GBIF download and its DOI cited. The transects of the BMS (Butterfly Monitoring Scheme) and the records of threatened flora of the autonomous communities were not used (there is no direct open download). The index gives the same weight to its four components; other weights or thresholds (75th percentile, NDVI 0.1, 10 years) and other summit elevations would change the hectares.\n\nWhat would be needed: soil temperature sensors and data of the GLORIA summits, the records of threatened flora of the autonomous communities and the butterfly transects, and in MonitorEO a per-pixel refuge index and aspect (ASPECT) as a variable."
   },
   {
-   "title": "Qué dice la literatura",
-   "text": "La flora de las cumbres europeas se está desplazando hacia arriba y cambiando con el calentamiento (Pauli et al. 2012), y las comunidades de neveros son las más afectadas (Matteodo et al. 2016). La topografía crea diferencias de temperatura a escala de metros que amortiguan ese calentamiento (Scherrer y Körner 2011) y puede mantener microrrefugios (Dobrowski 2011). En Sierra de Guadarrama, las mariposas de montaña han subido su límite inferior y cambiado su composición con el calentamiento (Wilson et al. 2005, 2007). La duración de la nieve condiciona el hábitat de las plantas alpinas (Dedieu et al. 2016), y en los Alpes franceses y los Pirineos el día de deshielo se ha adelantado desde 1986 (Barrou Dumont et al. 2025), como aquí. scite señala citas en contra de Pauli et al. (2012), Wilson et al. (2005, 2007) y Dobrowski (2011); las mostradas no contradicen el uso que se hace aquí.\n\nBarrou Dumont, Z., et al. (2025). Trends in the annual snow melt-out day over the French Alps and Pyrenees from 38 years of high-resolution satellite data (1986–2023). The Cryosphere, 19(7), 2407–2429. https://doi.org/10.5194/tc-19-2407-2025\n\nDedieu, J.-P., et al. (2016). On the importance of high-resolution time series of optical imagery for quantifying the effects of snow cover duration on alpine plant habitat. Remote Sensing, 8(6), 481. https://doi.org/10.3390/rs8060481\n\nDobrowski, S. Z. (2011). A climatic basis for microrefugia: the influence of terrain on climate. Global Change Biology. https://doi.org/10.1111/j.1365-2486.2010.02263.x\n\nHamed, K. H., & Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204, 182–196. https://doi.org/10.1016/S0022-1694(97)00125-X\n\nMatteodo, M., et al. (2016). Snowbeds are more affected than other subalpine–alpine plant communities by climate change in the Swiss Alps. Ecology and Evolution. https://doi.org/10.1002/ece3.2354\n\nPauli, H., et al. (2012). Recent plant diversity changes on Europe's mountain summits. Science, 336, 353–355. https://doi.org/10.1126/science.1219033\n\nScherrer, D., & Körner, C. (2011). Topographically controlled thermal-habitat differentiation buffers alpine plant diversity against climate warming. Journal of Biogeography. https://doi.org/10.1111/j.1365-2699.2010.02407.x\n\nSen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63, 1379–1389. https://doi.org/10.1080/01621459.1968.10480934\n\nWilson, R. J., et al. (2005). Changes to the elevational limits and extent of species ranges associated with climate change. Ecology Letters. https://doi.org/10.1111/j.1461-0248.2005.00824.x\n\nWilson, R. J., et al. (2007). An elevational shift in butterfly species richness and composition accompanying recent climate change. Global Change Biology. https://doi.org/10.1111/j.1365-2486.2007.01418.x"
+   "title": "What the literature says",
+   "text": "The flora of European summits is shifting upwards and changing with warming (Pauli et al. 2012), and snowbed communities are the most affected (Matteodo et al. 2016). Topography creates temperature differences at the scale of metres that buffer that warming (Scherrer and Körner 2011) and can maintain microrefugia (Dobrowski 2011). In the Sierra de Guadarrama, mountain butterflies have raised their lower limit and changed their composition with warming (Wilson et al. 2005, 2007). Snow duration conditions the habitat of alpine plants (Dedieu et al. 2016), and in the French Alps and the Pyrenees the melt-out day has advanced since 1986 (Barrou Dumont et al. 2025), as here. scite reports contrasting citations of Pauli et al. (2012), Wilson et al. (2005, 2007) and Dobrowski (2011); those shown do not contradict the use made here.\n\nBarrou Dumont, Z., et al. (2025). Trends in the annual snow melt-out day over the French Alps and Pyrenees from 38 years of high-resolution satellite data (1986–2023). The Cryosphere, 19(7), 2407–2429. https://doi.org/10.5194/tc-19-2407-2025\n\nDedieu, J.-P., et al. (2016). On the importance of high-resolution time series of optical imagery for quantifying the effects of snow cover duration on alpine plant habitat. Remote Sensing, 8(6), 481. https://doi.org/10.3390/rs8060481\n\nDobrowski, S. Z. (2011). A climatic basis for microrefugia: the influence of terrain on climate. Global Change Biology. https://doi.org/10.1111/j.1365-2486.2010.02263.x\n\nHamed, K. H., & Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204, 182–196. https://doi.org/10.1016/S0022-1694(97)00125-X\n\nMatteodo, M., et al. (2016). Snowbeds are more affected than other subalpine–alpine plant communities by climate change in the Swiss Alps. Ecology and Evolution. https://doi.org/10.1002/ece3.2354\n\nPauli, H., et al. (2012). Recent plant diversity changes on Europe's mountain summits. Science, 336, 353–355. https://doi.org/10.1126/science.1219033\n\nScherrer, D., & Körner, C. (2011). Topographically controlled thermal-habitat differentiation buffers alpine plant diversity against climate warming. Journal of Biogeography. https://doi.org/10.1111/j.1365-2699.2010.02407.x\n\nSen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63, 1379–1389. https://doi.org/10.1080/01621459.1968.10480934\n\nWilson, R. J., et al. (2005). Changes to the elevational limits and extent of species ranges associated with climate change. Ecology Letters. https://doi.org/10.1111/j.1461-0248.2005.00824.x\n\nWilson, R. J., et al. (2007). An elevational shift in butterfly species richness and composition accompanying recent climate change. Global Change Biology. https://doi.org/10.1111/j.1365-2486.2007.01418.x"
   },
   {
-   "title": "Fuentes y referencias del texto",
-   "text": "Citas de especies: GBIF.org (2026-11-28), búsqueda de ocurrencias por su API de Parnassius apollo, Agriades zullichi, Plantago nivalis, Androsace ciliata y Erebia lefebvrei (4.351 registros, sin DOI).\n\nDatos y cálculo: Landsat Collection 2 Level-1 y Level-2 (cortesía del U.S. Geological Survey), Copernicus Sentinel-2 (2017-2025), MODIS MOD11A1 y MYD11A1 y su filtro de nieve MOD10A1 y MYD10A1 (NASA), ECOSTRESS (NASA LP DAAC), Copernicus DEM GLO-30 (Copernicus WorldDEM-30 © DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, proporcionado bajo COPERNICUS por la Unión Europea y la ESA) y MERIT Hydro v1.0.1 (Yamazaki et al. 2019; CC BY-NC 4.0 u ODbL 1.0), con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). Los mapas de refugio y sus tablas se hicieron fuera de MonitorEO con esos GeoTIFF. Los DOI de la literatura se verificaron con scite el 2026-11-28. Las referencias de los datos y los métodos que devuelve cada herramienta, con sus créditos, están al final de la página."
+   "title": "Sources and references of the text",
+   "text": "Species records: GBIF.org (2026-11-28), occurrence search through its API of Parnassius apollo, Agriades zullichi, Plantago nivalis, Androsace ciliata and Erebia lefebvrei (4,351 records, without a DOI).\n\nData and computation: Landsat Collection 2 Level-1 and Level-2 (courtesy of the U.S. Geological Survey), Copernicus Sentinel-2 (2017-2025), MODIS MOD11A1 and MYD11A1 and their snow filter MOD10A1 and MYD10A1 (NASA), ECOSTRESS (NASA LP DAAC), Copernicus DEM GLO-30 (Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA) and MERIT Hydro v1.0.1 (Yamazaki et al. 2019; CC BY-NC 4.0 or ODbL 1.0), with MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) and Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). The refuge maps and their tables were made outside MonitorEO with those GeoTIFFs. The DOIs of the literature were verified with scite on 2026-11-28. The references of the data and methods returned by each tool, with their credits, are at the end of the page."
   }
  ],
  "region": {
-  "name": "Cumbres de Sierra Nevada, Guadarrama, Ordesa y Aigüestortes",
-  "full_name": "Zonas de cumbre de los Parques Nacionales de Sierra Nevada (WDPA 389011, por encima de 2.800 m), Sierra de Guadarrama (WDPA 555546231, por encima de 2.000 m), Ordesa y Monte Perdido (WDPA 893, por encima de 2.500 m) y Aigüestortes i Estany de Sant Maurici (WDPA 196014, por encima de 2.500 m), España",
-  "designation": "Parque Nacional",
+  "name": "Summits of Sierra Nevada, Guadarrama, Ordesa and Aigüestortes",
+  "full_name": "Summit zones of the National Parks of Sierra Nevada (WDPA 389011, above 2,800 m), Sierra de Guadarrama (WDPA 555546231, above 2,000 m), Ordesa y Monte Perdido (WDPA 893, above 2,500 m) and Aigüestortes i Estany de Sant Maurici (WDPA 196014, above 2,500 m), Spain",
+  "designation": "National Park",
   "wdpa_id": 389011,
   "area_km2": 1494.6,
   "bounds": [
@@ -80,28 +81,27 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "collection": "EVEREST · case studies applied to management (November 2026)",
  "keywords": [
-  "microrrefugios",
-  "nieve",
-  "día de deshielo",
+  "microrefugia",
+  "snow",
+  "snow melt-out day",
   "SMOD",
-  "temperatura de la superficie",
+  "land surface temperature",
   "LST",
   "ECOSTRESS",
   "MODIS",
-  "flora de cumbre",
+  "summit flora",
   "Plantago nivalis",
-  "mariposas",
+  "butterflies",
   "Parnassius apollo",
   "Sierra Nevada",
   "Sierra de Guadarrama",
   "Ordesa y Monte Perdido",
-  "Aigüestortes",
-  "gestión"
+  "Aigüestortes"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -115,8 +115,8 @@
   {
    "id": "r1",
    "kind": "figure",
-   "title": "Índice de microrrefugio nival y térmico en las cuatro cumbres, con los refugios estrictos y las citas de especies",
-   "caption": "Índice continuo de 0 a 1 de cada píxel de 30 m (relativo a cada zona: deshielo actual tardío, deshielo sin adelanto y menos calentamiento de la superficie y noches más frías), los refugios estrictos en rojo y las citas de GBIF con 100 m de incertidumbre o menos. Los refugios están sobre todo en las laderas norte y este.",
+   "title": "Snow and thermal microrefugium index on the four summits, with the strict refuges and the species records",
+   "caption": "Continuous index from 0 to 1 of each 30 m pixel (relative to each zone: late current melt-out, melt-out without advance, and less surface warming and colder nights), the strict refuges in red and the GBIF records with an uncertainty of 100 m or less. The refuges lie mostly on north- and east-facing slopes.",
    "tool": null,
    "image": "files/fig_indice_refugio.png",
    "file": "files/fig_indice_refugio.png",
@@ -128,8 +128,8 @@
   {
    "id": "r2",
    "kind": "map",
-   "title": "Microrrefugios de la cumbre de Sierra Nevada (por encima de 2.800 m)",
-   "caption": "Capas: refuge_index, el índice de 0 a 1; strict_refuge, 1 en los refugios estrictos (430,5 ha, el 9,3 % de la zona); vegetated_refuge, 1 en los refugios con plantas (23,4 ha, el 0,5 %). Aquí los refugios están más en las crestas que en las vaguadas. Son hipótesis para el muestreo, sin validar en campo.",
+   "title": "Microrefugia of the summit of Sierra Nevada (above 2,800 m)",
+   "caption": "Layers: refuge_index, the index from 0 to 1; strict_refuge, 1 in the strict refuges (430.5 ha, 9.3 % of the zone); vegetated_refuge, 1 in the refuges with plants (23.4 ha, 0.5 %). Here the refuges are more frequent on the ridges than in the hollows. They are hypotheses not validated in the field.",
    "tool": null,
    "cog": "maps/sierra_nevada_refugio.tif",
    "nodata": -9999,
@@ -259,8 +259,8 @@
   {
    "id": "r3",
    "kind": "map",
-   "title": "Microrrefugios de la cumbre de la Sierra de Guadarrama (por encima de 2.000 m)",
-   "caption": "Capas: refuge_index, el índice de 0 a 1; strict_refuge, 1 en los refugios estrictos (275,1 ha, el 4,8 % de la zona); vegetated_refuge, 1 en los refugios con plantas (274,2 ha: casi toda la cumbre es pasto). Crecen de las crestas a las vaguadas. Sin validar en campo.",
+   "title": "Microrefugia of the summit of the Sierra de Guadarrama (above 2,000 m)",
+   "caption": "Layers: refuge_index, the index from 0 to 1; strict_refuge, 1 in the strict refuges (275.1 ha, 4.8 % of the zone); vegetated_refuge, 1 in the refuges with plants (274.2 ha: almost the whole summit is grassland). They increase from the ridges to the hollows. Not validated in the field.",
    "tool": null,
    "cog": "maps/guadarrama_refugio.tif",
    "nodata": -9999,
@@ -390,8 +390,8 @@
   {
    "id": "r4",
    "kind": "map",
-   "title": "Microrrefugios de la cumbre de Ordesa y Monte Perdido (por encima de 2.500 m)",
-   "caption": "Capas: refuge_index, el índice de 0 a 1; strict_refuge, 1 en los refugios estrictos (152,5 ha, el 10,5 % de la zona válida); vegetated_refuge, 1 en los refugios con plantas (38,8 ha, el 2,7 %). El 40 % de la zona no tiene dato (menos de 10 años en alguna tendencia), ni tampoco la nieve que no se va antes del 31 de agosto. Sin validar en campo.",
+   "title": "Microrefugia of the summit of Ordesa y Monte Perdido (above 2,500 m)",
+   "caption": "Layers: refuge_index, the index from 0 to 1; strict_refuge, 1 in the strict refuges (152.5 ha, 10.5 % of the valid zone); vegetated_refuge, 1 in the refuges with plants (38.8 ha, 2.7 %). 40 % of the zone has no data (fewer than 10 years in one of the trends), nor does the snow that does not melt before 31 August. Not validated in the field.",
    "tool": null,
    "cog": "maps/ordesa_refugio.tif",
    "nodata": -9999,
@@ -521,8 +521,8 @@
   {
    "id": "r5",
    "kind": "map",
-   "title": "Microrrefugios de la cumbre de Aigüestortes i Estany de Sant Maurici (por encima de 2.500 m)",
-   "caption": "Capas: refuge_index, el índice de 0 a 1; strict_refuge, 1 en los refugios estrictos (289,9 ha, el 5,8 % de la zona); vegetated_refuge, 1 en los refugios con plantas (141,3 ha, el 2,8 %). Sin validar en campo.",
+   "title": "Microrefugia of the summit of Aigüestortes i Estany de Sant Maurici (above 2,500 m)",
+   "caption": "Layers: refuge_index, the index from 0 to 1; strict_refuge, 1 in the strict refuges (289.9 ha, 5.8 % of the zone); vegetated_refuge, 1 in the refuges with plants (141.3 ha, 2.8 %). Not validated in the field.",
    "tool": null,
    "cog": "maps/aiguestortes_refugio.tif",
    "nodata": -9999,
@@ -653,10 +653,10 @@
    "id": "r6",
    "kind": "chart",
    "chart": "table",
-   "title": "Refugios por orientación de la ladera en cada cumbre",
-   "caption": "Hectáreas de cada orientación, % de refugio estricto y con plantas, índice mediano, día de deshielo mediano de Sentinel-2 (día del año) y pendiente mediana de la LST de verano (°C por año). Las laderas norte y este tienen más refugios en los cuatro parques, y las este, la menor pendiente de la LST.",
+   "title": "Refuges by slope aspect on each summit",
+   "caption": "Hectares of each aspect, % of strict refuge and of refuge with plants, median index, median Sentinel-2 melt-out day (day of year) and median slope of the summer LST (°C per year). North- and east-facing slopes have more refuges in all four parks, and east-facing ones the smallest LST slope.",
    "tool": null,
-   "csv": "data/refugio_por_orientacion.csv",
+   "csv": "data/refuges_by_aspect.csv",
    "png": null,
    "unit": "",
    "step": null,
@@ -669,10 +669,10 @@
    "id": "r7",
    "kind": "chart",
    "chart": "table",
-   "title": "Refugios de las crestas a las vaguadas (terciles del índice topográfico de humedad)",
-   "caption": "Hectáreas, % de refugio estricto y con plantas e índice mediano de cada tercil del TWI de cada cumbre. En Guadarrama, Ordesa y Aigüestortes los refugios crecen hacia las vaguadas; en Sierra Nevada, al revés.",
+   "title": "Refuges from the ridges to the hollows (terciles of the topographic wetness index)",
+   "caption": "Hectares, % of strict refuge and of refuge with plants and median index of each TWI tercile of each summit. In Guadarrama, Ordesa and Aigüestortes the refuges increase towards the hollows; in Sierra Nevada, the other way round.",
    "tool": null,
-   "csv": "data/refugio_por_twi.csv",
+   "csv": "data/refuges_by_twi.csv",
    "png": null,
    "unit": "",
    "step": null,
@@ -685,8 +685,8 @@
    "id": "r8",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del día de deshielo en la cumbre de Sierra Nevada (SMOD de Landsat, 1985-2025)",
-   "caption": "Pendiente de Sen del día medio en que se va la nieve por encima de 2.800 m: −0,61 días por año (p = 0,011, Hamed y Rao).",
+   "title": "Trend of the snow melt-out day on the summit of Sierra Nevada (Landsat SMOD, 1985-2025)",
+   "caption": "Sen's slope of the mean day on which the snow melts out above 2,800 m: −0.61 days per year (p = 0.011, Hamed and Rao).",
    "tool": "trend_table",
    "csv": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
    "png": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
@@ -761,8 +761,8 @@
    "id": "r9",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del día de deshielo en la cumbre de Guadarrama (SMOD de Landsat, 1985-2025)",
-   "caption": "Por encima de 2.000 m: −0,78 días por año (p = 0,045, Hamed y Rao).",
+   "title": "Trend of the snow melt-out day on the summit of Guadarrama (Landsat SMOD, 1985-2025)",
+   "caption": "Above 2,000 m: −0.78 days per year (p = 0.045, Hamed and Rao).",
    "tool": "trend_table",
    "csv": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.csv",
    "png": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.png",
@@ -837,8 +837,8 @@
    "id": "r10",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del día de deshielo en la cumbre de Ordesa (SMOD de Landsat, 1985-2025)",
-   "caption": "Por encima de 2.500 m: −0,41 días por año (p = 0,034, Hamed y Rao).",
+   "title": "Trend of the snow melt-out day on the summit of Ordesa (Landsat SMOD, 1985-2025)",
+   "caption": "Above 2,500 m: −0.41 days per year (p = 0.034, Hamed and Rao).",
    "tool": "trend_table",
    "csv": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-3.csv",
    "png": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-3.png",
@@ -913,8 +913,8 @@
    "id": "r11",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del día de deshielo en la cumbre de Aigüestortes (SMOD de Landsat, 1985-2025)",
-   "caption": "Por encima de 2.500 m: −0,63 días por año (p < 0,001, Hamed y Rao).",
+   "title": "Trend of the snow melt-out day on the summit of Aigüestortes (Landsat SMOD, 1985-2025)",
+   "caption": "Above 2,500 m: −0.63 days per year (p < 0.001, Hamed and Rao).",
    "tool": "trend_table",
    "csv": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-4.csv",
    "png": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-4.png",
@@ -988,8 +988,8 @@
   {
    "id": "r12",
    "kind": "map",
-   "title": "Dónde se adelanta el deshielo en la cumbre de Sierra Nevada, mitad oeste (SMOD de Landsat, 1985-2025)",
-   "caption": "Pendiente de Sen de cada píxel de 30 m (días por año; negativa: la nieve se va antes), en gris lo que no tiene tendencia significativa. La cumbre se calculó en dos mitades por el límite de memoria de Earth Engine. En toda la cumbre, el deshielo se adelanta de forma significativa en el 16,1 % de los píxeles.",
+   "title": "Where melt-out is advancing on the summit of Sierra Nevada, western half (Landsat SMOD, 1985-2025)",
+   "caption": "Sen's slope of each 30 m pixel (days per year; negative: the snow melts out earlier), in grey what has no significant trend. The summit was computed in two halves because of the memory limit of Earth Engine. Over the whole summit, melt-out advances significantly in 16.1 % of the pixels.",
    "tool": "download_trend",
    "cog": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31.tif",
    "nodata": -9999,
@@ -1059,8 +1059,8 @@
     },
     {
      "name": "z",
-     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
-     "unit": "1",
+     "label": "Mann-Kendall Z",
+     "unit": "",
      "legend": {
       "type": "continuous",
       "min": -2.7122836112976074,
@@ -1261,8 +1261,8 @@
   {
    "id": "r13",
    "kind": "map",
-   "title": "Dónde se adelanta el deshielo en la cumbre de Sierra Nevada, mitad este (SMOD de Landsat, 1985-2025)",
-   "caption": "Pendiente de Sen de cada píxel de 30 m (días por año), en gris lo que no tiene tendencia significativa.",
+   "title": "Where melt-out is advancing on the summit of Sierra Nevada, eastern half (Landsat SMOD, 1985-2025)",
+   "caption": "Sen's slope of each 30 m pixel (days per year), in grey what has no significant trend.",
    "tool": "download_trend",
    "cog": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-2.tif",
    "nodata": -9999,
@@ -1332,8 +1332,8 @@
     },
     {
      "name": "z",
-     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
-     "unit": "1",
+     "label": "Mann-Kendall Z",
+     "unit": "",
      "legend": {
       "type": "continuous",
       "min": -2.9758622741699217,
@@ -1534,8 +1534,8 @@
   {
    "id": "r14",
    "kind": "map",
-   "title": "Dónde se adelanta el deshielo en la cumbre de Guadarrama (SMOD de Landsat, 1985-2025)",
-   "caption": "Pendiente de Sen de cada píxel de 30 m (días por año), en gris lo que no tiene tendencia significativa: se adelanta de forma significativa en el 29,9 % de los píxeles.",
+   "title": "Where melt-out is advancing on the summit of Guadarrama (Landsat SMOD, 1985-2025)",
+   "caption": "Sen's slope of each 30 m pixel (days per year), in grey what has no significant trend: it advances significantly in 29.9 % of the pixels.",
    "tool": "download_trend",
    "cog": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-3.tif",
    "nodata": -9999,
@@ -1605,8 +1605,8 @@
     },
     {
      "name": "z",
-     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
-     "unit": "1",
+     "label": "Mann-Kendall Z",
+     "unit": "",
      "legend": {
       "type": "continuous",
       "min": -3.3641350269317627,
@@ -1803,8 +1803,8 @@
   {
    "id": "r15",
    "kind": "map",
-   "title": "Dónde se adelanta el deshielo en la cumbre de Ordesa (SMOD de Landsat, 1985-2025)",
-   "caption": "Pendiente de Sen de cada píxel de 30 m (días por año), en gris lo que no tiene tendencia significativa: se adelanta de forma significativa en el 28,6 % de los píxeles válidos.",
+   "title": "Where melt-out is advancing on the summit of Ordesa (Landsat SMOD, 1985-2025)",
+   "caption": "Sen's slope of each 30 m pixel (days per year), in grey what has no significant trend: it advances significantly in 28.6 % of the valid pixels.",
    "tool": "download_trend",
    "cog": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-4.tif",
    "nodata": -9999,
@@ -1874,8 +1874,8 @@
     },
     {
      "name": "z",
-     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
-     "unit": "1",
+     "label": "Mann-Kendall Z",
+     "unit": "",
      "legend": {
       "type": "continuous",
       "min": -2.9987169528007507,
@@ -2072,8 +2072,8 @@
   {
    "id": "r16",
    "kind": "map",
-   "title": "Dónde se adelanta el deshielo en la cumbre de Aigüestortes (SMOD de Landsat, 1985-2025)",
-   "caption": "Pendiente de Sen de cada píxel de 30 m (días por año), en gris lo que no tiene tendencia significativa: se adelanta de forma significativa en el 41,8 % de los píxeles.",
+   "title": "Where melt-out is advancing on the summit of Aigüestortes (Landsat SMOD, 1985-2025)",
+   "caption": "Sen's slope of each 30 m pixel (days per year), in grey what has no significant trend: it advances significantly in 41.8 % of the pixels.",
    "tool": "download_trend",
    "cog": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-5.tif",
    "nodata": -9999,
@@ -2143,8 +2143,8 @@
     },
     {
      "name": "z",
-     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
-     "unit": "1",
+     "label": "Mann-Kendall Z",
+     "unit": "",
      "legend": {
       "type": "continuous",
       "min": -3.500700941085815,
@@ -2342,10 +2342,10 @@
    "id": "r17",
    "kind": "chart",
    "chart": "table",
-   "title": "Calentamiento de las noches de verano en las cumbres según el satélite y el periodo (LST nocturna de MODIS)",
-   "caption": "Pendiente de Sen (°C por año) y p de Hamed y Rao de la LST nocturna de julio-agosto de cada zona: MODIS Terra de 2000 a 2025 (con MonitorEO 0.3.96 y 0.3.100), Terra de 2000 a 2021 (antes de la deriva de su hora de paso) y MODIS Aqua de 2003 a 2025. La cifra fiable es la de Terra hasta 2021 (+0,070 a +0,104) o la de Aqua (+0,068 a +0,096), no la de Terra hasta 2025 (+0,108 a +0,130).",
+   "title": "Warming of summer nights on the summits by satellite and period (MODIS night-time LST)",
+   "caption": "Sen's slope (°C per year) and Hamed and Rao p of the July-August night-time LST of each zone: MODIS Terra from 2000 to 2025, Terra from 2000 to 2021 (before the drift of its overpass time) and MODIS Aqua from 2003 to 2025, with MODIS on its native grid and the snow filter. The reliable figure is that of Terra up to 2021 (+0.070 to +0.104) or that of Aqua (+0.068 to +0.096), not that of Terra up to 2025 (+0.108 to +0.130).",
    "tool": null,
-   "csv": "data/comparacion_lstnight.csv",
+   "csv": "data/night_lst_trends_modis.csv",
    "png": null,
    "unit": "",
    "step": null,
@@ -2358,8 +2358,8 @@
    "id": "r18",
    "kind": "chart",
    "chart": "series",
-   "title": "Hora de paso nocturna de MODIS Terra sobre las cumbres en julio-agosto (2000-2025)",
-   "caption": "Hora solar local media del paso nocturno (banda Night_view_time de MOD11A1), mediana de los píxeles por encima de 2.500 m de cada parque (Guadarrama no tiene píxeles por encima de 2.500 m). Hacia las 22,0 h en 2000-2021; 21,5-21,6 h en 2023, 21,2-21,4 h en 2024 y 20,8-20,9 h en 2025. Por eso la tendencia de 2000-2025 está inflada.",
+   "title": "Night-time overpass time of MODIS Terra over the summits in July-August (2000-2025)",
+   "caption": "Mean local solar time of the night-time overpass (band Night_view_time of MOD11A1), median of the pixels above 2,500 m of each park (Guadarrama has no pixels above 2,500 m). About 22.0 h in 2000-2021; 21.5-21.6 h in 2023, 21.2-21.4 h in 2024 and 20.8-20.9 h in 2025. That is why the 2000-2025 trend is inflated.",
    "tool": "time_series",
    "csv": "data/MOD11A1_Night_view_time_annual_mean_2000-01-01_2025-12-31.csv",
    "png": "files/MOD11A1_Night_view_time_annual_mean_2000-01-01_2025-12-31.png",
@@ -2427,151 +2427,151 @@
  "files": [
   {
    "path": "files/fig_indice_refugio.png",
-   "title": "Figure (PNG): Índice de microrrefugio nival y térmico en las cuatro cumbres, con los refugios estrictos y las citas de especies",
+   "title": "Figure (PNG): Snow and thermal microrefugium index on the four summits, with the strict refuges and the species records",
    "type": "PNG",
-   "bytes": 197543
+   "bytes": 196697
   },
   {
    "path": "maps/sierra_nevada_refugio.tif",
-   "title": "Map (GeoTIFF): Microrrefugios de la cumbre de Sierra Nevada (por encima de 2.800 m)",
+   "title": "Map (GeoTIFF): Microrefugia of the summit of Sierra Nevada (above 2,800 m)",
    "type": "GeoTIFF",
    "bytes": 575395
   },
   {
    "path": "maps/guadarrama_refugio.tif",
-   "title": "Map (GeoTIFF): Microrrefugios de la cumbre de la Sierra de Guadarrama (por encima de 2.000 m)",
+   "title": "Map (GeoTIFF): Microrefugia of the summit of the Sierra de Guadarrama (above 2,000 m)",
    "type": "GeoTIFF",
    "bytes": 595304
   },
   {
    "path": "maps/ordesa_refugio.tif",
-   "title": "Map (GeoTIFF): Microrrefugios de la cumbre de Ordesa y Monte Perdido (por encima de 2.500 m)",
+   "title": "Map (GeoTIFF): Microrefugia of the summit of Ordesa y Monte Perdido (above 2,500 m)",
    "type": "GeoTIFF",
    "bytes": 185910
   },
   {
    "path": "maps/aiguestortes_refugio.tif",
-   "title": "Map (GeoTIFF): Microrrefugios de la cumbre de Aigüestortes i Estany de Sant Maurici (por encima de 2.500 m)",
+   "title": "Map (GeoTIFF): Microrefugia of the summit of Aigüestortes i Estany de Sant Maurici (above 2,500 m)",
    "type": "GeoTIFF",
    "bytes": 471933
   },
   {
-   "path": "data/refugio_por_orientacion.csv",
-   "title": "Table (CSV): Refugios por orientación de la ladera en cada cumbre",
+   "path": "data/refuges_by_aspect.csv",
+   "title": "Table (CSV): Refuges by slope aspect on each summit",
    "type": "CSV",
-   "bytes": 870
+   "bytes": 883
   },
   {
-   "path": "data/refugio_por_twi.csv",
-   "title": "Table (CSV): Refugios de las crestas a las vaguadas (terciles del índice topográfico de humedad)",
+   "path": "data/refuges_by_twi.csv",
+   "title": "Table (CSV): Refuges from the ridges to the hollows (terciles of the topographic wetness index)",
    "type": "CSV",
-   "bytes": 658
+   "bytes": 647
   },
   {
    "path": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
-   "title": "Table (CSV): Tendencia del día de deshielo en la cumbre de Sierra Nevada (SMOD de Landsat, 1985-2025)",
+   "title": "Table (CSV): Trend of the snow melt-out day on the summit of Sierra Nevada (Landsat SMOD, 1985-2025)",
    "type": "CSV",
    "bytes": 377
   },
   {
    "path": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
-   "title": "Chart (PNG): Tendencia del día de deshielo en la cumbre de Sierra Nevada (SMOD de Landsat, 1985-2025)",
+   "title": "Chart (PNG): Trend of the snow melt-out day on the summit of Sierra Nevada (Landsat SMOD, 1985-2025)",
    "type": "PNG",
    "bytes": 43891
   },
   {
    "path": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.csv",
-   "title": "Table (CSV): Tendencia del día de deshielo en la cumbre de Guadarrama (SMOD de Landsat, 1985-2025)",
+   "title": "Table (CSV): Trend of the snow melt-out day on the summit of Guadarrama (Landsat SMOD, 1985-2025)",
    "type": "CSV",
    "bytes": 370
   },
   {
    "path": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.png",
-   "title": "Chart (PNG): Tendencia del día de deshielo en la cumbre de Guadarrama (SMOD de Landsat, 1985-2025)",
+   "title": "Chart (PNG): Trend of the snow melt-out day on the summit of Guadarrama (Landsat SMOD, 1985-2025)",
    "type": "PNG",
    "bytes": 45426
   },
   {
    "path": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-3.csv",
-   "title": "Table (CSV): Tendencia del día de deshielo en la cumbre de Ordesa (SMOD de Landsat, 1985-2025)",
+   "title": "Table (CSV): Trend of the snow melt-out day on the summit of Ordesa (Landsat SMOD, 1985-2025)",
    "type": "CSV",
    "bytes": 385
   },
   {
    "path": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-3.png",
-   "title": "Chart (PNG): Tendencia del día de deshielo en la cumbre de Ordesa (SMOD de Landsat, 1985-2025)",
+   "title": "Chart (PNG): Trend of the snow melt-out day on the summit of Ordesa (Landsat SMOD, 1985-2025)",
    "type": "PNG",
    "bytes": 44251
   },
   {
    "path": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-4.csv",
-   "title": "Table (CSV): Tendencia del día de deshielo en la cumbre de Aigüestortes (SMOD de Landsat, 1985-2025)",
+   "title": "Table (CSV): Trend of the snow melt-out day on the summit of Aigüestortes (Landsat SMOD, 1985-2025)",
    "type": "CSV",
    "bytes": 405
   },
   {
    "path": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-4.png",
-   "title": "Chart (PNG): Tendencia del día de deshielo en la cumbre de Aigüestortes (SMOD de Landsat, 1985-2025)",
+   "title": "Chart (PNG): Trend of the snow melt-out day on the summit of Aigüestortes (Landsat SMOD, 1985-2025)",
    "type": "PNG",
    "bytes": 46168
   },
   {
    "path": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31.tif",
-   "title": "Map (GeoTIFF): Dónde se adelanta el deshielo en la cumbre de Sierra Nevada, mitad oeste (SMOD de Landsat, 1985-2025)",
+   "title": "Map (GeoTIFF): Where melt-out is advancing on the summit of Sierra Nevada, western half (Landsat SMOD, 1985-2025)",
    "type": "GeoTIFF",
    "bytes": 1941554
   },
   {
    "path": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-2.tif",
-   "title": "Map (GeoTIFF): Dónde se adelanta el deshielo en la cumbre de Sierra Nevada, mitad este (SMOD de Landsat, 1985-2025)",
+   "title": "Map (GeoTIFF): Where melt-out is advancing on the summit of Sierra Nevada, eastern half (Landsat SMOD, 1985-2025)",
    "type": "GeoTIFF",
    "bytes": 572666
   },
   {
    "path": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-3.tif",
-   "title": "Map (GeoTIFF): Dónde se adelanta el deshielo en la cumbre de Guadarrama (SMOD de Landsat, 1985-2025)",
+   "title": "Map (GeoTIFF): Where melt-out is advancing on the summit of Guadarrama (Landsat SMOD, 1985-2025)",
    "type": "GeoTIFF",
    "bytes": 1832657
   },
   {
    "path": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-4.tif",
-   "title": "Map (GeoTIFF): Dónde se adelanta el deshielo en la cumbre de Ordesa (SMOD de Landsat, 1985-2025)",
+   "title": "Map (GeoTIFF): Where melt-out is advancing on the summit of Ordesa (Landsat SMOD, 1985-2025)",
    "type": "GeoTIFF",
    "bytes": 956503
   },
   {
    "path": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-5.tif",
-   "title": "Map (GeoTIFF): Dónde se adelanta el deshielo en la cumbre de Aigüestortes (SMOD de Landsat, 1985-2025)",
+   "title": "Map (GeoTIFF): Where melt-out is advancing on the summit of Aigüestortes (Landsat SMOD, 1985-2025)",
    "type": "GeoTIFF",
    "bytes": 1559901
   },
   {
-   "path": "data/comparacion_lstnight.csv",
-   "title": "Table (CSV): Calentamiento de las noches de verano en las cumbres según el satélite y el periodo (LST nocturna de MODIS)",
+   "path": "data/night_lst_trends_modis.csv",
+   "title": "Table (CSV): Warming of summer nights on the summits by satellite and period (MODIS night-time LST)",
    "type": "CSV",
-   "bytes": 3914
+   "bytes": 1992
   },
   {
    "path": "data/MOD11A1_Night_view_time_annual_mean_2000-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Hora de paso nocturna de MODIS Terra sobre las cumbres en julio-agosto (2000-2025)",
+   "title": "Table (CSV): Night-time overpass time of MODIS Terra over the summits in July-August (2000-2025)",
    "type": "CSV",
    "bytes": 13651
   },
   {
    "path": "files/MOD11A1_Night_view_time_annual_mean_2000-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Hora de paso nocturna de MODIS Terra sobre las cumbres en julio-agosto (2000-2025)",
+   "title": "Chart (PNG): Night-time overpass time of MODIS Terra over the summits in July-August (2000-2025)",
    "type": "PNG",
    "bytes": 97897
   },
   {
    "path": "files/resumen.json",
-   "title": "Resumen por cumbre del índice de refugio, sus criterios y el cruce con las especies (JSON)",
+   "title": "Summary by summit of the refuge index, its criteria and the overlap with the species (JSON)",
    "type": "JSON",
    "bytes": 5490
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

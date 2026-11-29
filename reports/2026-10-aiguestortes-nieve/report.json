@@ -1,10 +1,11 @@
 {
  "schema": 1,
  "id": "2026-10-aiguestortes-nieve",
+ "lang": "en",
  "title": "In which months is snow being lost?",
  "question": null,
- "summary": "The decrease is significant in April (−5.8 points per decade, p = 0.047). May and November fall more, but with so much variation between years that it is not significant yet.",
- "answer": "The snow index falls in 11 of the 12 months, but only in April is the decrease significant: −5.8 points per decade (p = 0.047), from 68 to 54 according to the Sen line. Three of the four Aprils with the least snow of the series are recent (2023, 2021 and 2024).\n\nMay (−8.1 per decade) and November (−9.1) fall more, but they vary so much from one year to another that their trend is not significant yet (p = 0.15 and 0.20): they should be followed.",
+ "summary": "Main results. Between 2001 and 2024 the snow index of the park (MODIS Terra) falls in 10 of the 12 months, but the decrease is statistically significant only in April: −5.9 points per decade (p = 0.047), from 69 to 55 according to the Sen line. Three of the four Aprils with the least snow of the series are recent (2023, 2021 and 2024).\n\nMay (−7.8 points per decade) and November (−9.3) fall more than April, but they vary so much from one year to another that their trends are not significant (p = 0.15 and 0.16).\n\nCaveats: the trend of April is just below the threshold of significance (p < 0.05), and with twelve months tested it should be read with caution. The snow index (NDSI ×100) measures how much of the pixel the satellite sees covered by snow on clear days, not the depth of the snow; its 500 m pixels smooth the snow of the narrowest valleys and peaks.",
+ "answer": "The snow index falls in 10 of the 12 months, but only in April is the decrease significant: −5.9 points per decade (p = 0.047), from 69 to 55 according to the Sen line. Three of the four Aprils with the least snow of the series are recent (2023, 2021 and 2024).\n\nMay (−7.8 per decade) and November (−9.3) fall more, but they vary so much from one year to another that their trend is not significant (p = 0.15 and 0.16).",
  "method": "Data: snow index (NDSI ×100) of MODIS Terra (MOD10A1, 500 m), 2001-2024. MCP tools: trend_table and time_series; 1.1 minutes of computation in Google Earth Engine.\n\nTrend of each month with the Mann-Kendall test (significant if p < 0.05) and Sen's slope of the mean index of the park in that month of each year. Per-pixel filters of MonitorEO: clouds and water (the snow filter is not applied to the snow index).",
  "sections": [
   {
@@ -57,7 +58,7 @@
   "Network of National Parks"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -170,29 +171,29 @@
    "path": "data/trend_NDSI_Modis_monthly_2001-01-01_2024-12-31.csv",
    "title": "Table (CSV): Trend of the mean snow index of the park in each month, 2001-2024",
    "type": "CSV",
-   "bytes": 2947
+   "bytes": 2781
   },
   {
    "path": "files/trend_NDSI_Modis_monthly_2001-01-01_2024-12-31.png",
    "title": "Chart (PNG): Trend of the mean snow index of the park in each month, 2001-2024",
    "type": "PNG",
-   "bytes": 143252
+   "bytes": 145396
   },
   {
    "path": "data/NDSI_Modis_monthly_mean_2001-01-01_2024-12-31.csv",
    "title": "Table (CSV): Monthly mean snow index of the park, 2001-2024",
    "type": "CSV",
-   "bytes": 35377
+   "bytes": 32793
   },
   {
    "path": "files/NDSI_Modis_monthly_mean_2001-01-01_2024-12-31.png",
    "title": "Chart (PNG): Monthly mean snow index of the park, 2001-2024",
    "type": "PNG",
-   "bytes": 153065
+   "bytes": 154179
   }
  ],
  "software": {
-  "monitoreo": "0.3.88"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {
@@ -236,7 +237,7 @@
    "url": "https://doi.org/10.1080/01621459.1968.10480934"
   },
   {
-   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], October 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
    "doi": null,
    "url": "https://www.protectedplanet.net"
   }

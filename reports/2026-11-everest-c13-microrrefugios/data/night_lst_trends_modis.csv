@@ -1,0 +1,13 @@
+zone,series,from,to,n,sen_slope_degC_per_year,p_hamed_rao,source
+Aigüestortes i Estany de Sant Maurici,Aqua 2003-2025,2003,2025,23,0.089,0.0065,MODIS/061/MYD11A1 (MYD11A1.061 Aqua Land Surface Temperature and Emissivity Daily Global 1km)
+Aigüestortes i Estany de Sant Maurici,Terra 2000-2021,2000,2021,22,0.07,0.0044,MODIS/061/MOD11A1 (MOD11A1.061 Terra Land Surface Temperature and Emissivity Daily Global 1km)
+Aigüestortes i Estany de Sant Maurici,Terra 2000-2025,2000,2025,26,0.108,5.5e-05,MODIS/061/MOD11A1 (MOD11A1.061 Terra Land Surface Temperature and Emissivity Daily Global 1km)
+Ordesa y Monte Perdido,Aqua 2003-2025,2003,2025,23,0.09,0.01,MODIS/061/MYD11A1 (MYD11A1.061 Aqua Land Surface Temperature and Emissivity Daily Global 1km)
+Ordesa y Monte Perdido,Terra 2000-2021,2000,2021,22,0.082,3.2e-28,MODIS/061/MOD11A1 (MOD11A1.061 Terra Land Surface Temperature and Emissivity Daily Global 1km)
+Ordesa y Monte Perdido,Terra 2000-2025,2000,2025,26,0.117,3.1e-05,MODIS/061/MOD11A1 (MOD11A1.061 Terra Land Surface Temperature and Emissivity Daily Global 1km)
+Sierra Nevada,Aqua 2003-2025,2003,2025,23,0.068,0.0056,MODIS/061/MYD11A1 (MYD11A1.061 Aqua Land Surface Temperature and Emissivity Daily Global 1km)
+Sierra Nevada,Terra 2000-2021,2000,2021,22,0.073,9.8e-12,MODIS/061/MOD11A1 (MOD11A1.061 Terra Land Surface Temperature and Emissivity Daily Global 1km)
+Sierra Nevada,Terra 2000-2025,2000,2025,26,0.109,1.2e-05,MODIS/061/MOD11A1 (MOD11A1.061 Terra Land Surface Temperature and Emissivity Daily Global 1km)
+Sierra de Guadarrama,Aqua 2003-2025,2003,2025,23,0.096,0.011,MODIS/061/MYD11A1 (MYD11A1.061 Aqua Land Surface Temperature and Emissivity Daily Global 1km)
+Sierra de Guadarrama,Terra 2000-2021,2000,2021,22,0.104,0.0026,MODIS/061/MOD11A1 (MOD11A1.061 Terra Land Surface Temperature and Emissivity Daily Global 1km)
+Sierra de Guadarrama,Terra 2000-2025,2000,2025,26,0.13,1.7e-05,MODIS/061/MOD11A1 (MOD11A1.061 Terra Land Surface Temperature and Emissivity Daily Global 1km)

@@ -1,0 +1,61 @@
+park,x,y,n,rho_spearman,p
+Aigüestortes,melt-out day (SMOD),"start of green-up (MCD12Q2, day)",24,0.92,0.000
+Aigüestortes,melt-out day (SMOD),"50 % of green-up (MCD12Q2, day)",24,0.92,0.000
+Aigüestortes,melt-out day (SMOD),50 % crossing of the 16-day NDVI (day),23,0.80,0.000
+Aigüestortes,melt-out day (SMOD),rate of green-up (EVI2/day),24,0.73,0.000
+Aigüestortes,melt-out day (SMOD),z of the NDVI 1 Apr-15 Jul,25,0.05,0.807
+Aigüestortes,"LST Jul-Aug, Terra (°C)",NDVI Aug-Sep / peak,25,-0.48,0.015
+Aigüestortes,"LST Jul-Aug, Terra (°C)",NDVI 13 Aug-30 Sep,25,-0.12,0.555
+Aigüestortes,"start of green-up (MCD12Q2, day)",50 % crossing of the 16-day NDVI (day),23,0.81,0.000
+Aigüestortes,snow cover days (SCD),melt-out day (SMOD),25,0.89,0.000
+Aigüestortes,"LST Jul-Aug, Terra (°C)",melt-out day (SMOD),25,-0.29,0.154
+Aigüestortes,"LST Jul-Aug, Aqua (°C)",NDVI 13 Aug-30 Sep,23,-0.17,0.441
+Aigüestortes,"LST Jul-Aug, Aqua (°C)",NDVI Aug-Sep / peak,23,-0.37,0.084
+Aigüestortes,"LST Jul-Aug, Aqua (°C)",melt-out day (SMOD),23,-0.34,0.114
+Aigüestortes,"LST Jul-Aug, Terra without snow filter (°C)",NDVI 13 Aug-30 Sep,25,-0.12,0.555
+Aigüestortes,"LST Jul-Aug, Terra without snow filter (°C)",melt-out day (SMOD),25,-0.29,0.154
+Ordesa,melt-out day (SMOD),"start of green-up (MCD12Q2, day)",24,0.63,0.001
+Ordesa,melt-out day (SMOD),"50 % of green-up (MCD12Q2, day)",24,0.68,0.000
+Ordesa,melt-out day (SMOD),50 % crossing of the 16-day NDVI (day),25,0.23,0.275
+Ordesa,melt-out day (SMOD),rate of green-up (EVI2/day),24,0.42,0.041
+Ordesa,melt-out day (SMOD),z of the NDVI 1 Apr-15 Jul,25,0.38,0.057
+Ordesa,"LST Jul-Aug, Terra (°C)",NDVI Aug-Sep / peak,25,0.17,0.412
+Ordesa,"LST Jul-Aug, Terra (°C)",NDVI 13 Aug-30 Sep,25,0.07,0.753
+Ordesa,"start of green-up (MCD12Q2, day)",50 % crossing of the 16-day NDVI (day),24,0.46,0.023
+Ordesa,snow cover days (SCD),melt-out day (SMOD),25,0.59,0.002
+Ordesa,"LST Jul-Aug, Terra (°C)",melt-out day (SMOD),25,-0.40,0.046
+Ordesa,"LST Jul-Aug, Aqua (°C)",NDVI 13 Aug-30 Sep,23,0.07,0.761
+Ordesa,"LST Jul-Aug, Aqua (°C)",NDVI Aug-Sep / peak,23,0.21,0.333
+Ordesa,"LST Jul-Aug, Aqua (°C)",melt-out day (SMOD),23,-0.31,0.149
+Ordesa,"LST Jul-Aug, Terra without snow filter (°C)",NDVI 13 Aug-30 Sep,25,0.06,0.790
+Ordesa,"LST Jul-Aug, Terra without snow filter (°C)",melt-out day (SMOD),25,-0.42,0.035
+Picos de Europa,melt-out day (SMOD),"start of green-up (MCD12Q2, day)",24,0.61,0.002
+Picos de Europa,melt-out day (SMOD),"50 % of green-up (MCD12Q2, day)",24,0.63,0.001
+Picos de Europa,melt-out day (SMOD),50 % crossing of the 16-day NDVI (day),24,0.58,0.003
+Picos de Europa,melt-out day (SMOD),rate of green-up (EVI2/day),24,0.45,0.029
+Picos de Europa,melt-out day (SMOD),z of the NDVI 1 Apr-15 Jul,25,0.24,0.244
+Picos de Europa,"LST Jul-Aug, Terra (°C)",NDVI Aug-Sep / peak,25,-0.35,0.082
+Picos de Europa,"LST Jul-Aug, Terra (°C)",NDVI 13 Aug-30 Sep,25,-0.36,0.075
+Picos de Europa,"start of green-up (MCD12Q2, day)",50 % crossing of the 16-day NDVI (day),23,0.55,0.007
+Picos de Europa,snow cover days (SCD),melt-out day (SMOD),25,0.83,0.000
+Picos de Europa,"LST Jul-Aug, Terra (°C)",melt-out day (SMOD),25,0.01,0.949
+Picos de Europa,"LST Jul-Aug, Aqua (°C)",NDVI 13 Aug-30 Sep,23,-0.16,0.457
+Picos de Europa,"LST Jul-Aug, Aqua (°C)",NDVI Aug-Sep / peak,23,-0.10,0.654
+Picos de Europa,"LST Jul-Aug, Aqua (°C)",melt-out day (SMOD),23,-0.15,0.494
+Picos de Europa,"LST Jul-Aug, Terra without snow filter (°C)",NDVI 13 Aug-30 Sep,25,-0.36,0.075
+Picos de Europa,"LST Jul-Aug, Terra without snow filter (°C)",melt-out day (SMOD),25,0.01,0.949
+Sierra Nevada,melt-out day (SMOD),"start of green-up (MCD12Q2, day)",24,0.53,0.008
+Sierra Nevada,melt-out day (SMOD),"50 % of green-up (MCD12Q2, day)",24,0.62,0.001
+Sierra Nevada,melt-out day (SMOD),50 % crossing of the 16-day NDVI (day),25,0.13,0.542
+Sierra Nevada,melt-out day (SMOD),rate of green-up (EVI2/day),24,0.13,0.549
+Sierra Nevada,melt-out day (SMOD),z of the NDVI 1 Apr-15 Jul,25,0.01,0.961
+Sierra Nevada,"LST Jul-Aug, Terra (°C)",NDVI Aug-Sep / peak,25,0.47,0.019
+Sierra Nevada,"LST Jul-Aug, Terra (°C)",NDVI 13 Aug-30 Sep,25,-0.34,0.100
+Sierra Nevada,"start of green-up (MCD12Q2, day)",50 % crossing of the 16-day NDVI (day),24,-0.01,0.950
+Sierra Nevada,snow cover days (SCD),melt-out day (SMOD),25,0.45,0.025
+Sierra Nevada,"LST Jul-Aug, Terra (°C)",melt-out day (SMOD),25,-0.33,0.102
+Sierra Nevada,"LST Jul-Aug, Aqua (°C)",NDVI 13 Aug-30 Sep,23,-0.25,0.250
+Sierra Nevada,"LST Jul-Aug, Aqua (°C)",NDVI Aug-Sep / peak,23,0.40,0.056
+Sierra Nevada,"LST Jul-Aug, Aqua (°C)",melt-out day (SMOD),23,-0.31,0.153
+Sierra Nevada,"LST Jul-Aug, Terra without snow filter (°C)",NDVI 13 Aug-30 Sep,25,-0.34,0.100
+Sierra Nevada,"LST Jul-Aug, Terra without snow filter (°C)",melt-out day (SMOD),25,-0.33,0.102

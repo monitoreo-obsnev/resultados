@@ -1,0 +1,21 @@
+counts,satellite_variable,n_years,rho_spearman,p
+all counts (2001-2018),"start of green-up (MCD12Q2, day)",16,-0.13,0.620
+all counts (2001-2018),"50 % of green-up (MCD12Q2, day)",16,-0.05,0.853
+all counts (2001-2018),rate of green-up (EVI2/day),16,-0.13,0.641
+all counts (2001-2018),EVI2 amplitude (MCD12Q2),16,-0.16,0.557
+all counts (2001-2018),melt-out day (SMOD),16,-0.17,0.527
+all counts (2001-2018),snow cover days (SCD),16,-0.02,0.940
+all counts (2001-2018),"LST Jul-Aug, Terra (°C)",16,-0.36,0.176
+all counts (2001-2018),"LST Jul-Aug, Aqua (°C)",14,-0.22,0.446
+all counts (2001-2018),NDVI 1 Apr-15 Jul,16,0.30,0.254
+all counts (2001-2018),NDVI 13 Aug-30 Sep,16,-0.13,0.625
+all counts (2001-2018),50 % crossing of the 16-day NDVI (day),16,-0.24,0.377
+all counts (2001-2018),maximum slope of the NDVI,16,0.31,0.235
+counts from September to December,"start of green-up (MCD12Q2, day)",12,0.03,0.931
+counts from September to December,"50 % of green-up (MCD12Q2, day)",12,0.15,0.638
+counts from September to December,rate of green-up (EVI2/day),12,-0.14,0.665
+counts from September to December,melt-out day (SMOD),12,-0.11,0.737
+counts from September to December,"LST Jul-Aug, Terra (°C)",12,-0.30,0.342
+counts from September to December,"LST Jul-Aug, Aqua (°C)",11,-0.25,0.467
+counts from September to December,NDVI 1 Apr-15 Jul,12,0.48,0.112
+counts from September to December,NDVI 13 Aug-30 Sep,12,0.00,1.000

@@ -1,44 +1,45 @@
 {
  "schema": 1,
  "id": "2026-11-everest-guadarrama-incendio-2019",
- "title": "¿Qué severidad tuvo el incendio de La Granja de 2019 en el Parque Nacional de la Sierra de Guadarrama y cuánto se ha recuperado la vegetación desde entonces?",
+ "lang": "en",
+ "title": "How severe was the 2019 La Granja fire in the Sierra de Guadarrama National Park, and how much has the vegetation recovered since then?",
  "question": null,
- "summary": "El incendio de agosto de 2019 quemó 418,0 ha (Sentinel-2), 298,8 ha de ellas dentro del Parque Nacional, y el 82,4 % de esa parte tuvo severidad dNBR moderada-alta o alta. A los 7,3 años ninguna variable de carbono o agua ha vuelto a la referencia: frente al control, el NDVI ha recuperado el 30–32 % de la pérdida en el pinar y el 28–31 % en el piornal.",
- "answer": "El incendio de La Granja-Real Sitio de San Ildefonso empezó el 4 de agosto de 2019. Con el dNBR de Sentinel-2 (mediana del NBR de 2019-07-01 a 2019-08-03 frente a la de 2019-08-08 a 2019-09-30) es una mancha continua de 418,0 ha, de las que 298,8 ha (71,5 %) quedan dentro del Parque Nacional; con la ventana de 3 meses salen 415,6 ha (300,2 en el PN) y con Landsat 414,4 ha (296,7 en el PN), un 4,3 % más que los 400,88 ha del Consejo de Ministros. Dentro del PN hubo 26,4 ha de severidad baja, 26,2 moderada-baja, 71,0 moderada-alta y 174,9 alta (clases USGS): el 82,4 % de la superficie quemada del parque tuvo severidad moderada-alta o alta y el 58,6 % alta. Con el RdNBR a un año (Miller y Thode 2007), el 84,2 % de la parte del PN cae en la clase alta. Según Dynamic World 2018, lo quemado dentro del PN era un 55 % pinar de Pinus sylvestris (164,0 ha) y un 44 % piornal (132,2 ha), entre 1737 y 2067 m.\n\nDinámica de referencia y tendencias (tarea 3). En el NDVI de Landsat de junio a septiembre, 2013–2019 frente a 2020–2026, el pinar afectado pasó de 0,615 a 0,361 (−0,253) y el control de 0,617 a 0,645; el piornal afectado de 0,511 a 0,353 (−0,158) y su control de 0,492 a 0,512. La pérdida es menor en primavera y mayor de julio a octubre y, en el pinar, en invierno: la curva estacional ha pasado de la de un pinar perenne a la de un matorral con pasto. Antes del incendio (1985–2018) las dos zonas reverdecían (Sen de +0,0044 NDVI/año en el pinar afectado y +0,0040 en el control, p < 0,001), en parte por el salto de Landsat 5 a Landsat 8. Después (2020–2026) el pinar afectado sube +0,0198/año (p = 0,051) frente a +0,0045 en el control, y el piornal +0,0077 (p = 0,10) frente a +0,0006; en la serie diferencia afectada − control la recuperación sí es significativa (+0,0168/año en el pinar y +0,0063 en el piornal, p = 0,016 y 0,036). Por píxel, el 29,0 % del pinar quemado y el 5,2 % del piornal tienen tendencia positiva significativa del NDVI de verano de Sentinel-2.\n\nTrayectorias y resiliencia (tarea 4.3, métricas de Marcos et al. 2023). El agua de la vegetación (LSWI) es la dimensión más sensible (impacto de la diferencia afectada − control de −83,9 MAD en el pinar y −56,9 en el piornal, Landsat) y el carbono (NDVI) la segunda (−42,6 y −40,4); la caída toca fondo a los 0,2–0,7 años y no aparece en el control. Lo recuperado de la pérdida inicial es el 30–32 % del NDVI en el pinar y el 28–31 % en el piornal, sin RRT ni RET: el déficit de NDVI frente al control en 2025–2026 es de −0,26 y −0,15 y, a la tasa actual, faltarían del orden de 15 y 25 años (extrapolación lineal, muy incierta). El LSWI ha recuperado el 50–58 % y la LST el 79–87 % (el exceso del pinar bajó de +7,6 °C el primer año a +2,1 °C en 2025–2026). El albedo se oscureció por la ceniza y después pasó a ser 0,02–0,05 más claro que el control: no es una recuperación sino un cambio de estructura que persiste. Orden por resiliencia: energía (LST) > agua (LSWI) > carbono (NDVI). La nieve (SCD y SMOD) no cambia de forma detectable frente al control (Sentinel-2, p ≥ 0,38). Las series de la zona afectada mezclan la recuperación natural con la repoblación de la Junta de Castilla y León (2020–2025).\n\nValidación. El caso está validado: la fecha y el lugar los confirman fuentes oficiales (Copernicus EMS EMSR375 y el Consejo de Ministros del 2019-08-30). El 99,7 % del grading de EMSR375 (2019-08-06) cae dentro del perímetro de Sentinel-2 (intersección sobre unión 0,88); la superficie dentro del parque queda entre 271,6 ha (EMSR375 ∩ WDPA, cartografiado antes de la extinción) y 298,8 ha (Sentinel-2). Dos productos independientes de área quemada fechan el fuego entre el 3 y el 14 de agosto de 2019: MCD64A1 marca 298,2 ha dentro del perímetro y FireCCI51 330,7 ha.",
- "method": "Datos: Sentinel-2 L2A (COPERNICUS/S2_SR_HARMONIZED; 20 m la severidad y las series) y Landsat 5, 7, 8 y 9 Level 2, Collection 2 (30 m); MCD64A1 y FireCCI51 (áreas quemadas, contraste); Copernicus DEM GLO-30; CORINE Land Cover 2018 y Dynamic World 2018; ERA5-Land (clima). Herramientas de MonitorEO: burn_severity, time_series, compare_series, trend_table, area_by_class y region_stats, sobre Google Earth Engine. Filtros por píxel de MonitorEO (nubes y sombras, agua, nieve). Ninguna llamada dio avisos (warnings).\n\nSeveridad: dNBR = NBR antes − NBR después (mediana de las imágenes de cada periodo), 2019-07-01/08-03 frente a 2019-08-08/09-30, con las clases del USGS (Key y Benson 2006) y perimeter (dNBR ≥ 0,1, manchas ≥ 1 ha); RdNBR (Miller y Thode 2007) con un periodo posterior de un año después en la misma estación (2020-07-01/08-31). Se contrastó con la ventana de 3 meses (2019-05-15/08-02 frente a 2019-08-15/10-15), con Landsat y con los vectores de Copernicus EMS EMSR375.\n\nZonas: la afectada es el perímetro de Sentinel-2 (418,0 ha; 298,8 ha dentro del PN). El control es un anillo de 150 a 1650 m alrededor del perímetro, recortado a la misma ladera de poniente (orientación 180°–330°, Copernicus DEM) y al parque (1405,6 ha; 587,4 ha en el PN). Todas las series usan solo la parte del PN y los píxeles entre 1698 y 2094 m (percentiles 5 y 95 de la zona afectada): 280,8 ha afectadas y 514,6 ha de control, con altitud (1737–2067 m frente a 1729–2059 m), orientación (251° y 279°) y NDVI de verano de 2018 (0,597/0,615 en el pinar y 0,477/0,467 en el piornal) parecidos. Cada serie se calcula por ecosistema con Dynamic World 2018: pinar (árboles) y piornal (matorral y pasto).\n\nPeriodos: series mensuales de Landsat de 1985-01 a 2026-10 (sin datos entre 2012-05-05 y 2013-03-18) y de Sentinel-2 de 2017-03-28 a 2026-10; la referencia de las métricas son los 3 años previos al incendio, y la de la comparación de periodos 2013-04/2019-07 frente a 2020-08/2026-07. Tendencias de Mann-Kendall y Sen de la media de junio a septiembre, 1985–2018 y 2020–2026.\n\nMétricas de Marcos et al. (2023) sobre las series mensuales (STL robusta): S95, impacto (también en MAD de la referencia y de la serie diferencia afectada − control), DIT, RRT, RET, z mínimo del primer año y porcentaje recuperado de la pérdida inicial. Antes se quitaron los meses con menos del 50 % de los píxeles válidos (nubes, nieve) y se interpolaron los huecos (54 % de los meses de Landsat y 3 % de Sentinel-2, sobre todo inviernos con nieve). Avisos: con Sentinel-2 solo hay 2,3 años de referencia previa (2017-03-28 a 2019-08-03), así que sus z no son interpretables; las series que se muestran aquí son las de MonitorEO sin ese filtro de cobertura.",
+ "summary": "Main results. The fire of La Granja-Real Sitio de San Ildefonso (4 August 2019) burned 418.0 ha according to Sentinel-2, 298.8 ha of them inside the National Park, 4.3 % more than the official 400.88 ha. Inside the park, 82.4 % of the burned area had moderate-high or high dNBR severity (174.9 ha of high severity); the burned area was mostly Scots pine forest (Pinus sylvestris, 55 %) and broom scrub (piornal, 44 %). After 7.3 years no carbon or water variable has returned to its reference: compared with a control area on the same slope and at the same elevation, the NDVI (greenness) has recovered 30–32 % of the loss in the pine forest and 28–31 % in the broom scrub, with a deficit of −0.26 and −0.15 in 2025–2026; at the current rate it would take in the order of 15 and 25 more years (a linear extrapolation, very uncertain). The vegetation water (LSWI) has recovered 50–58 % and the land surface temperature (LST) 79–87 %. The albedo went from darker to 0.02–0.05 brighter than the control, and the seasonal curve of the burned pine forest is now that of a scrub with grassland: the greenness that returns is mostly scrub and grass, not trees. Snow does not change detectably. The case is validated with Copernicus EMS (EMSR375) and the statement of the Spanish Council of Ministers. Caveats: the series mix natural recovery with the replanting of 2020–2025, which cannot be separated without its polygons; the split between pine forest and broom scrub depends on Dynamic World 2018, which disagrees strongly with CORINE; and the Sentinel-2 z-scores cannot be interpreted, because there are only 2.3 years of pre-fire reference.",
+ "answer": "The fire of La Granja-Real Sitio de San Ildefonso started on 4 August 2019. With the Sentinel-2 dNBR (median NBR of 2019-07-01 to 2019-08-03 against that of 2019-08-08 to 2019-09-30) it is a continuous patch of 418.0 ha, of which 298.8 ha (71.5 %) lie inside the National Park; with the 3-month window it is 415.6 ha (300.2 in the NP) and with Landsat 414.4 ha (296.7 in the NP), 4.3 % more than the 400.88 ha of the Council of Ministers. Inside the NP there were 26.4 ha of low severity, 26.2 moderate-low, 71.0 moderate-high and 174.9 high (USGS classes): 82.4 % of the burned area of the park had moderate-high or high severity and 58.6 % high. With the one-year RdNBR (Miller and Thode 2007), 84.2 % of the NP part falls in the high class. According to Dynamic World 2018, the burned area inside the NP was 55 % Scots pine forest (Pinus sylvestris, 164.0 ha) and 44 % broom scrub (piornal, 132.2 ha), between 1737 and 2067 m.\n\nReference dynamics and trends (task 3). In the June–September Landsat NDVI, 2013–2019 against 2020–2026, the affected pine forest went from 0.615 to 0.361 (−0.253) and its control from 0.617 to 0.645; the affected broom scrub from 0.511 to 0.353 (−0.158) and its control from 0.492 to 0.512. The loss is smaller in spring and larger from July to October and, in the pine forest, in winter: the seasonal curve has changed from that of an evergreen pine forest to that of a scrub with grassland. Before the fire (1985–2018) both areas were greening (Sen slope of +0.0044 NDVI/year in the affected pine forest and +0.0040 in the control, p < 0.001), partly because of the jump from Landsat 5 to Landsat 8. Afterwards (2020–2026) the affected pine forest rises +0.0198/year (p = 0.051) against +0.0045 in the control, and the broom scrub +0.0077 (p = 0.10) against +0.0006; in the affected − control difference series the recovery is significant (+0.0168/year in the pine forest and +0.0063 in the broom scrub, p = 0.016 and 0.036). Per pixel, 29.0 % of the burned pine forest and 5.2 % of the broom scrub have a significant positive trend of the Sentinel-2 summer NDVI.\n\nTrajectories and resilience (task 4.3, metrics of Marcos et al. 2023). Vegetation water (LSWI) is the most sensitive dimension (impact of the affected − control difference of −83.9 MAD in the pine forest and −56.9 in the broom scrub, Landsat) and carbon (NDVI) the second (−42.6 and −40.4); the drop bottoms out after 0.2–0.7 years and does not appear in the control. The share of the initial loss recovered is 30–32 % of the NDVI in the pine forest and 28–31 % in the broom scrub, with no RRT or RET: the NDVI deficit against the control in 2025–2026 is −0.26 and −0.15 and, at the current rate, it would take in the order of 15 and 25 years (a linear extrapolation, very uncertain). The LSWI has recovered 50–58 % and the LST 79–87 % (the excess of the pine forest fell from +7.6 °C in the first year to +2.1 °C in 2025–2026). The albedo darkened because of the ash and then became 0.02–0.05 brighter than the control: this is not a recovery but a lasting change of structure. Order by resilience: energy (LST) > water (LSWI) > carbon (NDVI). Snow (SCD and SMOD) does not change detectably against the control (Sentinel-2, p ≥ 0.38). The series of the affected area mix natural recovery with the replanting of the regional government of Castilla y León (Junta de Castilla y León, 2020–2025).\n\nValidation. The case is validated: the date and the place are confirmed by official sources (Copernicus EMS EMSR375 and the Council of Ministers of 2019-08-30). 99.7 % of the EMSR375 grading (2019-08-06) falls inside the Sentinel-2 perimeter (intersection over union 0.88); the area inside the park lies between 271.6 ha (EMSR375 ∩ WDPA, mapped before the fire was extinguished) and 298.8 ha (Sentinel-2). Two independent burned-area products date the fire between 3 and 14 August 2019: MCD64A1 marks 298.2 ha inside the perimeter and FireCCI51 330.7 ha.",
+ "method": "Data: Sentinel-2 L2A (COPERNICUS/S2_SR_HARMONIZED; 20 m for the severity and the series) and Landsat 5, 7, 8 and 9 Level 2, Collection 2 (30 m); MCD64A1 and FireCCI51 (burned areas, cross-check); Copernicus DEM GLO-30; CORINE Land Cover 2018 and Dynamic World 2018; ERA5-Land (climate). MonitorEO tools: burn_severity, time_series, compare_series, trend_table, area_by_class and region_stats, on Google Earth Engine. MonitorEO pixel filters (clouds and shadows, water, snow). No call returned warnings.\n\nSeverity: dNBR = NBR before − NBR after (median of the images of each period), 2019-07-01/08-03 against 2019-08-08/09-30, with the USGS classes (Key and Benson 2006) and perimeter (dNBR ≥ 0.1, patches ≥ 1 ha); RdNBR (Miller and Thode 2007) with a post-fire period one year later in the same season (2020-07-01/08-31). It was cross-checked with the 3-month window (2019-05-15/08-02 against 2019-08-15/10-15), with Landsat and with the vectors of Copernicus EMS EMSR375.\n\nAreas: the affected area is the Sentinel-2 perimeter (418.0 ha; 298.8 ha inside the NP). The control is a ring 150 to 1650 m around the perimeter, clipped to the same west-facing slope (aspect 180°–330°, Copernicus DEM) and to the park (1405.6 ha; 587.4 ha in the NP). All the series use only the NP part and the pixels between 1698 and 2094 m (5th and 95th percentiles of the affected area): 280.8 ha affected and 514.6 ha of control, with similar elevation (1737–2067 m against 1729–2059 m), aspect (251° and 279°) and 2018 summer NDVI (0.597/0.615 in the pine forest and 0.477/0.467 in the broom scrub). Each series is computed per ecosystem with Dynamic World 2018: pine forest (trees) and broom scrub (shrub and grass).\n\nPeriods: monthly Landsat series from 1985-01 to 2026-10 (no data between 2012-05-05 and 2013-03-18) and Sentinel-2 series from 2017-03-28 to 2026-10; the reference of the metrics is the 3 years before the fire, and that of the comparison of periods 2013-04/2019-07 against 2020-08/2026-07. Mann-Kendall and Sen trends of the June–September mean, 1985–2018 and 2020–2026.\n\nMetrics of Marcos et al. (2023) on the monthly series (robust STL): S95, impact (also in MAD of the reference and of the affected − control difference series), DIT, RRT, RET, minimum z of the first year and percentage of the initial loss recovered. Before that, the months with less than 50 % of valid pixels (clouds, snow) were removed and the gaps interpolated (54 % of the Landsat months and 3 % of the Sentinel-2 months, mostly snowy winters). Caveats: with Sentinel-2 there are only 2.3 years of pre-fire reference (2017-03-28 to 2019-08-03), so its z-scores cannot be interpreted; the series shown here are those of MonitorEO without that coverage filter.",
  "sections": [
   {
-   "title": "El incendio",
-   "text": "El 4 de agosto de 2019 se declaró un incendio forestal en el Real Sitio de San Ildefonso y Palazuelos de Eresma (Segovia), en la vertiente segoviana de la Sierra de Guadarrama. Según el Consejo de Ministros (2019-08-30) quemó 400,88 ha y afectó a la ZEC y ZEPA «Sierra de Guadarrama», al Parque Natural Sierra Norte de Guadarrama y al Parque Nacional; se aprobaron obras de emergencia por 199.984 €. El servicio de emergencias Copernicus EMS lo cartografió en la activación EMSR375 (351,3 ha en la delineación del 2019-08-05 y 370,2 ha en el grading del 2019-08-06, antes de la extinción). Después, la Junta de Castilla y León hizo trabajos de emergencia y una repoblación en dos fases."
+   "title": "The fire",
+   "text": "On 4 August 2019 a forest fire broke out in Real Sitio de San Ildefonso and Palazuelos de Eresma (Segovia), on the Segovia side of the Sierra de Guadarrama. According to the Spanish Council of Ministers (2019-08-30) it burned 400.88 ha and affected the SAC and SPA «Sierra de Guadarrama», the Sierra Norte de Guadarrama Natural Park and the National Park; emergency works for €199,984 were approved. The Copernicus Emergency Management Service mapped it in activation EMSR375 (351.3 ha in the delineation of 2019-08-05 and 370.2 ha in the grading of 2019-08-06, before the fire was extinguished). Afterwards, the regional government of Castilla y León carried out emergency works and a replanting in two phases."
   },
   {
-   "title": "Validación",
-   "text": "Fecha y lugar: Copernicus EMS EMSR375 y la referencia del Consejo de Ministros (fuentes oficiales verificadas) dan el 4 de agosto de 2019 en La Granja de San Ildefonso. El NDVI, el LSWI, la LST y el albedo de la zona afectada caen entre la última imagen anterior (2019-07) y la primera posterior (2019-08), y el control no cae.\n\nSuperficie: Sentinel-2 da 418,0 ha frente a los 400,88 ha del Consejo de Ministros (+4,3 %) y los 370,2 ha del grading de EMSR375 (+12,9 %, cartografiado antes de la extinción). Dentro del PN, 298,8 ha frente a 271,6 ha de EMSR375 ∩ WDPA (+10,0 %). La tabla del TFG de EVEREST (274 ha) coincide con EMSR375 ∩ WDPA (+0,9 %) y la estimación temprana de la prensa (150 ha) la subestima a la mitad. El grading de EMSR375 no trae grados de daño, así que no hay una severidad oficial con la que comparar.\n\nContraste independiente: MCD64A1 (500 m) marca 298,2 ha quemadas dentro del perímetro de Sentinel-2 (71 %) con fecha de quemado entre el 3 y el 11 de agosto de 2019; FireCCI51 (250 m) marca 330,7 ha (79 %) entre el 5 y el 14 de agosto."
+   "title": "Validation",
+   "text": "Date and place: Copernicus EMS EMSR375 and the statement of the Council of Ministers (verified official sources) give 4 August 2019 at La Granja de San Ildefonso. The NDVI, LSWI, LST and albedo of the affected area drop between the last image before (2019-07) and the first one after (2019-08), and the control does not drop.\n\nArea: Sentinel-2 gives 418.0 ha against the 400.88 ha of the Council of Ministers (+4.3 %) and the 370.2 ha of the EMSR375 grading (+12.9 %, mapped before the fire was extinguished). Inside the NP, 298.8 ha against 271.6 ha of EMSR375 ∩ WDPA (+10.0 %). The table of the EVEREST bachelor's thesis (274 ha) matches EMSR375 ∩ WDPA (+0.9 %), and the early press estimate (150 ha) underestimates it by half. The EMSR375 grading has no damage grades, so there is no official severity to compare with.\n\nIndependent cross-check: MCD64A1 (500 m) marks 298.2 ha burned inside the Sentinel-2 perimeter (71 %) with burn dates between 3 and 11 August 2019; FireCCI51 (250 m) marks 330.7 ha (79 %) between 5 and 14 August."
   },
   {
-   "title": "Qué dice la literatura",
-   "text": "El piorno regenera deprisa tras el fuego, por semilla y por rebrote, casi todo en el primer año (Fernández Santos y Gómez Gutiérrez 1994); aquí, en cambio, el NDVI del piornal solo ha recuperado el 28–31 % de la pérdida en 7 años. Encaja con la severidad: con severidad alta, los matorrales de leguminosas germinadoras facultativas no recuperaron su cubierta en 3 años, mientras que los de rebrotadoras sí (Fernández-Guisuraga et al. 2022), y los piornales y los pinares de Pinus sylvestris son las comunidades más afectadas por la severidad moderada y alta (Jimeno-Llorente et al. 2023).\n\nEl pino silvestre no tiene serotinia ni rebrota, y tras incendios grandes y severos su regeneración falta o se retrasa (Mantero et al. 2023), lo que explica que el pinar quemado siga con un déficit de NDVI de −0,26 frente al control: el verdor que vuelve es sobre todo de matorral y pasto. En los pinares mediterráneos la recuperación depende de la severidad a corto plazo y del clima posterior a medio y largo plazo (Viana-Soto et al. 2020); el verano muy cálido de 2022 (10,8 °C de media, el más cálido de ERA5-Land desde 2000) coincide con un estancamiento del NDVI del piornal en 2021–2023. Si la aridez aumenta, la recuperación de los pinares puede quedarse en matorral abierto (Baudena et al. 2020), un riesgo para el pinar de cumbre si la repoblación falla; la supervivencia de los pinos plantados mejora a la sombra de matorrales nodriza (Castro et al. 2004), lo que da un papel al piorno rebrotado en la restauración."
+   "title": "What the literature says",
+   "text": "Broom (piorno) regenerates quickly after fire, from seed and by resprouting, almost all of it in the first year (Fernández Santos and Gómez Gutiérrez 1994); here, instead, the NDVI of the broom scrub has only recovered 28–31 % of the loss in 7 years. This fits the severity: at high severity, shrublands of facultative-seeder legumes did not recover their cover in 3 years, whereas those of resprouters did (Fernández-Guisuraga et al. 2022), and broom scrub and Pinus sylvestris forests are the communities most affected by moderate and high severity (Jimeno-Llorente et al. 2023).\n\nScots pine has no serotiny and does not resprout, and after large, severe fires its regeneration is missing or delayed (Mantero et al. 2023), which explains why the burned pine forest still has an NDVI deficit of −0.26 against the control: the greenness that returns is mostly scrub and grass. In Mediterranean pine forests, recovery depends on severity in the short term and on the post-fire climate in the medium and long term (Viana-Soto et al. 2020); the very warm summer of 2022 (mean of 10.8 °C, the warmest in ERA5-Land since 2000) coincides with a stall of the NDVI of the broom scrub in 2021–2023. With greater aridity, the recovery of Mediterranean pine forests tends to stop at open shrubland (Baudena et al. 2020), and in Mediterranean mountains planted pines survive better in the shade of nurse shrubs (Castro et al. 2004), so the resprouted broom may influence the establishment of the replanted pines."
   },
   {
-   "title": "Artículos relacionados con el método",
-   "text": "- Howe et al. (2022, https://doi.org/10.3390/rs14205249) comparan Sentinel-2 y Landsat 8 con 912 parcelas de campo (CBI) de 26 incendios del oeste de Norteamérica: Sentinel-2 cartografía la severidad igual o mejor que Landsat con cuatro índices, también con compuestos en Google Earth Engine, lo que respalda usar el dNBR de Sentinel-2 aquí.\n- Viedma et al. (2020, https://doi.org/10.1016/j.rse.2020.111891) estiman la severidad del incendio de Yeste (Albacete, 2017), sobre todo en pinar, con tres índices derivados del NBR de Sentinel-2 y Landsat 8 validados con el CBI de campo: un caso cercano en un pinar ibérico.\n- Fernández-García et al. (2018, https://doi.org/10.3390/rs10050733) miden la severidad con el dNBR de Landsat, clasificado con el CBI de campo, y la recuperación del verdor con la diferencia del NDVI a 2 y 5 años en ecosistemas de pinar mediterráneo; la recuperación fue mayor con severidad baja, como aquí cruzar la severidad con la serie de NDVI.\n- Peña-Molina et al. (2024, https://doi.org/10.3390/rs16101718) siguen en Google Earth Engine el NDVI, el NDMI (la misma fórmula que el LSWI) y el NBR de 1990 a 2023 en pinares de Yeste quemados en 1994 y 2017, frente a una zona sin quemar, con métricas de recuperación y la prueba de Mann-Kendall: el mismo esquema de serie larga de Landsat, control y tendencias usado aquí.\n- Martín-Ortiz et al. (2026, https://doi.org/10.3390/rs18091352) calculan métricas de resiliencia posincendio con el NDVI de Landsat en pinares de Pinus halepensis y muestran que la elección del control y de la referencia cambia mucho el resultado y que el NDVI solo sobrestima la resiliencia (unos 7 años frente a más de 15 en campo, con el matorral dominando al principio): justifica el control y avisa de que el verdor recuperado del pinar quemado no es recuperación del arbolado."
+   "title": "Articles related to the method",
+   "text": "- Howe et al. (2022, https://doi.org/10.3390/rs14205249) compare Sentinel-2 and Landsat 8 with 912 field plots (CBI) from 26 fires in western North America: Sentinel-2 maps severity as well as or better than Landsat with four indices, also with composites in Google Earth Engine, which supports using the Sentinel-2 dNBR here.\n- Viedma et al. (2020, https://doi.org/10.1016/j.rse.2020.111891) estimate the severity of the Yeste fire (Albacete, 2017), mostly in pine forest, with three NBR-derived indices of Sentinel-2 and Landsat 8 validated with field CBI: a nearby case in an Iberian pine forest.\n- Fernández-García et al. (2018, https://doi.org/10.3390/rs10050733) measure severity with the Landsat dNBR, classified with field CBI, and the recovery of greenness with the NDVI difference at 2 and 5 years in Mediterranean pine ecosystems; recovery was greater at low severity, as here when the severity is crossed with the NDVI series.\n- Peña-Molina et al. (2024, https://doi.org/10.3390/rs16101718) follow in Google Earth Engine the NDVI, the NDMI (the same formula as the LSWI) and the NBR from 1990 to 2023 in Yeste pine forests burned in 1994 and 2017, against an unburned area, with recovery metrics and the Mann-Kendall test: the same design of a long Landsat series, a control and trends used here.\n- Martín-Ortiz et al. (2026, https://doi.org/10.3390/rs18091352) compute post-fire resilience metrics with the Landsat NDVI in Pinus halepensis forests and show that the choice of the control and of the reference changes the result a lot and that the NDVI alone overestimates resilience (about 7 years against more than 15 in the field, with scrub dominating at first): this supports the control and warns that the greenness regained by the burned pine forest is not a recovery of the trees."
   },
   {
-   "title": "Limitaciones",
-   "text": "(1) Los z de Sentinel-2 no son interpretables porque solo hay 2,3 años de referencia. (2) Las tendencias largas de Landsat incluyen el salto de Landsat 5 TM a Landsat 8 OLI (2013), que la serie diferencia afectada − control elimina. (3) La separación entre pinar y piornal depende de Dynamic World 2018, que discrepa mucho de CORINE (55 % frente a 4 % de árboles en la zona afectada del PN); debería comprobarse con ortofotos del PNOA. (4) El RRT del albedo es un cruce de la referencia, no una recuperación. (5) La repoblación de la Junta no se puede separar de la recuperación natural sin sus polígonos; los pinos plantados son pequeños y apenas pesan aún en el NDVI. (6) La nieve (SCD, SMOD) es anual y exploratoria. (7) El RdNBR a un año mezcla la severidad con la recuperación del primer año y con los trabajos de emergencia, y sus umbrales se calibraron en coníferas de California: es un orden de magnitud. (8) Las extrapolaciones del tiempo de recuperación son lineales y muy inciertas."
+   "title": "Limitations",
+   "text": "(1) The Sentinel-2 z-scores cannot be interpreted because there are only 2.3 years of reference. (2) The long Landsat trends include the jump from Landsat 5 TM to Landsat 8 OLI (2013), which the affected − control difference series removes. (3) The split between pine forest and broom scrub depends on Dynamic World 2018, which disagrees strongly with CORINE (55 % against 4 % of trees in the affected area of the NP); it should be checked with PNOA orthophotos. (4) The RRT of the albedo is a crossing of the reference, not a recovery. (5) The replanting by the regional government cannot be separated from natural recovery without its polygons; the planted pines are small and still weigh little in the NDVI. (6) Snow (SCD, SMOD) is annual and exploratory. (7) The one-year RdNBR mixes severity with the first-year recovery and the emergency works, and its thresholds were calibrated in Californian conifers: take it as an order of magnitude. (8) The extrapolations of the recovery time are linear and very uncertain."
   },
   {
-   "title": "Otros hallazgos",
-   "text": "La pasada de burn_severity sobre todo el parque encontró otra cicatriz del mismo agosto de 2019 en la vertiente madrileña: el incendio de Miraflores de la Sierra del 4 de agosto de 2019 (nota oficial del Ministerio de Agricultura, Pesca y Alimentación), con 277,8 ha según Sentinel-2 (201,1 dentro del PN) hacia el puerto de la Morcuera; MCD64A1 lo fecha entre el 2 y el 12 de agosto. No se encontró una superficie oficial. Está a 13 km y no afecta al control de este caso.\n\nPosible legado: el pinar de la zona afectada tuvo entre 1995 y 2003 un NDVI de verano 0,05–0,08 menor que el control, lo que sugiere una perturbación o corta anterior en parte de la zona."
+   "title": "Other findings",
+   "text": "The pass of burn_severity over the whole park found another scar from the same August 2019 on the Madrid side: the Miraflores de la Sierra fire of 4 August 2019 (official note of the Spanish Ministry of Agriculture, Fisheries and Food), with 277.8 ha according to Sentinel-2 (201.1 inside the NP) towards the Morcuera pass; MCD64A1 dates it between 2 and 12 August. No official area was found. It is 13 km away and does not affect the control of this case.\n\nPossible legacy: between 1995 and 2003 the pine forest of the affected area had a summer NDVI 0.05–0.08 lower than the control, which suggests an earlier disturbance or felling in part of the area."
   },
   {
-   "title": "Fuentes y literatura",
+   "title": "Sources and literature",
    "text": "Copernicus Emergency Management Service (2019). EMSR375: Forest fire in Segovia, Spain (Rapid Mapping). https://mapping.emergency.copernicus.eu/activations/EMSR375\n\nLa Moncloa, Gobierno de España (2019). Referencia del Consejo de Ministros de 30 de agosto de 2019: obras de emergencia por los incendios de Beneixama, Real Sitio de San Ildefonso y Almorox. https://www.lamoncloa.gob.es/consejodeministros/Paginas/enlaces/300819-incendios.aspx\n\nBaudena, M., Santana, V. M., Bautista, S., et al. (2020). Increased aridity drives post-fire recovery of Mediterranean forests towards open shrublands. New Phytologist, 225(4), 1500–1515. https://doi.org/10.1111/nph.16252\n\nCastro, J., Zamora, R., Hódar, J. A., et al. (2004). Benefits of using shrubs as nurse plants for reforestation in Mediterranean mountains: a 4-year study. Restoration Ecology, 12(3), 352–358. https://doi.org/10.1111/j.1061-2971.2004.0316.x\n\nFernández Santos, B., & Gómez Gutiérrez, J. M. (1994). Changes in Cytisus balansae populations after fire. Journal of Vegetation Science, 5(4), 463–472. https://doi.org/10.2307/3235972\n\nFernández-Guisuraga, J. M., Suárez-Seoane, S., Quintano, C., et al. (2022). Comparison of physical-based models to measure forest resilience to fire as a function of burn severity. Remote Sensing, 14(20), 5138. https://doi.org/10.3390/rs14205138\n\nJimeno-Llorente, L., Marcos, E., Fernández-Guisuraga, J. M., et al. (2023). The effects of fire severity on vegetation structural complexity assessed using SAR data are modulated by plant community types in Mediterranean fire-prone ecosystems. Fire, 6(12), 450. https://doi.org/10.3390/fire6120450\n\nMantero, G., Morresi, D., Negri, S., et al. (2023). Short-term drivers of post-fire forest regeneration in the Western Alps. Fire Ecology, 19(1). https://doi.org/10.1186/s42408-023-00182-7\n\nMarcos, B., Gonçalves, J., Alcaraz-Segura, D., et al. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment, 286, 113441. https://doi.org/10.1016/j.rse.2022.113441\n\nViana-Soto, A., Aguado, I., Salas, J., et al. (2020). Identifying post-fire recovery trajectories and driving factors using Landsat time series in fire-prone Mediterranean pine forests. Remote Sensing, 12(9), 1499. https://doi.org/10.3390/rs12091499"
   }
  ],
  "region": {
-  "name": "Parque Nacional de la Sierra de Guadarrama",
-  "designation": "Parque Nacional",
+  "name": "Sierra de Guadarrama National Park",
+  "designation": "National Park",
   "wdpa_id": 555546231,
   "area_km2": 339.6,
   "bounds": [
@@ -141,20 +142,20 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+ "collection": "EVEREST · disturbances in the mountain national parks (November 2026)",
  "keywords": [
-  "incendio",
-  "severidad",
+  "wildfire",
+  "burn severity",
   "dNBR",
   "RdNBR",
-  "recuperación posincendio",
-  "resiliencia",
+  "post-fire recovery",
+  "resilience",
   "Pinus sylvestris",
-  "piornal",
+  "broom scrub",
   "Sierra de Guadarrama"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -168,8 +169,8 @@
   {
    "id": "r1",
    "kind": "map",
-   "title": "Severidad del incendio de agosto de 2019 (dNBR de Sentinel-2, clases USGS)",
-   "caption": "Clase de severidad de cada píxel de 20 m dentro del perímetro de Sentinel-2, según el dNBR (NBR de 2019-07-01 a 2019-08-03 menos NBR de 2019-08-08 a 2019-09-30). Dentro del PN, el 82,4 % de lo quemado tuvo severidad moderada-alta o alta (174,9 ha alta). El GeoTIFF también tiene el dNBR y el NBR antes y después.",
+   "title": "Severity of the August 2019 fire (Sentinel-2 dNBR, USGS classes)",
+   "caption": "Severity class of each 20 m pixel inside the Sentinel-2 perimeter, from the dNBR (NBR of 2019-07-01 to 2019-08-03 minus NBR of 2019-08-08 to 2019-09-30). Inside the NP, 82.4 % of the burned area had moderate-high or high severity (174.9 ha high). The GeoTIFF also has the dNBR and the NBR before and after.",
    "tool": "burn_severity",
    "cog": "maps/burn_severity_Sentinel-2_2019-07-01_2019-08-03_2019-08-08_2019-09-30.tif",
    "nodata": -9999,
@@ -394,8 +395,8 @@
    "id": "r2",
    "kind": "chart",
    "chart": "burn_severity",
-   "title": "Superficie de cada clase de severidad dentro y fuera del Parque Nacional",
-   "caption": "Hectáreas de cada clase (elige la región); no se dibuja lo no quemado.",
+   "title": "Area of each severity class inside and outside the National Park",
+   "caption": "Hectares of each class (choose the region); the unburned area is not drawn.",
    "tool": "burn_severity",
    "csv": "data/burn_severity_Sentinel-2_2019-07-01_2019-08-03_2019-08-08_2019-09-30.csv",
    "png": null,
@@ -482,6 +483,12 @@
     17,
     18
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control",
+    "dentro_parque": "Inside the National Park",
+    "fuera_parque": "Outside the National Park"
+   },
    "manual": [
     {
      "variable": "dNBR",
@@ -494,8 +501,8 @@
   {
    "id": "r3",
    "kind": "map",
-   "title": "Severidad a un año (RdNBR, Miller y Thode 2007)",
-   "caption": "Clase del RdNBR de cada píxel: el dNBR del verano de 2020 frente al de 2019 (antes del incendio) relativizado por el NBR previo. El 84,2 % de la parte del PN cae en la clase alta. Mezcla la severidad con la recuperación del primer año y los trabajos de emergencia, y sus umbrales son de coníferas de California: tómese como orden de magnitud.",
+   "title": "Severity after one year (RdNBR, Miller and Thode 2007)",
+   "caption": "RdNBR class of each pixel: the dNBR of summer 2020 against that of 2019 (before the fire) relativised by the pre-fire NBR. 84.2 % of the NP part falls in the high class. It mixes severity with the first-year recovery and the emergency works, and its thresholds come from Californian conifers: take it as an order of magnitude.",
    "tool": "burn_severity",
    "cog": "maps/burn_severity_RdNBR_Sentinel-2_2019-07-01_2019-08-03_2020-07-01_2020-08-31.tif",
    "nodata": -9999,
@@ -733,8 +740,8 @@
    "id": "r4",
    "kind": "chart",
    "chart": "burn_severity",
-   "title": "Superficie de cada clase del RdNBR dentro y fuera del Parque Nacional",
-   "caption": "Hectáreas de cada clase (elige la región); no se dibuja lo sin cambio.",
+   "title": "Area of each RdNBR class inside and outside the National Park",
+   "caption": "Hectares of each class (choose the region); the unchanged area is not drawn.",
    "tool": "burn_severity",
    "csv": "data/burn_severity_RdNBR_Sentinel-2_2019-07-01_2019-08-03_2020-07-01_2020-08-31.csv",
    "png": null,
@@ -802,6 +809,12 @@
     18,
     19
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control",
+    "dentro_parque": "Inside the National Park",
+    "fuera_parque": "Outside the National Park"
+   },
    "manual": [
     {
      "variable": "RdNBR",
@@ -815,8 +828,8 @@
    "id": "r5",
    "kind": "chart",
    "chart": "series",
-   "title": "NDVI mensual del pinar, zona quemada y control, 1985–2026 (Landsat)",
-   "caption": "Media mensual del NDVI de Landsat (30 m) en el pinar (árboles de Dynamic World 2018) de la zona afectada y del control, dentro del PN y entre 1698 y 2094 m. El incendio es de agosto de 2019; sin datos entre 2012-05 y 2013-03. Serie sin el filtro de cobertura del 50 % usado en las métricas.",
+   "title": "Monthly NDVI of the pine forest, burned area and control, 1985–2026 (Landsat)",
+   "caption": "Monthly mean of the Landsat NDVI (30 m) in the pine forest (trees of Dynamic World 2018) of the affected area and of the control, inside the NP and between 1698 and 2094 m. The fire is of August 2019; no data between 2012-05 and 2013-03. Series without the 50 % coverage filter used in the metrics.",
    "tool": "time_series",
    "csv": "data/NDVI_Landsat_monthly_mean_1985-01-01_2026-10-31.csv",
    "png": "files/NDVI_Landsat_monthly_mean_1985-01-01_2026-10-31.png",
@@ -876,6 +889,12 @@
     22,
     23
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control",
+    "dentro_parque": "Inside the National Park",
+    "fuera_parque": "Outside the National Park"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -895,8 +914,8 @@
    "id": "r6",
    "kind": "chart",
    "chart": "series",
-   "title": "NDVI mensual del piornal, zona quemada y control, 1985–2026 (Landsat)",
-   "caption": "Como la anterior, en el piornal (matorral y pasto de Dynamic World 2018). La caída del incendio es menor que en el pinar y la recuperación, lenta: el 28–31 % de la pérdida en 7 años.",
+   "title": "Monthly NDVI of the broom scrub, burned area and control, 1985–2026 (Landsat)",
+   "caption": "As the previous one, in the broom scrub (shrub and grass of Dynamic World 2018). The drop caused by the fire is smaller than in the pine forest and the recovery slow: 28–31 % of the loss in 7 years.",
    "tool": "time_series",
    "csv": "data/NDVI_Landsat_monthly_mean_1985-01-01_2026-10-31-2.csv",
    "png": "files/NDVI_Landsat_monthly_mean_1985-01-01_2026-10-31-2.png",
@@ -955,6 +974,12 @@
     22,
     23
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control",
+    "dentro_parque": "Inside the National Park",
+    "fuera_parque": "Outside the National Park"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -974,8 +999,8 @@
    "id": "r7",
    "kind": "chart",
    "chart": "comparison",
-   "title": "NDVI de cada mes del pinar antes (2013–2019) y después del incendio (2020–2026)",
-   "caption": "Media del NDVI de Landsat de cada mes en 2013-04/2019-07 y en 2020-08/2026-07, y su diferencia (elige la región). En verano el pinar quemado pasó de 0,615 a 0,361 y el control de 0,617 a 0,645; la curva estacional es ahora la de un matorral con pasto.",
+   "title": "NDVI of each month of the pine forest before (2013–2019) and after the fire (2020–2026)",
+   "caption": "Mean Landsat NDVI of each month in 2013-04/2019-07 and in 2020-08/2026-07, and their difference (choose the region). In summer the burned pine forest went from 0.615 to 0.361 and the control from 0.617 to 0.645; the seasonal curve is now that of a scrub with grassland.",
    "tool": "compare_series",
    "csv": "data/comparison_NDVI_Landsat_2013-04-01_2019-07-31_2020-08-01_2026-07-31.csv",
    "png": "files/comparison_NDVI_Landsat_2013-04-01_2019-07-31_2020-08-01_2026-07-31.png",
@@ -1039,6 +1064,12 @@
     22,
     23
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control",
+    "dentro_parque": "Inside the National Park",
+    "fuera_parque": "Outside the National Park"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -1058,8 +1089,8 @@
    "id": "r8",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del NDVI de verano del pinar después del incendio, 2020–2026",
-   "caption": "Mann-Kendall y pendiente de Sen de la media de junio a septiembre de cada año (Landsat). El pinar quemado sube +0,0198 NDVI/año (p = 0,051) y el control +0,0045 (p = 0,099); con solo 7 años no llega a ser significativa.",
+   "title": "Trend of the summer NDVI of the pine forest after the fire, 2020–2026",
+   "caption": "Mann-Kendall and Sen slope of the June–September mean of each year (Landsat). The burned pine forest rises +0.0198 NDVI/year (p = 0.051) and the control +0.0045 (p = 0.099); with only 7 years it is not significant.",
    "tool": "trend_table",
    "csv": "data/trend_NDVI_Landsat_annual_2020-01-01_2026-10-31.csv",
    "png": "files/trend_NDVI_Landsat_annual_2020-01-01_2026-10-31.png",
@@ -1127,6 +1158,12 @@
     22,
     23
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control",
+    "dentro_parque": "Inside the National Park",
+    "fuera_parque": "Outside the National Park"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -1146,8 +1183,8 @@
    "id": "r9",
    "kind": "chart",
    "chart": "series",
-   "title": "LSWI mensual del pinar, zona quemada y control, 1985–2026 (Landsat)",
-   "caption": "Índice de agua de la vegetación (LSWI) de Landsat en el pinar de la zona afectada y del control. Es la dimensión más sensible al incendio (−83,9 MAD en la serie diferencia afectada − control) y frente al control ha recuperado el 50 % de la pérdida, sin volver a la referencia.",
+   "title": "Monthly LSWI of the pine forest, burned area and control, 1985–2026 (Landsat)",
+   "caption": "Landsat vegetation water index (LSWI) in the pine forest of the affected area and of the control. It is the dimension most sensitive to the fire (−83.9 MAD in the affected − control difference series) and, against the control, it has recovered 50 % of the loss, without returning to the reference.",
    "tool": "time_series",
    "csv": "data/LSWI_Landsat_monthly_mean_1985-01-01_2026-10-31.csv",
    "png": "files/LSWI_Landsat_monthly_mean_1985-01-01_2026-10-31.png",
@@ -1207,6 +1244,12 @@
     23,
     24
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control",
+    "dentro_parque": "Inside the National Park",
+    "fuera_parque": "Outside the National Park"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -1226,8 +1269,8 @@
    "id": "r10",
    "kind": "chart",
    "chart": "series",
-   "title": "Albedo mensual del pinar, zona quemada y control, 2017–2026 (Sentinel-2)",
-   "caption": "Albedo de Sentinel-2 en el pinar: se oscureció por la ceniza y luego pasó a ser 0,04–0,05 más claro que el control (2023–2024), por el suelo, la roca y el pasto que deja el dosel perdido. Es un cambio de estructura, no una recuperación.",
+   "title": "Monthly albedo of the pine forest, burned area and control, 2017–2026 (Sentinel-2)",
+   "caption": "Sentinel-2 albedo in the pine forest: it darkened because of the ash and then became 0.04–0.05 brighter than the control (2023–2024), because of the soil, rock and grass left where the canopy was lost. It is a change of structure, not a recovery.",
    "tool": "time_series",
    "csv": "data/ALBEDO_Sentinel-2_monthly_mean_2017-03-28_2026-10-31.csv",
    "png": "files/ALBEDO_Sentinel-2_monthly_mean_2017-03-28_2026-10-31.png",
@@ -1286,6 +1329,12 @@
     20,
     23
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control",
+    "dentro_parque": "Inside the National Park",
+    "fuera_parque": "Outside the National Park"
+   },
    "manual": [
     {
      "variable": "ALBEDO",
@@ -1305,121 +1354,121 @@
  "files": [
   {
    "path": "maps/burn_severity_Sentinel-2_2019-07-01_2019-08-03_2019-08-08_2019-09-30.tif",
-   "title": "Map (GeoTIFF): Severidad del incendio de agosto de 2019 (dNBR de Sentinel-2, clases USGS)",
+   "title": "Map (GeoTIFF): Severity of the August 2019 fire (Sentinel-2 dNBR, USGS classes)",
    "type": "GeoTIFF",
    "bytes": 133960
   },
   {
    "path": "data/burn_severity_Sentinel-2_2019-07-01_2019-08-03_2019-08-08_2019-09-30.csv",
-   "title": "Table (CSV): Severidad del incendio de agosto de 2019 (dNBR de Sentinel-2, clases USGS)",
+   "title": "Table (CSV): Severity of the August 2019 fire (Sentinel-2 dNBR, USGS classes)",
    "type": "CSV",
    "bytes": 1839
   },
   {
    "path": "maps/burn_severity_RdNBR_Sentinel-2_2019-07-01_2019-08-03_2020-07-01_2020-08-31.tif",
-   "title": "Map (GeoTIFF): Severidad a un año (RdNBR, Miller y Thode 2007)",
+   "title": "Map (GeoTIFF): Severity after one year (RdNBR, Miller and Thode 2007)",
    "type": "GeoTIFF",
    "bytes": 169645
   },
   {
    "path": "data/burn_severity_RdNBR_Sentinel-2_2019-07-01_2019-08-03_2020-07-01_2020-08-31.csv",
-   "title": "Table (CSV): Severidad a un año (RdNBR, Miller y Thode 2007)",
+   "title": "Table (CSV): Severity after one year (RdNBR, Miller and Thode 2007)",
    "type": "CSV",
    "bytes": 1133
   },
   {
    "path": "data/NDVI_Landsat_monthly_mean_1985-01-01_2026-10-31.csv",
-   "title": "Table (CSV): NDVI mensual del pinar, zona quemada y control, 1985–2026 (Landsat)",
+   "title": "Table (CSV): Monthly NDVI of the pine forest, burned area and control, 1985–2026 (Landsat)",
    "type": "CSV",
    "bytes": 77923
   },
   {
    "path": "files/NDVI_Landsat_monthly_mean_1985-01-01_2026-10-31.png",
-   "title": "Chart (PNG): NDVI mensual del pinar, zona quemada y control, 1985–2026 (Landsat)",
+   "title": "Chart (PNG): Monthly NDVI of the pine forest, burned area and control, 1985–2026 (Landsat)",
    "type": "PNG",
    "bytes": 137734
   },
   {
    "path": "data/NDVI_Landsat_monthly_mean_1985-01-01_2026-10-31-2.csv",
-   "title": "Table (CSV): NDVI mensual del piornal, zona quemada y control, 1985–2026 (Landsat)",
+   "title": "Table (CSV): Monthly NDVI of the broom scrub, burned area and control, 1985–2026 (Landsat)",
    "type": "CSV",
    "bytes": 77535
   },
   {
    "path": "files/NDVI_Landsat_monthly_mean_1985-01-01_2026-10-31-2.png",
-   "title": "Chart (PNG): NDVI mensual del piornal, zona quemada y control, 1985–2026 (Landsat)",
+   "title": "Chart (PNG): Monthly NDVI of the broom scrub, burned area and control, 1985–2026 (Landsat)",
    "type": "PNG",
    "bytes": 124989
   },
   {
    "path": "data/comparison_NDVI_Landsat_2013-04-01_2019-07-31_2020-08-01_2026-07-31.csv",
-   "title": "Table (CSV): NDVI de cada mes del pinar antes (2013–2019) y después del incendio (2020–2026)",
+   "title": "Table (CSV): NDVI of each month of the pine forest before (2013–2019) and after the fire (2020–2026)",
    "type": "CSV",
    "bytes": 4106
   },
   {
    "path": "files/comparison_NDVI_Landsat_2013-04-01_2019-07-31_2020-08-01_2026-07-31.png",
-   "title": "Chart (PNG): NDVI de cada mes del pinar antes (2013–2019) y después del incendio (2020–2026)",
+   "title": "Chart (PNG): NDVI of each month of the pine forest before (2013–2019) and after the fire (2020–2026)",
    "type": "PNG",
    "bytes": 106646
   },
   {
    "path": "data/trend_NDVI_Landsat_annual_2020-01-01_2026-10-31.csv",
-   "title": "Table (CSV): Tendencia del NDVI de verano del pinar después del incendio, 2020–2026",
+   "title": "Table (CSV): Trend of the summer NDVI of the pine forest after the fire, 2020–2026",
    "type": "CSV",
    "bytes": 517
   },
   {
    "path": "files/trend_NDVI_Landsat_annual_2020-01-01_2026-10-31.png",
-   "title": "Chart (PNG): Tendencia del NDVI de verano del pinar después del incendio, 2020–2026",
+   "title": "Chart (PNG): Trend of the summer NDVI of the pine forest after the fire, 2020–2026",
    "type": "PNG",
    "bytes": 39299
   },
   {
    "path": "data/LSWI_Landsat_monthly_mean_1985-01-01_2026-10-31.csv",
-   "title": "Table (CSV): LSWI mensual del pinar, zona quemada y control, 1985–2026 (Landsat)",
+   "title": "Table (CSV): Monthly LSWI of the pine forest, burned area and control, 1985–2026 (Landsat)",
    "type": "CSV",
    "bytes": 78348
   },
   {
    "path": "files/LSWI_Landsat_monthly_mean_1985-01-01_2026-10-31.png",
-   "title": "Chart (PNG): LSWI mensual del pinar, zona quemada y control, 1985–2026 (Landsat)",
+   "title": "Chart (PNG): Monthly LSWI of the pine forest, burned area and control, 1985–2026 (Landsat)",
    "type": "PNG",
    "bytes": 136648
   },
   {
    "path": "data/ALBEDO_Sentinel-2_monthly_mean_2017-03-28_2026-10-31.csv",
-   "title": "Table (CSV): Albedo mensual del pinar, zona quemada y control, 2017–2026 (Sentinel-2)",
+   "title": "Table (CSV): Monthly albedo of the pine forest, burned area and control, 2017–2026 (Sentinel-2)",
    "type": "CSV",
    "bytes": 21164
   },
   {
    "path": "files/ALBEDO_Sentinel-2_monthly_mean_2017-03-28_2026-10-31.png",
-   "title": "Chart (PNG): Albedo mensual del pinar, zona quemada y control, 2017–2026 (Sentinel-2)",
+   "title": "Chart (PNG): Monthly albedo of the pine forest, burned area and control, 2017–2026 (Sentinel-2)",
    "type": "PNG",
    "bytes": 101339
   },
   {
    "path": "files/metricas_NDVI_Landsat_pinar.png",
-   "title": "Métricas de recuperación del NDVI del pinar (Landsat 1985–2026; Marcos et al. 2023) (PNG)",
+   "title": "Recovery metrics of the NDVI of the pine forest (Landsat 1985–2026; Marcos et al. 2023) (PNG)",
    "type": "PNG",
-   "bytes": 242780
+   "bytes": 244339
   },
   {
    "path": "files/mapa_severidad_dnbr_s2.png",
-   "title": "Mapa de severidad dNBR con el límite del PN, el grading de EMSR375, el perímetro de Sentinel-2 y el control (PNG)",
+   "title": "Map of dNBR severity with the NP boundary, the EMSR375 grading, the Sentinel-2 perimeter and the control (PNG)",
    "type": "PNG",
-   "bytes": 230514
+   "bytes": 236110
   },
   {
    "path": "files/metricas_NDVI_S2_piornal.png",
-   "title": "Métricas de recuperación del NDVI del piornal (Sentinel-2 2017–2026; Marcos et al. 2023) (PNG)",
+   "title": "Recovery metrics of the NDVI of the broom scrub (Sentinel-2 2017–2026; Marcos et al. 2023) (PNG)",
    "type": "PNG",
-   "bytes": 239808
+   "bytes": 239388
   }
  ],
  "software": {
-  "monitoreo": "0.3.90"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

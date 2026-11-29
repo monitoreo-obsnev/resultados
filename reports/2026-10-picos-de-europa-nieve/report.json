@@ -1,11 +1,12 @@
 {
  "schema": 1,
  "id": "2026-10-picos-de-europa-nieve",
+ "lang": "en",
  "title": "Does the park have less snow today than at the beginning of the century?",
  "question": null,
- "summary": "Yes, from November to May: −14 points of the snow index in March and −13 in November (2020-2024 against 2001-2005), mostly in the three massifs.",
+ "summary": "Main results. Yes: from November to May the park had less snow in 2020-2024 than in 2001-2005, according to the snow index of MODIS Terra. The biggest differences are in March (from 32 to 18 points of the index, −14), in November (from 20 to 7, −13: the snow arrives later) and in February (−11).\n\nIn spring (March to May) the difference is negative in almost all the park, −7.4 points on average, and it is largest in the three massifs, where the snow accumulates.\n\nCaveats: this compares the means of two periods of five years; it is not a trend test, so part of the difference may be due to the variation between years. The snow index (NDSI ×100) measures how much of the pixel the satellite sees covered by snow on clear days, not the depth of the snow, and its 500 m pixels smooth the snow of the narrowest valleys and peaks.",
  "answer": "In 2020-2024 there is less snow than in 2001-2005 from November to May. The biggest differences are in March (from 32 to 18 points, −14), in November (from 20 to 7, −13: the snow arrives later) and in February (−11).\n\nIn spring the difference is negative in almost all the park (−7.4 points on average) and it is largest in the three massifs, where the snow accumulates.",
- "method": "Data: snow index (NDSI ×100) of MODIS Terra (MOD10A1, 500 m), 2020-2024 against 2001-2005. MCP tools: compare_series and download_comparison; 41 seconds of computation in Google Earth Engine.\n\nMean of the park of the mean snow index of each month in each period; the map is the difference of the mean index from March to May between the two periods. Per-pixel filters of MonitorEO: clouds and water (the snow filter is not applied to the snow index).",
+ "method": "Data: snow index (NDSI ×100) of MODIS Terra (MOD10A1, 500 m), 2020-2024 against 2001-2005. MCP tools: compare_series and download_comparison; 37 seconds of computation in Google Earth Engine.\n\nMean of the park of the mean snow index of each month in each period; the map is the difference of the mean index from March to May between the two periods. Per-pixel filters of MonitorEO: clouds and water (the snow filter is not applied to the snow index).",
  "sections": [
   {
    "title": "Request to the AI assistant",
@@ -63,7 +64,7 @@
   "Network of National Parks"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -89,8 +90,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -19.286401748657227,
-      "max": 19.286401748657227,
+      "min": -24.227195739746094,
+      "max": 24.227195739746094,
       "palette": [
        "#b2182b",
        "#ef8a62",
@@ -99,7 +100,8 @@
        "#d1e5f0",
        "#67a9cf",
        "#2166ac"
-      ]
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the difference in the file"
      },
      "stats": {
       "min": -31.465787887573242,
@@ -297,23 +299,23 @@
    "path": "maps/comparison_NDSI_Modis_mean_2001-01-01_2005-12-31_2020-01-01_2024-12-31.tif",
    "title": "Map (GeoTIFF): Difference of the spring snow index (March to May), 2020-2024 minus 2001-2005",
    "type": "GeoTIFF",
-   "bytes": 34696
+   "bytes": 37572
   },
   {
    "path": "data/comparison_NDSI_Modis_2001-01-01_2005-12-31_2020-01-01_2024-12-31.csv",
    "title": "Table (CSV): Mean snow index of each month in 2001-2005 and in 2020-2024",
    "type": "CSV",
-   "bytes": 2303
+   "bytes": 2189
   },
   {
    "path": "files/comparison_NDSI_Modis_2001-01-01_2005-12-31_2020-01-01_2024-12-31.png",
    "title": "Chart (PNG): Mean snow index of each month in 2001-2005 and in 2020-2024",
    "type": "PNG",
-   "bytes": 72404
+   "bytes": 78909
   }
  ],
  "software": {
-  "monitoreo": "0.3.88"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {
@@ -342,7 +344,7 @@
    "url": "https://doi.org/10.5194/essd-9-765-2017"
   },
   {
-   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], October 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
    "doi": null,
    "url": "https://www.protectedplanet.net"
   }

@@ -1,11 +1,12 @@
 {
  "schema": 1,
  "id": "2026-10-sierra-nevada-verdor",
+ "lang": "en",
  "title": "In which season of the year has greenness changed since 2001, and where?",
  "question": null,
- "summary": "Only September has a significant trend of the EVI (+0.008 per decade, p = 0.015). Annual greenness increases in 30 % of the park and decreases in 3 %.",
+ "summary": "Main results. Between 2001 and 2024 the greenness of the vegetation of the park (EVI of MODIS) rose in 9 of the 12 months, but only September has a statistically significant trend: +0.008 of EVI per decade (p = 0.015). The vegetation keeps more of its greenness at the end of summer than at the beginning of the century.\n\nIn each 250 m pixel, the mean annual greenness increases significantly in 30 % of the park (about 25,800 ha) and decreases in 3 % (about 2,900 ha), mostly in the eastern sector. In the rest of the park there is no significant trend.\n\nCaveats: with twelve months tested, a single significant month should be read with caution. MODIS pixels of 250 m mix several types of vegetation, and the EVI measures greenness, not the species or the structure of the vegetation. The causes of the changes were not analysed.",
  "answer": "The mean EVI of the park rises in 9 of the 12 months, but only in September is the trend statistically significant: +0.008 per decade (p = 0.015). The vegetation keeps more greenness at the end of summer. In each pixel, the mean annual EVI increases significantly in 30 % of the park (about 25,800 ha) and decreases in 3 % (2,900 ha), mostly in the eastern sector.",
- "method": "Data: EVI of MODIS (250 m), 2001-2024. MCP tools: trend_table, download_trend and time_series; 2 minutes of computation in Google Earth Engine.\n\nTrends with the Mann-Kendall test (significant if p < 0.05) and Sen's slope, of each month for the mean EVI of the park and of the mean annual EVI in each pixel. Value of the park: mean of its pixels of the mean of the images of each month. Per-pixel filters of MonitorEO: clouds and shadows (quality band of MODIS), water, snow and aerosols.",
+ "method": "Data: EVI of MODIS (250 m), 2001-2024. MCP tools: trend_table, download_trend and time_series; 1.5 minutes of computation in Google Earth Engine.\n\nTrends with the Mann-Kendall test (significant if p < 0.05) and Sen's slope, of each month for the mean EVI of the park and of the mean annual EVI in each pixel. Value of the park: mean of its pixels of the mean of the images of each month. Per-pixel filters of MonitorEO: clouds and shadows (quality band of MODIS), water, snow and aerosols.",
  "sections": [
   {
    "title": "Request to the AI assistant",
@@ -63,7 +64,7 @@
   "Network of National Parks"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -80,7 +81,7 @@
    "title": "Trend of the mean annual EVI in each pixel, 2001-2024",
    "caption": "Sen's slope of the mean annual EVI in each 250 m pixel; in grey, the pixels without a significant trend (p ≥ 0.05).",
    "tool": "download_trend",
-   "cog": "maps/trend_EVI_Modis_annual_None_2001-01-01_2024-12-31.tif",
+   "cog": "maps/trend_EVI_Modis_annual_2001-01-01_2024-12-31.tif",
    "nodata": -9999,
    "bands": [
     {
@@ -89,8 +90,8 @@
      "unit": "per year",
      "legend": {
       "type": "continuous",
-      "min": -0.0018256290350109339,
-      "max": 0.0018256290350109339,
+      "min": -0.002833510981872678,
+      "max": 0.002833510981872678,
       "palette": [
        "#8c510a",
        "#bf812d",
@@ -99,7 +100,8 @@
        "#80cdc1",
        "#35978f",
        "#01665e"
-      ]
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the slope in the file"
      },
      "stats": {
       "min": -0.047300003468990326,
@@ -401,38 +403,38 @@
  ],
  "files": [
   {
-   "path": "maps/trend_EVI_Modis_annual_None_2001-01-01_2024-12-31.tif",
+   "path": "maps/trend_EVI_Modis_annual_2001-01-01_2024-12-31.tif",
    "title": "Map (GeoTIFF): Trend of the mean annual EVI in each pixel, 2001-2024",
    "type": "GeoTIFF",
-   "bytes": 361277
+   "bytes": 364201
   },
   {
    "path": "data/trend_EVI_Modis_monthly_2001-01-01_2024-12-31.csv",
    "title": "Table (CSV): Trend of the mean EVI of the park in each month, 2001-2024",
    "type": "CSV",
-   "bytes": 2663
+   "bytes": 2489
   },
   {
    "path": "files/trend_EVI_Modis_monthly_2001-01-01_2024-12-31.png",
    "title": "Chart (PNG): Trend of the mean EVI of the park in each month, 2001-2024",
    "type": "PNG",
-   "bytes": 152447
+   "bytes": 153817
   },
   {
    "path": "data/EVI_Modis_monthly_mean_2001-01-01_2024-12-31.csv",
    "title": "Table (CSV): Monthly mean EVI of the park, 2001-2024",
    "type": "CSV",
-   "bytes": 28388
+   "bytes": 25817
   },
   {
    "path": "files/EVI_Modis_monthly_mean_2001-01-01_2024-12-31.png",
    "title": "Chart (PNG): Monthly mean EVI of the park, 2001-2024",
    "type": "PNG",
-   "bytes": 139931
+   "bytes": 142810
   }
  ],
  "software": {
-  "monitoreo": "0.3.88"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {
@@ -471,7 +473,7 @@
    "url": "https://doi.org/10.1080/01621459.1968.10480934"
   },
   {
-   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], October 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
    "doi": null,
    "url": "https://www.protectedplanet.net"
   }
