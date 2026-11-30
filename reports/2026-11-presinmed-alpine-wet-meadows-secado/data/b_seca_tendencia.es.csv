@@ -1,0 +1,2 @@
+region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
+"Borreguiles (manchas de 0,1 ha o más)",all,year,40,0.11282051282051282,1.025291041342415,0.3052258816258874,False,0.00035415079354618646,0.10116955148975991,1985,2025,,,LSWI,Landsat,annual,mean,mean,mk,1,year-1,30

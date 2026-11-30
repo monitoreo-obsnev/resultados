@@ -1,0 +1,573 @@
+{
+ "schema": 1,
+ "id": "2026-11-presinmed-alpine-wet-meadows-secado",
+ "title": "¿Se están secando los borreguiles de Sierra Nevada?",
+ "question": null,
+ "summary": "No en los últimos 40 años. La humedad de los borreguiles al final del verano (LSWI de julio-septiembre) no muestra tendencia de 1985 a 2025 (p = 0,31), ni solo con Landsat 5 y 7. Lo que varía es la humedad de un año a otro: los veranos de 1999, 2008, 1995 y 2005 fueron más secos que cualquiera reciente, y la parte de la superficie de borreguil en la clase húmeda no muestra tendencia desde 2017.",
+ "answer": "El LSWI medio de julio-septiembre de los borreguiles fue 0,10 en 1985-1994, 0,095 en 2000-2011 y 0,11 en 2013-2025. En los 40 veranos la tendencia es de +0,004 por década (Mann-Kendall p = 0,31); solo con Landsat 5 y 7 (1985-2011) es de −0,001 por década (p = 0,88), y solo con Landsat 8 y 9 (2013-2025) de +0,02 por década, tampoco significativa (p = 0,18). Los veranos más secos fueron 1999 (LSWI 0,03), 2008 (0,03, con dos imágenes), 1995 y 2005 (0,04) y 1994 (0,05); los más húmedos, 2010 (0,18), 2018 (0,16) y 1998, 2013 y 2004 (de 0,14 a 0,15). Los veranos secos de los últimos años, 2017 (0,08) y 2022 (0,09), fueron menos secos que los de los años noventa y de 2005.\n\nTemporada a temporada desde 2017 (Sentinel-2, de junio a octubre), el verdor y la humedad de los borreguiles tienen una correlación moderada (r de Pearson = 0,61): los dos fueron mínimos en 2017 (NDVI 0,40, LSWI 0,07); la humedad tuvo su máximo en 2018 (LSWI 0,19), cuando la nieve duró hasta junio, y el verdor en 2025 (NDVI 0,46).\n\nEl estado del hábitat tampoco muestra tendencia. Clasificando cada píxel por su LSWI de junio-septiembre como húmedo (0,10 o más, el umbral usado para los tipos del mapa de borreguiles), intermedio o seco (por debajo de 0,05), la parte húmeda de los borreguiles fue el 46 % en 2017 y el 56 % en 2022 (con el 26 % y el 18 % secos), el 86 % en 2018 y del 68 al 74 % en los demás veranos, sin tendencia (Mann-Kendall p = 0,68). Entre los mapas de 2017-2019 y 2023-2025, el 75 % de los píxeles sigue en la misma clase, el 13 % pasa a una clase más seca y el 12 % a una más húmeda: cada borreguil cambia de un periodo a otro, pero el conjunto de los borreguiles no.\n\nCómo depende la humedad de cada verano de la nieve de la primavera anterior se trata en el informe del deshielo.",
+ "method": "Datos: LSWI (también llamado NDMI) de Landsat 5, 7 (hasta mayo de 2003), 8 y 9 (Colección 2, reflectancia de superficie de nivel 2, 30 m), media de las imágenes despejadas de julio a septiembre de cada año, 1985-2025 (2012 no tiene imágenes), y de Sentinel-2 (nivel 2A, 20 m), 2017-2025. Zona de estudio: las manchas de 0,1 ha o más del mapa de borreguiles del Espacio Natural Sierra Nevada por encima de 2.000 m (B. P. Cazorla, octubre de 2026, sin publicar; 873 de sus 1.006 ha). Python, monitoreo.services: time_series, trend_table, area_by_class y download_comparison; unos 40 minutos de cálculo en Google Earth Engine.\n\nTendencias: test de Mann-Kendall (significativa si p < 0,05) y pendiente de Sen. Verdor y humedad por temporada: dos time_series de los borreguiles (media de junio a octubre de cada año, Sentinel-2), unidas en una tabla. Estado del hábitat: la parte húmeda de cada verano, de nueve llamadas a area_by_class sobre junio-septiembre de 2017 a 2025, una por verano (la tabla está entre las descargas), y mapas del LSWI medio de junio-septiembre de 2017-2019 y 2023-2025 (download_comparison), dibujados en las mismas clases.",
+ "sections": [
+  {
+   "title": "Por qué importa para PRESINMED",
+   "text": "PRESINMED espera que menos nieve y más sequía de verano sequen los borreguiles. En Sierra Nevada su frecuencia de nieve baja 3,7 puntos porcentuales por década y el déficit hídrico climático sube, pero la humedad que conservan al final del verano no ha bajado en los últimos 40 años. Esta resiliencia, que puede venir de borreguiles alimentados por fuentes y aguas subterráneas, hay que comprobarla en el campo y seguirla; estas series son su línea de base."
+  },
+  {
+   "title": "Limitaciones",
+   "text": "El LSWI mide el agua de la vegetación y de la superficie del suelo, no la humedad del suelo más profundo, y no se ha calibrado con medidas de campo en estos borreguiles; el umbral de 0,10 viene de los tipos del mapa de borreguiles y aún no se ha validado en el campo. MonitorEO une Landsat 5, 7, 8 y 9 sin calibrarlos entre sí, por eso la tendencia se da también solo con Landsat 5 y 7. Nueve veranos de Sentinel-2 son pocos para tendencias por píxel."
+  }
+ ],
+ "region": {
+  "name": "Sierra Nevada",
+  "full_name": "Borreguiles del Espacio Natural Sierra Nevada (por encima de 2.000 m)",
+  "area_km2": 8.7,
+  "bounds": [
+   -3.475147,
+   36.978029,
+   -2.853782,
+   37.175487
+  ]
+ },
+ "variables": [
+  {
+   "variable": "LSWI",
+   "sensor": "Landsat",
+   "name": "Índice de agua de la superficie terrestre",
+   "unit": ""
+  },
+  {
+   "variable": "LSWI",
+   "sensor": "Sentinel-2",
+   "name": "Índice de agua de la superficie terrestre",
+   "unit": ""
+  }
+ ],
+ "analyses": [
+  {
+   "id": "series",
+   "name": "Serie temporal"
+  },
+  {
+   "id": "trend",
+   "name": "Tendencia"
+  },
+  {
+   "id": "map",
+   "name": "Mapa"
+  },
+  {
+   "id": "comparison",
+   "name": "Comparación de periodos"
+  }
+ ],
+ "periods": [
+  [
+   "1985-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2017-06-01",
+   "2019-09-30"
+  ],
+  [
+   "2023-06-01",
+   "2025-09-30"
+  ]
+ ],
+ "years": [
+  1985,
+  2025
+ ],
+ "published": "2026-11-29",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "PRESINMED, Sierra Nevada, noviembre de 2026",
+ "keywords": [
+  "PRESINMED",
+  "borreguiles",
+  "secado",
+  "humedad",
+  "LSWI",
+  "Landsat",
+  "Sentinel-2",
+  "estado del hábitat"
+ ],
+ "tags": [
+  "PRESINMED",
+  "Borreguiles",
+  "Humedad",
+  "Sequía"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+  "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+ },
+ "thumbnail": "thumbnail.es.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Humedad de final del verano (LSWI) de los borreguiles, 1985-2025 (Landsat)",
+   "caption": "LSWI medio de julio-septiembre de cada año, promediado sobre los borreguiles.",
+   "tool": "time_series",
+   "csv": "data/b_seca_serie.es.csv",
+   "png": null,
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "regiones/borreguiles_01ha.geojson",
+      "name_field": "name"
+     },
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "mean",
+     "season": [
+      "07-01",
+      "09-30"
+     ],
+     "scale": 30
+    },
+    "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"LSWI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"mean\", season=[\"07-01\", \"09-30\"], scale=30)"
+   },
+   "references": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    10,
+    13
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: índice de agua superficial terrestre",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ],
+   "sen": [
+    {
+     "region": "Borreguiles (manchas de 0,1 ha o más)",
+     "trend": "r2",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "period": "1985-2025",
+     "origin": 1985,
+     "from": 1985,
+     "to": 2025,
+     "slope": 0.00035415079354618646,
+     "intercept": 0.10116955148975991,
+     "p_value": 0.3052258816258874,
+     "significant": false
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia de la humedad de final del verano, 1985-2025",
+   "caption": "Test de Mann-Kendall y pendiente de Sen en los 40 veranos.",
+   "tool": "trend_table",
+   "csv": "data/b_seca_tendencia.es.csv",
+   "png": null,
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "regiones/borreguiles_01ha.geojson",
+      "name_field": "name"
+     },
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "mean",
+     "season": [
+      "07-01",
+      "09-30"
+     ],
+     "scale": 30
+    },
+    "python": "mo.trend_table(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"LSWI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"mean\", season=[\"07-01\", \"09-30\"], scale=30)"
+   },
+   "slope_unit": "por año",
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    13
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: índice de agua superficial terrestre",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "chart",
+   "chart": "series_two",
+   "title": "Verdor (NDVI) y humedad (LSWI) de los borreguiles en cada temporada sin nieve, 2017-2025 (Sentinel-2)",
+   "caption": "Media de junio a octubre de cada año en los borreguiles de 0,1 ha o más; NDVI en el eje izquierdo, LSWI en el derecho.",
+   "tool": null,
+   "csv": "data/b_ndvi_lswi_anual.es.csv",
+   "png": null,
+   "unit": "",
+   "step": "annual",
+   "call": null,
+   "ylabel": "NDVI",
+   "variables": [
+    "NDVI",
+    "LSWI"
+   ],
+   "other_ylabel": "LSWI",
+   "references": [
+    10
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Parte de los borreguiles en la clase húmeda cada verano, 2017-2025",
+   "caption": "Superficie de borreguil con un LSWI medio de junio-septiembre de 0,10 o más (la clase húmeda), en % del total; de nueve llamadas a area_by_class, una por verano (Sentinel-2), con la recta de Sen de los nueve valores.",
+   "tool": null,
+   "csv": "data/b_estado_anual.es.csv",
+   "png": null,
+   "unit": "%",
+   "step": "annual",
+   "call": null,
+   "ylabel": "Borreguiles en la clase húmeda (% de su superficie)",
+   "references": [
+    10
+   ],
+   "sen": [
+    {
+     "region": "Borreguiles",
+     "trend": null,
+     "start": "2017-01-01",
+     "end": "2025-12-31",
+     "period": "2017-2025",
+     "origin": 2017,
+     "from": 2017,
+     "to": 2025,
+     "slope": 0.2460000000000008,
+     "intercept": 68.084,
+     "p_value": 0.6766573217164245,
+     "significant": false
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "map",
+   "title": "Estado de los borreguiles en 2017-2019 y 2023-2025",
+   "caption": "LSWI medio de junio-septiembre en clases. El mapa muestra 2023-2025; elige 2017-2019 en «Comparar con (izquierda)» y mueve el control «Línea» para comparar los dos periodos. Píxeles de 20 m; el mapa se abre donde hay más borreguiles.",
+   "tool": "download_comparison",
+   "cog": "maps/b_estado_mapa.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "difference",
+     "label": "Diferencia (1 jun 2023 - 30 sept 2025 − 1 jun 2017 - 30 sept 2019)",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.12016753911972046,
+      "max": 0.12016753911972046,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "simétrico alrededor de 0, hasta el mayor en valor absoluto de los percentiles 1 y 99 de la diferencia en el archivo"
+     },
+     "stats": {
+      "min": -0.3506854176521301,
+      "max": 0.1452130377292633,
+      "p_low": -0.12016753911972046,
+      "p_high": 0.07667817875742913,
+      "mean": -0.0018505419126532779,
+      "count": 36622
+     }
+    },
+    {
+     "name": "reference",
+     "label": "Periodo de referencia (1 jun 2017 - 30 sept 2019)",
+     "unit": "",
+     "legend": {
+      "type": "breaks",
+      "breaks": [
+       0.05,
+       0.1
+      ],
+      "classes": [
+       {
+        "label": "Seco (por debajo de 0,05)",
+        "color": "#ecab4e"
+       },
+       {
+        "label": "Intermedio (de 0,05 a 0,10)",
+        "color": "#529400"
+       },
+       {
+        "label": "Húmedo (0,10 o más)",
+        "color": "#023701"
+       }
+      ]
+     },
+     "stats": {
+      "min": -0.316952645778656,
+      "max": 0.44922003149986267,
+      "p_low": -0.03364543210715056,
+      "p_high": 0.28622685432434086,
+      "mean": 0.1200532649276226,
+      "count": 36622
+     }
+    },
+    {
+     "name": "other",
+     "label": "Otro periodo (1 jun 2023 - 30 sept 2025)",
+     "unit": "",
+     "legend": {
+      "type": "breaks",
+      "breaks": [
+       0.05,
+       0.1
+      ],
+      "classes": [
+       {
+        "label": "Seco (por debajo de 0,05)",
+        "color": "#ecab4e"
+       },
+       {
+        "label": "Intermedio (de 0,05 a 0,10)",
+        "color": "#529400"
+       },
+       {
+        "label": "Húmedo (0,10 o más)",
+        "color": "#023701"
+       }
+      ]
+     },
+     "stats": {
+      "min": -0.3819027245044708,
+      "max": 0.48303064703941345,
+      "p_low": -0.0314905708655715,
+      "p_high": 0.270077473819256,
+      "mean": 0.1182027230171659,
+      "count": 36622
+     }
+    }
+   ],
+   "band": "other",
+   "significance": null,
+   "images": null,
+   "call": {
+    "tool": "download_comparison",
+    "args": {
+     "region": {
+      "file": "regiones/borreguiles_01ha.geojson",
+      "name_field": "name"
+     },
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "start": "2017-06-01",
+     "end": "2019-09-30",
+     "other_start": "2023-06-01",
+     "other_end": "2025-09-30",
+     "season": [
+      "06-01",
+      "09-30"
+     ],
+     "metric": "mean"
+    },
+    "python": "mo.download_comparison(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"LSWI\", sensor=\"Sentinel-2\", start=\"2017-06-01\", end=\"2019-09-30\", other_start=\"2023-06-01\", other_end=\"2025-09-30\", season=[\"06-01\", \"09-30\"], metric=\"mean\")"
+   },
+   "crs": "EPSG:32630",
+   "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    457820.0,
+    4092540.0,
+    512980.0,
+    4114340.0
+   ],
+   "bounds": [
+    -3.475147,
+    36.978029,
+    -2.853782,
+    37.175487
+   ],
+   "size": [
+    2758,
+    1090
+   ],
+   "resolution": 20.0,
+   "basemap": "pnoa",
+   "view": [
+    -3.4391,
+    37.0266,
+    -3.3494,
+    37.0629
+   ],
+   "references": [
+    4,
+    6,
+    8,
+    10,
+    11,
+    13
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: índice de agua superficial terrestre",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "data/b_seca_serie.es.csv",
+   "title": "Tabla (CSV): Humedad de final del verano (LSWI) de los borreguiles, 1985-2025 (Landsat)",
+   "type": "CSV",
+   "bytes": 4778
+  },
+  {
+   "path": "data/b_seca_tendencia.es.csv",
+   "title": "Tabla (CSV): Tendencia de la humedad de final del verano, 1985-2025",
+   "type": "CSV",
+   "bytes": 371
+  },
+  {
+   "path": "data/b_ndvi_lswi_anual.es.csv",
+   "title": "Tabla (CSV): Verdor (NDVI) y humedad (LSWI) de los borreguiles en cada temporada sin nieve, 2017-2025 (Sentinel-2)",
+   "type": "CSV",
+   "bytes": 853
+  },
+  {
+   "path": "data/b_estado_anual.es.csv",
+   "title": "Tabla (CSV): Parte de los borreguiles en la clase húmeda cada verano, 2017-2025",
+   "type": "CSV",
+   "bytes": 536
+  },
+  {
+   "path": "maps/b_estado_mapa.tif",
+   "title": "Mapa (GeoTIFF): Estado de los borreguiles en 2017-2019 y 2023-2025",
+   "type": "GeoTIFF",
+   "bytes": 1130391
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9C7I13B",
+   "url": "https://doi.org/10.5066/P9C7I13B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "Xiao, X., Zhang, Q., Braswell, B., Urbanski, S., Boles, S., Wofsy, S., Moore, B., & Ojima, D. (2004). Modeling gross primary production of temperate deciduous broadleaf forest using satellite images and climate data. Remote Sensing of Environment, 91(2), 256–270.",
+   "doi": "10.1016/j.rse.2004.03.010",
+   "url": "https://doi.org/10.1016/j.rse.2004.03.010"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "Contains modified Copernicus Sentinel data 2017-2025",
+  "PNOA orthophoto CC BY 4.0 scne.es (Instituto Geográfico Nacional, Spain)"
+ ],
+ "lang": "es"
+}

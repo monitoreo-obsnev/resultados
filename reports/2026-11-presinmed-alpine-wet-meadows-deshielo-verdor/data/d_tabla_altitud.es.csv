@@ -1,0 +1,5 @@
+Banda de altitud,"Día del deshielo, Landsat 1985-2025 (día del año)","Día del deshielo, Sentinel-2 2017-2025 (día del año)",r con el NDVI,p (NDVI),r con el LSWI,p (LSWI)
+Todos los borreguiles,139,117,+0.58,< 0.001,+0.55,< 0.001
+2.000-2.400 m,114,96,+0.53,< 0.001,+0.47,0.002
+2.400-2.700 m,138,116,+0.52,< 0.001,+0.45,0.004
+Por encima de 2.700 m,162,140,+0.51,< 0.001,+0.64,< 0.001

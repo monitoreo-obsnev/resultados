@@ -1,0 +1,91 @@
+region,date,value,n_pixels,n_images,year,doy,variable,sensor,step,metric,stat,unit,scale_m
+"Borreguiles (manchas de 0,5 ha o más)",2017-06-01,0.1859752029518731,24006,15,2017,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2017-07-01,0.10814888476413885,24006,13,2017,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2017-08-01,0.04283136061195011,24006,13,2017,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2017-09-01,0.026824344525229905,24006,16,2017,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2017-10-01,0.010140401725584542,24006,17,2017,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2018-06-01,0.30038414968313476,24006,18,2018,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2018-07-01,0.1849750498704848,24006,18,2018,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2018-08-01,0.13737380053461687,24006,18,2018,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2018-09-01,0.12582502865589382,24004,18,2018,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2018-10-01,0.12483428589588982,23845,21,2018,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2019-06-01,0.18695454916116472,23963,18,2019,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2019-07-01,0.13817957076014364,24006,18,2019,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2019-08-01,0.07747279276855291,24006,18,2019,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2019-09-01,0.051977672086459675,24006,18,2019,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2019-10-01,0.0598876601897489,24006,21,2019,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2020-06-01,0.21100039750799354,23998,18,2020,153,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2020-07-01,0.17117063468649893,24006,18,2020,183,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2020-08-01,0.08657749614399672,24006,21,2020,214,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2020-09-01,0.05668832611919012,24006,18,2020,245,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2020-10-01,0.04858871634078284,24006,18,2020,275,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2021-06-01,0.21537707230039313,24006,18,2021,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2021-07-01,0.17019716624063627,24006,18,2021,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2021-08-01,0.08914157604065247,24006,21,2021,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2021-09-01,0.05216646977898411,24005,18,2021,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2021-10-01,0.0341390241133943,24005,18,2021,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2022-06-01,0.13938469530710498,24006,18,2022,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2022-07-01,0.13408330309107278,24006,18,2022,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2022-08-01,0.07679658207997933,24006,21,2022,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2022-09-01,0.07345321833383973,24006,18,2022,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2022-10-01,0.051243729537678334,23820,18,2022,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2023-06-01,0.17631659565822844,24004,18,2023,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2023-07-01,0.17498504318162147,24006,18,2023,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2023-08-01,0.10774991703053476,24006,21,2023,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2023-09-01,0.07831892455363658,24006,18,2023,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2023-10-01,0.11368524459884699,24005,18,2023,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2024-06-01,0.20948842584695254,24006,18,2024,153,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2024-07-01,0.1566062569793249,24006,21,2024,183,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2024-08-01,0.08798976260693113,24006,18,2024,214,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2024-09-01,0.07148831235591796,24006,18,2024,245,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2024-10-01,0.05318725957961159,24006,18,2024,275,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2025-06-01,0.17108753451671968,24006,27,2025,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2025-07-01,0.18077393568377675,24006,30,2025,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2025-08-01,0.09230544500784878,24006,25,2025,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2025-09-01,0.04249853915160807,24006,26,2025,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+"Borreguiles (manchas de 0,5 ha o más)",2025-10-01,0.026240058560910693,24006,26,2025,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2017-06-01,0.057352211181143344,65538,15,2017,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2017-07-01,0.028626896504320123,65563,13,2017,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2017-08-01,0.003425423221087573,65542,13,2017,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2017-09-01,0.0047057522443274425,65555,16,2017,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2017-10-01,0.010253382882715847,65563,17,2017,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2018-06-01,0.21447460303066854,65470,18,2018,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2018-07-01,0.08228631442034379,65553,18,2018,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2018-08-01,0.028876194168060993,65563,18,2018,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2018-09-01,0.03047337544353557,65535,18,2018,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2018-10-01,0.05052370620883458,64570,21,2018,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2019-06-01,0.07531227028572375,65223,18,2019,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2019-07-01,0.03477301812822293,65542,18,2019,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2019-08-01,0.01546295315173988,65544,18,2019,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2019-09-01,0.01315513856834812,65563,18,2019,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2019-10-01,0.03466207662894999,65563,21,2019,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2020-06-01,0.10241680083081971,65453,18,2020,153,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2020-07-01,0.0677154855424461,65538,18,2020,183,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2020-08-01,0.024749949125782978,65551,21,2020,214,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2020-09-01,0.030383479029488653,65563,18,2020,245,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2020-10-01,0.0391954134622643,65563,18,2020,275,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2021-06-01,0.09750963760310812,65556,18,2021,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2021-07-01,0.0806228374673935,65538,18,2021,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2021-08-01,0.0366100492291447,65558,21,2021,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2021-09-01,0.023521437483518006,65563,18,2021,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2021-10-01,0.02621371703487292,65563,18,2021,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2022-06-01,0.04562843155811107,65560,18,2022,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2022-07-01,0.03741586376340317,65538,18,2022,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2022-08-01,0.012197645471354141,65544,21,2022,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2022-09-01,0.02559504884513457,65560,18,2022,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2022-10-01,0.034173173934911254,64737,18,2022,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2023-06-01,0.052805820759219885,65544,18,2023,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2023-07-01,0.07058995887834713,65553,18,2023,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2023-08-01,0.04051677483720861,65553,21,2023,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2023-09-01,0.03372576544583165,65560,18,2023,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2023-10-01,0.07766555009184689,65563,18,2023,274,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2024-06-01,0.1143641250624262,65545,18,2024,153,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2024-07-01,0.057412240437056894,65544,21,2024,183,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2024-08-01,0.02462378771030895,65554,18,2024,214,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2024-09-01,0.027752226801504735,65553,18,2024,245,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2024-10-01,0.03961897356649044,65563,18,2024,275,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2025-06-01,0.06789615073733213,65500,27,2025,152,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2025-07-01,0.060501692917945125,65560,30,2025,182,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2025-08-01,0.02208175657308488,65560,25,2025,213,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2025-09-01,0.0036623309552545895,65560,26,2025,244,LSWI,Sentinel-2,monthly,mean,mean,1,20
+Terreno de alrededor (a 40-100 m de los borreguiles),2025-10-01,0.01594122671153218,65563,26,2025,274,LSWI,Sentinel-2,monthly,mean,mean,1,20

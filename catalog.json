@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-30T11:37:08",
+ "updated": "2026-11-30T11:47:28",
  "software": {
   "monitoreo": "0.3.105"
  },
@@ -654,6 +654,542 @@
    "thumbnail": "reports/2026-11-presinmed-alpine-wet-meadows-verdor-40-anos/thumbnail.png",
    "maps": 1,
    "charts": 2
+  },
+  {
+   "id": "2026-11-presinmed-alpine-wet-meadows-verdor-40-anos",
+   "lang": "es",
+   "title": "¿Ha cambiado el verdor de verano de los borreguiles de Sierra Nevada en los últimos 40 años?",
+   "question": null,
+   "summary": "No de forma clara. Con Landsat 5 y 7 (1985-2011) su NDVI de verano no muestra tendencia. La subida en toda la serie (+0,017 por década) viene de un salto en 2013, cuando la serie pasa de Landsat 5 y 7 a Landsat 8, y el salto es más o menos del tamaño de la diferencia conocida entre estos sensores.",
+   "region": {
+    "name": "Sierra Nevada",
+    "full_name": "Borreguiles del Espacio Natural Sierra Nevada (por encima de 2.000 m)",
+    "area_km2": 8.7,
+    "bounds": [
+     -3.475373,
+     36.978028,
+     -2.853556,
+     37.175577
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Índice de vegetación de diferencia normalizada",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "series",
+     "name": "Serie temporal"
+    },
+    {
+     "id": "trend",
+     "name": "Tendencia"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparación de periodos"
+    }
+   ],
+   "periods": [
+    [
+     "1985-01-01",
+     "1994-12-31"
+    ],
+    [
+     "1985-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2016-01-01",
+     "2025-12-31"
+    ]
+   ],
+   "years": [
+    1985,
+    2025
+   ],
+   "published": "2026-11-29",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "PRESINMED, Sierra Nevada, noviembre de 2026",
+   "keywords": [
+    "PRESINMED",
+    "borreguiles",
+    "NDVI",
+    "Landsat",
+    "verdor",
+    "40 años"
+   ],
+   "tags": [
+    "PRESINMED",
+    "Borreguiles",
+    "Verdor"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+    "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+   },
+   "path": "reports/2026-11-presinmed-alpine-wet-meadows-verdor-40-anos/report.es.json",
+   "thumbnail": "reports/2026-11-presinmed-alpine-wet-meadows-verdor-40-anos/thumbnail.es.png",
+   "maps": 1,
+   "charts": 2
+  },
+  {
+   "id": "2026-11-presinmed-alpine-wet-meadows-nieve",
+   "lang": "es",
+   "title": "¿Pasan los borreguiles de Sierra Nevada menos tiempo bajo la nieve?",
+   "question": null,
+   "summary": "Sí. Desde 1984 la parte del periodo de octubre a julio que los borreguiles pasan bajo la nieve ha bajado de cerca del 48 % al 34 % según la recta de Sen (Landsat; −3,7 puntos porcentuales por década, p = 0,01). La bajada ha sido más rápida en la última década y en los borreguiles bajos y medios, y el 98 % de los píxeles de borreguil tiene menos nieve en 2014-2025 que en 1984-1995.",
+   "region": {
+    "name": "Sierra Nevada",
+    "full_name": "Borreguiles del Espacio Natural Sierra Nevada (por encima de 2.000 m)",
+    "area_km2": 8.7,
+    "bounds": [
+     -3.475495,
+     36.977758,
+     -2.842025,
+     37.195048
+    ]
+   },
+   "variables": [
+    {
+     "variable": "SCF",
+     "sensor": "Landsat",
+     "name": "Frecuencia de nieve",
+     "unit": "%"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "series",
+     "name": "Serie temporal"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparación de periodos"
+    }
+   ],
+   "periods": [
+    [
+     "1984-10-01",
+     "1995-07-31"
+    ],
+    [
+     "1984-10-01",
+     "2025-07-31"
+    ],
+    [
+     "2014-10-01",
+     "2025-07-31"
+    ]
+   ],
+   "years": [
+    1984,
+    2025
+   ],
+   "published": "2026-11-29",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "PRESINMED, Sierra Nevada, noviembre de 2026",
+   "keywords": [
+    "PRESINMED",
+    "borreguiles",
+    "nieve",
+    "frecuencia de nieve",
+    "Landsat",
+    "cambio climático"
+   ],
+   "tags": [
+    "PRESINMED",
+    "Borreguiles",
+    "Nieve"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+    "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+   },
+   "path": "reports/2026-11-presinmed-alpine-wet-meadows-nieve/report.es.json",
+   "thumbnail": "reports/2026-11-presinmed-alpine-wet-meadows-nieve/thumbnail.es.png",
+   "maps": 1,
+   "charts": 2
+  },
+  {
+   "id": "2026-11-presinmed-sierra-nevada-clima",
+   "lang": "es",
+   "title": "¿Se está calentando y secando la alta montaña de Sierra Nevada?",
+   "question": null,
+   "summary": "Más cálida, sí; más seca, solo en parte. Desde 1951 el aire se ha calentado 0,29 °C por década (unos 2,2 °C en 75 años), con una tendencia significativa en 11 de los 12 meses. La precipitación no muestra una tendencia significativa, pero el déficit hídrico climático ha crecido 18 mm por década desde 1958.",
+   "region": {
+    "name": "Sierra Nevada",
+    "full_name": "Alta montaña del Espacio Natural Sierra Nevada (por encima de 2.000 m)",
+    "area_km2": 551
+   },
+   "variables": [
+    {
+     "variable": "TMEAN",
+     "sensor": "ERA5-Land",
+     "name": "Temperatura media del aire",
+     "unit": "°C"
+    },
+    {
+     "variable": "PRECIP",
+     "sensor": "ERA5-Land",
+     "name": "Precipitación",
+     "unit": "mm/mes"
+    },
+    {
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "name": "Déficit hídrico climático",
+     "unit": "mm/mes"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "series",
+     "name": "Serie temporal"
+    },
+    {
+     "id": "trend",
+     "name": "Tendencia"
+    }
+   ],
+   "periods": [
+    [
+     "1951-01-01",
+     "2025-12-31"
+    ],
+    [
+     "1958-01-01",
+     "2024-12-31"
+    ]
+   ],
+   "years": [
+    1951,
+    2025
+   ],
+   "published": "2026-11-29",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "PRESINMED, Sierra Nevada, noviembre de 2026",
+   "keywords": [
+    "PRESINMED",
+    "cambio climático",
+    "temperatura",
+    "precipitación",
+    "déficit hídrico",
+    "sequía",
+    "alta montaña"
+   ],
+   "tags": [
+    "PRESINMED",
+    "Clima",
+    "Temperatura",
+    "Sequía",
+    "Alta montaña"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+    "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+   },
+   "path": "reports/2026-11-presinmed-sierra-nevada-clima/report.es.json",
+   "thumbnail": "reports/2026-11-presinmed-sierra-nevada-clima/thumbnail.es.png",
+   "maps": 0,
+   "charts": 4
+  },
+  {
+   "id": "2026-11-presinmed-alpine-wet-meadows-secado",
+   "lang": "es",
+   "title": "¿Se están secando los borreguiles de Sierra Nevada?",
+   "question": null,
+   "summary": "No en los últimos 40 años. La humedad de los borreguiles al final del verano (LSWI de julio-septiembre) no muestra tendencia de 1985 a 2025 (p = 0,31), ni solo con Landsat 5 y 7. Lo que varía es la humedad de un año a otro: los veranos de 1999, 2008, 1995 y 2005 fueron más secos que cualquiera reciente, y la parte de la superficie de borreguil en la clase húmeda no muestra tendencia desde 2017.",
+   "region": {
+    "name": "Sierra Nevada",
+    "full_name": "Borreguiles del Espacio Natural Sierra Nevada (por encima de 2.000 m)",
+    "area_km2": 8.7,
+    "bounds": [
+     -3.475147,
+     36.978029,
+     -2.853782,
+     37.175487
+    ]
+   },
+   "variables": [
+    {
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "name": "Índice de agua de la superficie terrestre",
+     "unit": ""
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "name": "Índice de agua de la superficie terrestre",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "series",
+     "name": "Serie temporal"
+    },
+    {
+     "id": "trend",
+     "name": "Tendencia"
+    },
+    {
+     "id": "map",
+     "name": "Mapa"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparación de periodos"
+    }
+   ],
+   "periods": [
+    [
+     "1985-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2017-06-01",
+     "2019-09-30"
+    ],
+    [
+     "2023-06-01",
+     "2025-09-30"
+    ]
+   ],
+   "years": [
+    1985,
+    2025
+   ],
+   "published": "2026-11-29",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "PRESINMED, Sierra Nevada, noviembre de 2026",
+   "keywords": [
+    "PRESINMED",
+    "borreguiles",
+    "secado",
+    "humedad",
+    "LSWI",
+    "Landsat",
+    "Sentinel-2",
+    "estado del hábitat"
+   ],
+   "tags": [
+    "PRESINMED",
+    "Borreguiles",
+    "Humedad",
+    "Sequía"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+    "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+   },
+   "path": "reports/2026-11-presinmed-alpine-wet-meadows-secado/report.es.json",
+   "thumbnail": "reports/2026-11-presinmed-alpine-wet-meadows-secado/thumbnail.es.png",
+   "maps": 1,
+   "charts": 4
+  },
+  {
+   "id": "2026-11-presinmed-alpine-wet-meadows-humedad",
+   "lang": "es",
+   "title": "¿Se mantienen verdes y húmedos los borreguiles de Sierra Nevada durante la sequía de verano?",
+   "question": null,
+   "summary": "Sí. En julio y agosto los borreguiles mantienen un NDVI medio de 0,45 y un LSWI medio de 0,12, más o menos el doble del NDVI y el triple del LSWI del terreno que los rodea. Su verdor alcanza el máximo en junio, tras el deshielo, y baja en agosto y septiembre.",
+   "region": {
+    "name": "Sierra Nevada",
+    "full_name": "Borreguiles del Espacio Natural Sierra Nevada (por encima de 2.000 m)",
+    "area_km2": 8.7,
+    "bounds": [
+     -3.475147,
+     36.978029,
+     -2.853782,
+     37.175487
+    ]
+   },
+   "variables": [
+    {
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "name": "Índice de agua de la superficie terrestre",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "name": "Índice de vegetación de diferencia normalizada",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "map",
+     "name": "Mapa"
+    },
+    {
+     "id": "series",
+     "name": "Serie temporal"
+    }
+   ],
+   "periods": [
+    [
+     "2017-06-01",
+     "2025-10-31"
+    ],
+    [
+     "2017-07-01",
+     "2025-08-31"
+    ]
+   ],
+   "years": [
+    2017,
+    2025
+   ],
+   "published": "2026-11-29",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "PRESINMED, Sierra Nevada, noviembre de 2026",
+   "keywords": [
+    "PRESINMED",
+    "borreguiles",
+    "humedad",
+    "LSWI",
+    "NDVI",
+    "Sentinel-2",
+    "sequía de verano"
+   ],
+   "tags": [
+    "PRESINMED",
+    "Borreguiles",
+    "Humedad",
+    "Verdor"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+    "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+   },
+   "path": "reports/2026-11-presinmed-alpine-wet-meadows-humedad/report.es.json",
+   "thumbnail": "reports/2026-11-presinmed-alpine-wet-meadows-humedad/thumbnail.es.png",
+   "maps": 1,
+   "charts": 3
+  },
+  {
+   "id": "2026-11-presinmed-alpine-wet-meadows-deshielo-verdor",
+   "lang": "es",
+   "title": "¿Un deshielo más temprano hace que los borreguiles de Sierra Nevada estén más verdes o más secos?",
+   "question": null,
+   "summary": "Más secos y menos verdes. De 1985 a 2025, cuanto antes se fundió la nieve de los borreguiles, menos verdes y menos húmedos estuvieron en julio-septiembre (r de Pearson del día del deshielo = 0,58 con el verdor, NDVI, y 0,55 con la humedad, LSWI): se comportan como pastos limitados por el agua, no por la temperatura. La lluvia de verano lo compensa en parte.",
+   "region": {
+    "name": "Sierra Nevada",
+    "full_name": "Borreguiles del Espacio Natural Sierra Nevada (por encima de 2.000 m)",
+    "area_km2": 8.7,
+    "bounds": [
+     -3.475494,
+     36.977848,
+     -2.842026,
+     37.194958
+    ]
+   },
+   "variables": [
+    {
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "name": "Día del deshielo",
+     "unit": "día del año"
+    },
+    {
+     "variable": "SMOD",
+     "sensor": "Sentinel-2",
+     "name": "Día del deshielo",
+     "unit": "día del año"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "series",
+     "name": "Serie temporal"
+    },
+    {
+     "id": "map",
+     "name": "Mapa"
+    }
+   ],
+   "periods": [
+    [
+     "1985-01-01",
+     "2025-08-31"
+    ],
+    [
+     "2017-01-01",
+     "2025-08-31"
+    ]
+   ],
+   "years": [
+    1985,
+    2025
+   ],
+   "published": "2026-11-29",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "PRESINMED, Sierra Nevada, noviembre de 2026",
+   "keywords": [
+    "PRESINMED",
+    "borreguiles",
+    "deshielo",
+    "día del deshielo",
+    "SMOD",
+    "NDVI",
+    "LSWI",
+    "Landsat",
+    "Sentinel-2",
+    "limitación por el agua"
+   ],
+   "tags": [
+    "PRESINMED",
+    "Borreguiles",
+    "Nieve",
+    "Verdor",
+    "Humedad"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+    "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+   },
+   "path": "reports/2026-11-presinmed-alpine-wet-meadows-deshielo-verdor/report.es.json",
+   "thumbnail": "reports/2026-11-presinmed-alpine-wet-meadows-deshielo-verdor/thumbnail.es.png",
+   "maps": 1,
+   "charts": 4
   },
   {
    "id": "2026-11-everest-c13-microrrefugios",
