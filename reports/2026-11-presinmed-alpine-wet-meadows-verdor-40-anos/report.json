@@ -1,23 +1,24 @@
 {
  "schema": 1,
  "id": "2026-11-presinmed-alpine-wet-meadows-verdor-40-anos",
+ "lang": "en",
  "title": "Has the summer greenness of the alpine wet meadows of Sierra Nevada changed over the last 40 years?",
  "question": null,
- "summary": "Not clearly. With Landsat 5 and 7 (1985-2011) their summer NDVI shows no trend. The rise over the whole series (+0.017 per decade) comes from a step in 2013, when the series switches from Landsat 5 and 7 to Landsat 8, and the step is about the size of the known difference between these sensors.",
- "answer": "The mean July-September NDVI of the alpine wet meadows was 0.35 in 1985-1994 and 0.40 in 2016-2025. Over the 40\nsummers the trend is +0.017 per decade (Mann-Kendall p = 0.006), but it does not reflect a steady change: with\nLandsat 5 and 7 alone (1985-2011) there is no trend (+0.002 per decade, p = 0.85), nor with Landsat 8 and 9\nalone (2013-2025; p = 0.54). The mean jumps from 0.35 in 2000-2011 to 0.40 in 2013-2025, when Landsat 8 replaces\nLandsat 5 and 7; the jump is about the size of the NDVI offset between those sensors (see Caveats). The\ndifference map between the two decades (+0.05 in the median pixel, +0.06 below 2400 m and +0.03 above 2700 m)\nincludes the same offset.\n\nWhat does change is the greenness from one summer to the next: the least green summers were 2005 (0.28), 2008,\n1994 and 1999; the greenest, 2018 (0.45), 2013, 2025 and 2010.",
- "method": "Data: NDVI from Landsat 5, 7 (until May 2003), 8 and 9 (Collection 2, Level 2 surface reflectance, 30 m), mean of\nthe clear images of July to September each year, 1985-2025 (2012 has no images: the gap between Landsat 5 and\nLandsat 8). Study area: the patches of 0.1 ha or more in the alpine wet meadow map (B. P. Cazorla, October 2026,\nunpublished; 873 of its 1,006 ha). Python, monitoreo.services: time_series, trend_table and download_comparison,\non 30 m pixels; about 30 minutes of computation in Google Earth Engine.\n\nTrends: Mann-Kendall test (significant if p < 0.05) and Sen's slope. Map: mean summer NDVI of 2016-2025 minus\nthat of 1985-1994, in the pixels of the alpine wet meadows.",
+ "summary": "Not clearly. With Landsat 5 and 7 (1985-2011), the summer NDVI of the alpine wet meadows shows no trend. The rise over the whole series (+0.017 per decade) comes from a step in 2013, when the series switches from Landsat 5 and 7 to Landsat 8, and the step is about the size of the known difference between these sensors.",
+ "answer": "The mean July-September NDVI of the alpine wet meadows was 0.35 in 1985-1994 and 0.40 in 2016-2025. Over the 40\nsummers the trend is +0.017 per decade (Mann-Kendall p = 0.006), but it does not reflect a steady change: with\nLandsat 5 and 7 alone (1985-2011) there is no trend (+0.002 per decade, p = 0.85), and none with Landsat 8 and 9 alone either (2013-2025; p = 0.54). The mean jumps from 0.35 in 2000-2011 to 0.40 in 2013-2025, when Landsat 8 replaces\nLandsat 5 and 7; the jump is about the size of the NDVI offsets between those sensors (about 0.02 between Landsat 5 and 7 and 0.03 between Landsat 7 and 8; see Caveats). The\ndifference map between the two decades (+0.05 in the median pixel, +0.06 below 2400 m and +0.03 above 2700 m)\nincludes the same offset.\n\nWhat does change is the greenness from one summer to the next: the least green summers were 2005 (0.28), 2008,\n1994 and 1999; the greenest, 2018 (0.45), 2013, 2025 and 2010.",
+ "method": "Data: NDVI from Landsat 5, 7 (until May 2003), 8 and 9 (Collection 2, Level 2 surface reflectance, 30 m), mean of\nthe clear images of July to September each year, 1985-2025 (2012 has no images: the gap between Landsat 5 and\nLandsat 8). Study area: the patches of 0.1 ha or more in the alpine wet meadow map (B. P. Cazorla, October 2026,\nunpublished; 873 of its 1006 ha). Python, monitoreo.services: time_series, trend_table and download_comparison,\non 30 m pixels; about 30 minutes of computation in Google Earth Engine.\n\nTrends: Mann-Kendall test (significant if p < 0.05) and Sen's slope. Map: mean summer NDVI of 2016-2025 minus\nthat of 1985-1994, in the pixels of the alpine wet meadows.",
  "sections": [
   {
    "title": "Compared with the high mountains",
-   "text": "The high mountains above 2000 m as a whole did become greener during the Landsat 5 and 7 period (+0.018 per decade from 1985 to 2011, p = 0.009, same method on 90 m pixels), especially below 2300 m, where most of the pine plantations are. The alpine wet meadows do not follow that trend: the change is in the land around them, not in the meadows."
+   "text": "The high mountains above 2000 m as a whole did become greener during the Landsat 5 and 7 period (+0.018 per decade from 1985 to 2011, p = 0.009, same method on 90 m pixels), especially below 2300 m, where most of the pine plantations are. The alpine wet meadows do not follow that trend: the greening happened elsewhere in the high mountains, not in the meadows."
   },
   {
    "title": "Compared with Sentinel-2",
-   "text": "Sentinel-2 (20 m) only starts in 2017, so it cannot cover 40 years, but it can be used to check the recent Landsat years. Over the same alpine wet meadows, the July-September mean NDVI of the two sensors for 2017-2025 follows the same ups and downs (Pearson r = 0.95; lowest in 2017, highest in 2018 and 2025), with Sentinel-2 always about 0.025 higher: a fixed offset between the sensors, not a change. Neither shows a trend over those nine summers (Mann-Kendall p = 0.40 for both). The recent Landsat values for the meadows are therefore reliable, and the 2013 step comes from the switch to Landsat 8, not from the meadows."
+   "text": "The Sentinel-2 series (20 m) only starts in 2017, so it cannot cover 40 years, but it can be used to check the recent Landsat years. Over the same alpine wet meadows, the July-September mean NDVI of the two sensors for 2017-2025 follows the same ups and downs (Pearson r = 0.95; lowest in 2017, highest in 2018 and 2025), with Sentinel-2 always about 0.025 higher: a fixed offset between the sensors, not a change. Neither shows a trend over those nine summers (Mann-Kendall p = 0.40 for both). The recent Landsat values for the meadows are therefore reliable, and the 2013 step is consistent with the switch to Landsat 8 rather than a change in the meadows."
   },
   {
    "title": "Why it matters for PRESINMED",
-   "text": "PRESINMED asks whether the alpine wet meadows are losing area, greenness and connectivity under a drier climate. Forty summers of Landsat data show that their summer greenness has held steady despite less snow, and that it varies from year to year. Finding out whether their area or edges have changed would require maps of the alpine wet meadows for other years."
+   "text": "PRESINMED asks whether the alpine wet meadows are losing area, greenness and connectivity under a drier climate. Forty summers of Landsat data show no clear long-term trend in their summer greenness despite less snow, although it varies from year to year. Finding out whether their area or edges have changed would require maps of the alpine wet meadows for other years."
   },
   {
    "title": "Caveats",
@@ -75,7 +76,7 @@
   1985,
   2025
  ],
- "published": "2026-11-29",
+ "published": "2026-11-30",
  "authors": [
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
@@ -173,7 +174,7 @@
    "kind": "chart",
    "chart": "trends",
    "title": "Trend in summer NDVI of the alpine wet meadows, 1985-2025",
-   "caption": "Mann-Kendall test and Sen's slope over the 40 summers; read it bearing in mind the 2013 step.",
+   "caption": "Mann-Kendall test and Sen's slope over the 40 summers; interpret it with the 2013 step in mind; the slope is per year (the text gives it per decade).",
    "tool": "trend_table",
    "csv": "data/b_verdor_tendencia.csv",
    "png": "files/b_verdor_tendencia.png",
@@ -442,7 +443,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.106"
  },
  "references": [
   {
