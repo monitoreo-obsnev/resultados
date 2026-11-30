@@ -1,0 +1,584 @@
+{
+ "schema": 1,
+ "id": "2026-11-presinmed-alpine-wet-meadows-secado",
+ "title": "Are the alpine wet meadows of Sierra Nevada drying out?",
+ "question": null,
+ "summary": "Not over the last 40 years. The late-summer moisture of the alpine wet meadows (July-September LSWI) shows no trend from 1985 to 2025 (p = 0.31), nor with Landsat 5 and 7 alone. What varies is moisture from year to year: the summers of 1999, 2008, 1995 and 2005 were drier than any recent one, and the share of the meadow area in the wet class has shown no trend since 2017.",
+ "answer": "The mean July-September LSWI of the alpine wet meadows was 0.10 in 1985-1994, 0.095 in 2000-2011 and 0.11 in\n2013-2025. Over the 40 summers the trend is +0.004 per decade (Mann-Kendall p = 0.31); with Landsat 5 and 7 alone\n(1985-2011) it is −0.001 per decade (p = 0.88), and with Landsat 8 and 9 alone (2013-2025) +0.02 per decade, also\nnot significant (p = 0.18). The driest summers were 1999 (LSWI 0.03), 2008 (0.03, from two images), 1995 and 2005\n(0.04) and 1994 (0.05); the wettest were 2010 (0.18), 2018 (0.16) and 1998, 2013 and 2004 (0.14 to 0.15). The dry\nsummers of recent years, 2017 (0.08) and 2022 (0.09), were less dry than those of the 1990s and of 2005.\n\nSeason by season since 2017 (Sentinel-2, June to October), the greenness and moisture of the alpine wet meadows\nare moderately correlated (Pearson r = 0.61): both were lowest in 2017 (NDVI 0.40, LSWI 0.07); moisture peaked\nin 2018 (LSWI 0.19), when the snow lasted into June, and greenness in 2025 (NDVI 0.46).\n\nHabitat condition shows no trend either. Classing each pixel by its June-September LSWI as wet (0.10 or more, the\nthreshold used for the types in the alpine wet meadow map), intermediate or dry (below 0.05), the wet share of\nthe meadows was 46 % in 2017 and 56 % in 2022 (with 26 % and 18 % dry), 86 % in 2018 and 68 to 74 % in the other\nsummers, with no trend (Mann-Kendall p = 0.68). Between the maps of 2017-2019 and 2023-2025, 75 % of the pixels\nstay in the same class, 13 % move to a drier class and 12 % to a moister one: individual meadows change from one\nperiod to the other, but the meadows as a whole do not.\n\nHow the moisture of each summer depends on the snow of the preceding spring is the subject of the snowmelt\nreport.",
+ "method": "Data: LSWI (also called NDMI) from Landsat 5, 7 (until May 2003), 8 and 9 (Collection 2, Level 2 surface\nreflectance, 30 m), mean of the clear images of July to September each year, 1985-2025 (2012 has no images), and\nfrom Sentinel-2 (Level-2A, 20 m), 2017-2025. Study area: the patches of 0.1 ha or more in the alpine wet meadow\nmap of the Espacio Natural Sierra Nevada above 2000 m (B. P. Cazorla, October 2026, unpublished; 873 of its\n1,006 ha). Python, monitoreo.services: time_series, trend_table, area_by_class and download_comparison; about 40\nminutes of computation in Google Earth Engine.\n\nTrends: Mann-Kendall test (significant if p < 0.05) and Sen's slope. Greenness and moisture by season: two\ntime_series of the alpine wet meadows (June-October mean of each year, Sentinel-2), joined in one table. Habitat\ncondition: the wet share of each summer, from nine area_by_class runs on June-September of 2017 to 2025, one per\nsummer (the table is among the downloads), and maps of mean June-September LSWI in 2017-2019 and 2023-2025\n(download_comparison), drawn in the same classes.",
+ "sections": [
+  {
+   "title": "Why it matters for PRESINMED",
+   "text": "PRESINMED expects less snow and more summer drought to dry out the alpine wet meadows. In Sierra Nevada their snow cover frequency is falling by 3.7 percentage points per decade and the climatic water deficit is rising, yet the moisture they keep in late summer has not declined over the last 40 years. This resilience, which may come from meadows fed by springs and groundwater, needs to be checked in the field and monitored; these series provide its baseline."
+  },
+  {
+   "title": "Caveats",
+   "text": "LSWI measures the water in vegetation and at the soil surface, not deeper soil moisture, and it has not been calibrated against field measurements in these meadows; the 0.10 threshold comes from the meadow types of the alpine wet meadow map and has not yet been validated in the field. MonitorEO merges Landsat 5, 7, 8 and 9 without cross-calibrating them, which is why the trend is also given for Landsat 5 and 7 alone. Nine Sentinel-2 summers are too few for per-pixel trends."
+  }
+ ],
+ "region": {
+  "name": "Sierra Nevada",
+  "full_name": "Alpine wet meadows of the Espacio Natural Sierra Nevada (above 2000 m)",
+  "area_km2": 8.7,
+  "bounds": [
+   -3.475147,
+   36.978029,
+   -2.853782,
+   37.175487
+  ]
+ },
+ "variables": [
+  {
+   "variable": "LSWI",
+   "sensor": "Landsat",
+   "name": "Land Surface Water Index",
+   "unit": ""
+  },
+  {
+   "variable": "LSWI",
+   "sensor": "Sentinel-2",
+   "name": "Land Surface Water Index",
+   "unit": ""
+  }
+ ],
+ "analyses": [
+  {
+   "id": "series",
+   "name": "Time series"
+  },
+  {
+   "id": "trend",
+   "name": "Trend"
+  },
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "comparison",
+   "name": "Comparison of periods"
+  }
+ ],
+ "periods": [
+  [
+   "1985-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2017-06-01",
+   "2019-09-30"
+  ],
+  [
+   "2023-06-01",
+   "2025-09-30"
+  ]
+ ],
+ "years": [
+  1985,
+  2025
+ ],
+ "published": "2026-11-29",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "PRESINMED, Sierra Nevada, November 2026",
+ "keywords": [
+  "PRESINMED",
+  "alpine wet meadows",
+  "drying",
+  "moisture",
+  "LSWI",
+  "Landsat",
+  "Sentinel-2",
+  "habitat condition"
+ ],
+ "tags": [
+  "PRESINMED",
+  "Alpine wet meadows",
+  "Moisture",
+  "Drought"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Late-summer moisture (LSWI) of the alpine wet meadows, 1985-2025 (Landsat)",
+   "caption": "Mean July-September LSWI of each year, averaged over the alpine wet meadows.",
+   "tool": "time_series",
+   "csv": "data/b_seca_serie.csv",
+   "png": "files/b_seca_serie.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "regiones/borreguiles_01ha.geojson",
+      "name_field": "name"
+     },
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "mean",
+     "season": [
+      "07-01",
+      "09-30"
+     ],
+     "scale": 30
+    },
+    "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"LSWI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"mean\", season=[\"07-01\", \"09-30\"], scale=30)"
+   },
+   "references": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    10,
+    13
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ],
+   "sen": [
+    {
+     "region": "Alpine wet meadows (patches of 0.1 ha or more)",
+     "trend": "r2",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "period": "1985-2025",
+     "origin": 1985,
+     "from": 1985,
+     "to": 2025,
+     "slope": 0.00035415079354618646,
+     "intercept": 0.10116955148975991,
+     "p_value": 0.3052258816258874,
+     "significant": false
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Trend in late-summer moisture, 1985-2025",
+   "caption": "Mann-Kendall test and Sen's slope over the 40 summers.",
+   "tool": "trend_table",
+   "csv": "data/b_seca_tendencia.csv",
+   "png": "files/b_seca_tendencia.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "regiones/borreguiles_01ha.geojson",
+      "name_field": "name"
+     },
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "mean",
+     "season": [
+      "07-01",
+      "09-30"
+     ],
+     "scale": 30
+    },
+    "python": "mo.trend_table(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"LSWI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"mean\", season=[\"07-01\", \"09-30\"], scale=30)"
+   },
+   "slope_unit": "per year",
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    13
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "chart",
+   "chart": "series_two",
+   "title": "Greenness (NDVI) and moisture (LSWI) of the alpine wet meadows in each snow-free season, 2017-2025 (Sentinel-2)",
+   "caption": "June-October mean of each year in the alpine wet meadows of 0.1 ha or more; NDVI on the left axis, LSWI on the right.",
+   "tool": null,
+   "csv": "data/b_ndvi_lswi_anual.csv",
+   "png": null,
+   "unit": "",
+   "step": "annual",
+   "call": null,
+   "ylabel": "NDVI",
+   "variables": [
+    "NDVI",
+    "LSWI"
+   ],
+   "other_ylabel": "LSWI",
+   "references": [
+    10
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Share of the alpine wet meadows in the wet class each summer, 2017-2025",
+   "caption": "Area of alpine wet meadow with a mean June-September LSWI of 0.10 or more (the wet class), as a % of the total; from nine area_by_class runs, one per summer (Sentinel-2), with Sen's line through the nine values.",
+   "tool": null,
+   "csv": "data/b_estado_anual.csv",
+   "png": null,
+   "unit": "%",
+   "step": "annual",
+   "call": null,
+   "ylabel": "Alpine wet meadows in the wet class (% of their area)",
+   "references": [
+    10
+   ],
+   "sen": [
+    {
+     "region": "Alpine wet meadows",
+     "trend": null,
+     "start": "2017-01-01",
+     "end": "2025-12-31",
+     "period": "2017-2025",
+     "origin": 2017,
+     "from": 2017,
+     "to": 2025,
+     "slope": 0.2460000000000008,
+     "intercept": 68.084,
+     "p_value": 0.6766573217164245,
+     "significant": false
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "map",
+   "title": "Condition of the alpine wet meadows in 2017-2019 and 2023-2025",
+   "caption": "Mean June-September LSWI in classes. The map shows 2023-2025; choose 2017-2019 under “Compare with (left)” and move the “Line” slider to compare the two periods. 20 m pixels; the map opens where the meadows are densest.",
+   "tool": "download_comparison",
+   "cog": "maps/b_estado_mapa.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "difference",
+     "label": "Difference (1 Jun 2023 - 30 Sep 2025 − 1 Jun 2017 - 30 Sep 2019)",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.12016753911972046,
+      "max": 0.12016753911972046,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the difference in the file"
+     },
+     "stats": {
+      "min": -0.3506854176521301,
+      "max": 0.1452130377292633,
+      "p_low": -0.12016753911972046,
+      "p_high": 0.07667817875742913,
+      "mean": -0.0018505419126532779,
+      "count": 36622
+     }
+    },
+    {
+     "name": "reference",
+     "label": "Reference period (1 Jun 2017 - 30 Sep 2019)",
+     "unit": "",
+     "legend": {
+      "type": "breaks",
+      "breaks": [
+       0.05,
+       0.1
+      ],
+      "classes": [
+       {
+        "label": "Dry (below 0.05)",
+        "color": "#ecab4e"
+       },
+       {
+        "label": "Intermediate (0.05 to 0.10)",
+        "color": "#529400"
+       },
+       {
+        "label": "Wet (0.10 or more)",
+        "color": "#023701"
+       }
+      ]
+     },
+     "stats": {
+      "min": -0.316952645778656,
+      "max": 0.44922003149986267,
+      "p_low": -0.03364543210715056,
+      "p_high": 0.28622685432434086,
+      "mean": 0.1200532649276226,
+      "count": 36622
+     }
+    },
+    {
+     "name": "other",
+     "label": "Other period (1 Jun 2023 - 30 Sep 2025)",
+     "unit": "",
+     "legend": {
+      "type": "breaks",
+      "breaks": [
+       0.05,
+       0.1
+      ],
+      "classes": [
+       {
+        "label": "Dry (below 0.05)",
+        "color": "#ecab4e"
+       },
+       {
+        "label": "Intermediate (0.05 to 0.10)",
+        "color": "#529400"
+       },
+       {
+        "label": "Wet (0.10 or more)",
+        "color": "#023701"
+       }
+      ]
+     },
+     "stats": {
+      "min": -0.3819027245044708,
+      "max": 0.48303064703941345,
+      "p_low": -0.0314905708655715,
+      "p_high": 0.270077473819256,
+      "mean": 0.1182027230171659,
+      "count": 36622
+     }
+    }
+   ],
+   "band": "other",
+   "significance": null,
+   "images": null,
+   "call": {
+    "tool": "download_comparison",
+    "args": {
+     "region": {
+      "file": "regiones/borreguiles_01ha.geojson",
+      "name_field": "name"
+     },
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "start": "2017-06-01",
+     "end": "2019-09-30",
+     "other_start": "2023-06-01",
+     "other_end": "2025-09-30",
+     "season": [
+      "06-01",
+      "09-30"
+     ],
+     "metric": "mean"
+    },
+    "python": "mo.download_comparison(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"LSWI\", sensor=\"Sentinel-2\", start=\"2017-06-01\", end=\"2019-09-30\", other_start=\"2023-06-01\", other_end=\"2025-09-30\", season=[\"06-01\", \"09-30\"], metric=\"mean\")"
+   },
+   "crs": "EPSG:32630",
+   "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    457820.0,
+    4092540.0,
+    512980.0,
+    4114340.0
+   ],
+   "bounds": [
+    -3.475147,
+    36.978029,
+    -2.853782,
+    37.175487
+   ],
+   "size": [
+    2758,
+    1090
+   ],
+   "resolution": 20.0,
+   "basemap": "pnoa",
+   "view": [
+    -3.4391,
+    37.0266,
+    -3.3494,
+    37.0629
+   ],
+   "references": [
+    4,
+    6,
+    8,
+    10,
+    11,
+    13
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "data/b_seca_serie.csv",
+   "title": "Table (CSV): Late-summer moisture (LSWI) of the alpine wet meadows, 1985-2025 (Landsat)",
+   "type": "CSV",
+   "bytes": 5066
+  },
+  {
+   "path": "files/b_seca_serie.png",
+   "title": "Chart (PNG): Late-summer moisture (LSWI) of the alpine wet meadows, 1985-2025 (Landsat)",
+   "type": "PNG",
+   "bytes": 111448
+  },
+  {
+   "path": "data/b_seca_tendencia.csv",
+   "title": "Table (CSV): Trend in late-summer moisture, 1985-2025",
+   "type": "CSV",
+   "bytes": 379
+  },
+  {
+   "path": "files/b_seca_tendencia.png",
+   "title": "Chart (PNG): Trend in late-summer moisture, 1985-2025",
+   "type": "PNG",
+   "bytes": 48664
+  },
+  {
+   "path": "data/b_ndvi_lswi_anual.csv",
+   "title": "Table (CSV): Greenness (NDVI) and moisture (LSWI) of the alpine wet meadows in each snow-free season, 2017-2025 (Sentinel-2)",
+   "type": "CSV",
+   "bytes": 998
+  },
+  {
+   "path": "data/b_estado_anual.csv",
+   "title": "Table (CSV): Share of the alpine wet meadows in the wet class each summer, 2017-2025",
+   "type": "CSV",
+   "bytes": 609
+  },
+  {
+   "path": "maps/b_estado_mapa.tif",
+   "title": "Map (GeoTIFF): Condition of the alpine wet meadows in 2017-2019 and 2023-2025",
+   "type": "GeoTIFF",
+   "bytes": 1130391
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9C7I13B",
+   "url": "https://doi.org/10.5066/P9C7I13B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "Xiao, X., Zhang, Q., Braswell, B., Urbanski, S., Boles, S., Wofsy, S., Moore, B., & Ojima, D. (2004). Modeling gross primary production of temperate deciduous broadleaf forest using satellite images and climate data. Remote Sensing of Environment, 91(2), 256–270.",
+   "doi": "10.1016/j.rse.2004.03.010",
+   "url": "https://doi.org/10.1016/j.rse.2004.03.010"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "Contains modified Copernicus Sentinel data 2017-2025",
+  "PNOA orthophoto CC BY 4.0 scne.es (Instituto Geográfico Nacional, Spain)"
+ ]
+}

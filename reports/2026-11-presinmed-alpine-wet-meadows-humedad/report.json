@@ -1,0 +1,464 @@
+{
+ "schema": 1,
+ "id": "2026-11-presinmed-alpine-wet-meadows-humedad",
+ "title": "Do the alpine wet meadows of Sierra Nevada stay green and moist through the summer drought?",
+ "question": null,
+ "summary": "Yes. In July and August the alpine wet meadows keep a mean NDVI of 0.45 and a mean LSWI of 0.12, about twice the NDVI and three times the LSWI of the surrounding land. Their greenness peaks in June, after snowmelt, and declines in August and September.",
+ "answer": "In the summer map of the moisture index LSWI (July and August, 2017-2025), the median pixel has a value of 0.11,\nand the meadows are drier the higher they are: 0.13 below 2400 m, 0.10 between 2400 and 2700 m, 0.08 between\n2700 and 3000 m and 0.07 above 3000 m.\n\nDuring their snow-free season, from June to October, the alpine wet meadows are greenest in June (NDVI 0.47 to\n0.57) and lose part of that greenness in August and September. Two years differed: in 2018 the snow lasted into\nJune and greenness peaked in August, and in 2025 it peaked in July. In July and August of 2017-2025 their mean\nNDVI is 0.45 and their mean LSWI 0.12. Their year-to-year variation is covered in the drying report.\n\nIn July and August, the alpine wet meadows of 0.5 ha or more have about twice the NDVI of the surrounding land 40\nto 100 m from them (0.46 vs 0.21) and three times its LSWI (0.12 vs 0.04): islands of moisture in a dry\nlandscape.",
+ "method": "Data: Sentinel-2 NDVI (10 m) and LSWI (20 m) from Level-2A surface reflectance, June to October of 2017-2025,\nwith MonitorEO's pixel filters. June to October is the snow-free season of the alpine wet meadows. Their snow\nmelts between April and June, later at higher elevations (27 April in the median pixel, from 6 April below 2400 m\nto 3 June above 3000 m; Sentinel-2, 2017-2025; see the snowmelt report), and the first snow falls in November.\nIn the other months the satellite sees snow, not meadow. Study area: the alpine wet meadow map of the Espacio\nNatural Sierra Nevada above 2000 m (B. P. Cazorla, October 2026, unpublished; a random forest classification\nwith 14 predictors from Sentinel-2 2017-2025 and the Copernicus DEM, 10 m, probability threshold 0.55,\n1,006 ha), using its patches of 0.1 ha or more (873 ha, 87 %). The comparison with the surroundings uses the\npatches of 0.5 ha or more (625 ha) and the land 40 to 100 m from them that the same map does not class as alpine\nwet meadow (1,952 ha); with all the patches and their surroundings, Earth Engine took more than an hour. Python,\nmonitoreo.services: download_image and time_series (one line per year); about an hour of computation in Google\nEarth Engine.\n\nMap: median LSWI of all clear images of July and August 2017-2025, in the pixels of the alpine wet meadows; it\nopens on the 8 × 4 km area with the most meadows (around the Veleta and the headwaters of the Dílar: 199 ha).\nSeries: monthly means averaged over the alpine wet meadows, on 20 m pixels.",
+ "sections": [
+  {
+   "title": "Why it matters for PRESINMED",
+   "text": "PRESINMED expects drought to shrink the “moisture island” that each alpine wet meadow forms. How green and moist the meadows stay in midsummer (July-August), and how much they differ from the land around them, are candidate essential variables for tracking this change across wet and dry years."
+  },
+  {
+   "title": "Caveats",
+   "text": "LSWI (also called NDMI) measures the water in vegetation and at the soil surface, not deeper soil moisture, and it has not been calibrated against field measurements in these meadows. A 20 m pixel over a small alpine wet meadow also includes its edge. Nine summers are not enough to detect a trend."
+  },
+  {
+   "title": "Photo",
+   "text": "The image of this report in the catalogue is a crop of “Borreguil en el Cerro del Caballo”, by Granadaruralsur (Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Borreguil_en_el_Cerro_del_Caballo.jpg), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); the crop is shared under the same licence."
+  }
+ ],
+ "region": {
+  "name": "Sierra Nevada",
+  "full_name": "Alpine wet meadows of the Espacio Natural Sierra Nevada (above 2000 m)",
+  "area_km2": 8.7,
+  "bounds": [
+   -3.475147,
+   36.978029,
+   -2.853782,
+   37.175487
+  ]
+ },
+ "variables": [
+  {
+   "variable": "LSWI",
+   "sensor": "Sentinel-2",
+   "name": "Land Surface Water Index",
+   "unit": ""
+  },
+  {
+   "variable": "NDVI",
+   "sensor": "Sentinel-2",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  }
+ ],
+ "analyses": [
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "series",
+   "name": "Time series"
+  }
+ ],
+ "periods": [
+  [
+   "2017-06-01",
+   "2025-10-31"
+  ],
+  [
+   "2017-07-01",
+   "2025-08-31"
+  ]
+ ],
+ "years": [
+  2017,
+  2025
+ ],
+ "published": "2026-11-29",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "PRESINMED, Sierra Nevada, November 2026",
+ "keywords": [
+  "PRESINMED",
+  "alpine wet meadows",
+  "moisture",
+  "LSWI",
+  "NDVI",
+  "Sentinel-2",
+  "summer drought"
+ ],
+ "tags": [
+  "PRESINMED",
+  "Alpine wet meadows",
+  "Moisture",
+  "Greenness"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "map",
+   "title": "Summer moisture (LSWI) of the alpine wet meadows, July-August 2017-2025",
+   "caption": "Median LSWI of the clear Sentinel-2 images of July and August over nine years, 20 m pixels. The map opens where the meadows are densest; the ⤢ button shows them all.",
+   "tool": "download_image",
+   "cog": "maps/b_humedad_mapa.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "value",
+     "label": "Land Surface Water Index",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.041672939993441106,
+      "max": 0.2590521973371506,
+      "palette": [
+       "#ffffff",
+       "#ce7e45",
+       "#df923d",
+       "#f1b555",
+       "#fcd163",
+       "#99b718",
+       "#74a901",
+       "#66a000",
+       "#529400",
+       "#3e8601",
+       "#207401",
+       "#056201",
+       "#004c00",
+       "#023b01",
+       "#012e01",
+       "#011d01",
+       "#011301"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the file"
+     },
+     "stats": {
+      "min": -0.3722109794616699,
+      "max": 0.47097861766815186,
+      "p_low": -0.041672939993441106,
+      "p_high": 0.2590521973371506,
+      "mean": 0.10603740000239735,
+      "count": 36622
+     }
+    }
+   ],
+   "band": "value",
+   "significance": null,
+   "images": 458,
+   "call": {
+    "tool": "download_image",
+    "args": {
+     "region": {
+      "file": "regiones/borreguiles_01ha.geojson",
+      "name_field": "name"
+     },
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "start": "2017-07-01",
+     "end": "2025-08-31",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "median"
+    },
+    "python": "mo.download_image(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"LSWI\", sensor=\"Sentinel-2\", start=\"2017-07-01\", end=\"2025-08-31\", season=[\"07-01\", \"08-31\"], metric=\"median\")"
+   },
+   "crs": "EPSG:32630",
+   "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    457820.0,
+    4092540.0,
+    512980.0,
+    4114340.0
+   ],
+   "bounds": [
+    -3.475147,
+    36.978029,
+    -2.853782,
+    37.175487
+   ],
+   "size": [
+    2758,
+    1090
+   ],
+   "resolution": 20.0,
+   "basemap": "pnoa",
+   "view": [
+    -3.4391,
+    37.0266,
+    -3.3494,
+    37.0629
+   ],
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "doy",
+   "title": "Greenness (NDVI) of the alpine wet meadows from June to October, one line per year",
+   "caption": "Monthly mean NDVI of the snow-free months of 2017-2025 in the alpine wet meadows of 0.1 ha or more.",
+   "tool": "time_series",
+   "csv": "data/b_ndvi_activa.csv",
+   "png": "files/b_ndvi_activa.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "regiones/borreguiles_01ha.geojson",
+      "name_field": "name"
+     },
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "start": "2017-06-01",
+     "end": "2025-10-31",
+     "step": "monthly",
+     "season": [
+      "06-01",
+      "10-31"
+     ],
+     "doy": true,
+     "scale": 20
+    },
+    "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"NDVI\", sensor=\"Sentinel-2\", start=\"2017-06-01\", end=\"2025-10-31\", step=\"monthly\", season=[\"06-01\", \"10-31\"], doy=True, scale=20)"
+   },
+   "ylabel": "[unitless]",
+   "ylim": null,
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "chart",
+   "chart": "doy",
+   "title": "Moisture (LSWI) of the alpine wet meadows from June to October, one line per year",
+   "caption": "Monthly mean LSWI of the snow-free months of 2017-2025 in the alpine wet meadows of 0.1 ha or more.",
+   "tool": "time_series",
+   "csv": "data/b_lswi_activa.csv",
+   "png": "files/b_lswi_activa.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "regiones/borreguiles_01ha.geojson",
+      "name_field": "name"
+     },
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "start": "2017-06-01",
+     "end": "2025-10-31",
+     "step": "monthly",
+     "season": [
+      "06-01",
+      "10-31"
+     ],
+     "doy": true,
+     "scale": 20
+    },
+    "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"LSWI\", sensor=\"Sentinel-2\", start=\"2017-06-01\", end=\"2025-10-31\", step=\"monthly\", season=[\"06-01\", \"10-31\"], doy=True, scale=20)"
+   },
+   "ylabel": "[unitless]",
+   "ylim": null,
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "doy",
+   "title": "Moisture (LSWI) of the alpine wet meadows and the surrounding land, June to October",
+   "caption": "Monthly mean LSWI in the alpine wet meadows of 0.5 ha or more and in the surrounding land 40 to 100 m from them (choose either under “Region”).",
+   "tool": "time_series",
+   "csv": "data/b_lswi_alrededor_activa.csv",
+   "png": "files/b_lswi_alrededor_activa.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "regiones/borreguiles_y_alrededores.geojson",
+      "name_field": "name"
+     },
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "start": "2017-06-01",
+     "end": "2025-10-31",
+     "step": "monthly",
+     "season": [
+      "06-01",
+      "10-31"
+     ],
+     "doy": true,
+     "scale": 20
+    },
+    "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_y_alrededores.geojson\", \"name_field\": \"name\"}, variable=\"LSWI\", sensor=\"Sentinel-2\", start=\"2017-06-01\", end=\"2025-10-31\", step=\"monthly\", season=[\"06-01\", \"10-31\"], doy=True, scale=20)"
+   },
+   "ylabel": "[unitless]",
+   "ylim": null,
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "maps/b_humedad_mapa.tif",
+   "title": "Map (GeoTIFF): Summer moisture (LSWI) of the alpine wet meadows, July-August 2017-2025",
+   "type": "GeoTIFF",
+   "bytes": 496804
+  },
+  {
+   "path": "data/b_ndvi_activa.csv",
+   "title": "Table (CSV): Greenness (NDVI) of the alpine wet meadows from June to October, one line per year",
+   "type": "CSV",
+   "bytes": 6182
+  },
+  {
+   "path": "files/b_ndvi_activa.png",
+   "title": "Chart (PNG): Greenness (NDVI) of the alpine wet meadows from June to October, one line per year",
+   "type": "PNG",
+   "bytes": 135634
+  },
+  {
+   "path": "data/b_lswi_activa.csv",
+   "title": "Table (CSV): Moisture (LSWI) of the alpine wet meadows from June to October, one line per year",
+   "type": "CSV",
+   "bytes": 6203
+  },
+  {
+   "path": "files/b_lswi_activa.png",
+   "title": "Chart (PNG): Moisture (LSWI) of the alpine wet meadows from June to October, one line per year",
+   "type": "PNG",
+   "bytes": 116792
+  },
+  {
+   "path": "data/b_lswi_alrededor_activa.csv",
+   "title": "Table (CSV): Moisture (LSWI) of the alpine wet meadows and the surrounding land, June to October",
+   "type": "CSV",
+   "bytes": 12255
+  },
+  {
+   "path": "files/b_lswi_alrededor_activa.png",
+   "title": "Chart (PNG): Moisture (LSWI) of the alpine wet meadows and the surrounding land, June to October",
+   "type": "PNG",
+   "bytes": 166070
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150.",
+   "doi": "10.1016/0034-4257(79)90013-0",
+   "url": "https://doi.org/10.1016/0034-4257(79)90013-0"
+  },
+  {
+   "citation": "Wu, Q. (2020). geemap: A Python package for interactive mapping with Google Earth Engine. Journal of Open Source Software, 5(51), 2305.",
+   "doi": "10.21105/joss.02305",
+   "url": "https://doi.org/10.21105/joss.02305"
+  },
+  {
+   "citation": "Xiao, X., Zhang, Q., Braswell, B., Urbanski, S., Boles, S., Wofsy, S., Moore, B., & Ojima, D. (2004). Modeling gross primary production of temperate deciduous broadleaf forest using satellite images and climate data. Remote Sensing of Environment, 91(2), 256–270.",
+   "doi": "10.1016/j.rse.2004.03.010",
+   "url": "https://doi.org/10.1016/j.rse.2004.03.010"
+  }
+ ],
+ "credits": [
+  "Contains modified Copernicus Sentinel data 2017-2025",
+  "PNOA orthophoto CC BY 4.0 scne.es (Instituto Geográfico Nacional, Spain)"
+ ]
+}
