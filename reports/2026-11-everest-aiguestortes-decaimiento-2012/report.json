@@ -1,32 +1,33 @@
 {
  "schema": 1,
  "id": "2026-11-everest-aiguestortes-decaimiento-2012",
- "title": "¿Se ve desde el satélite el decaimiento del pino negro en la solana de Sant Maurici?",
+ "lang": "en",
+ "title": "Can the decline of mountain pine on the south-facing slope of Sant Maurici be seen from space?",
  "question": null,
- "summary": "Sí, como una deriva lenta con dos caídas. En la solana de Sant Maurici (218 ha de pinar) el NDVI de verano de Landsat ha perdido el 39 % de su ventaja sobre el control (0,070 en 1985–2011 y 0,043 en 2013–2026; −0,0118 por década, p < 0,0001) y el LSWI el 30 %; en 2013–2026 el 12,3 % del pinar (20 ha) baja de forma significativa frente al 4,0 % del control, una mortalidad dispersa que se acelera tras 2017 y 2022 y no se recupera.",
- "answer": "El decaimiento del pino negro (Pinus uncinata) del parque no tiene perímetro ni fecha de inicio: las memorias del parque (OAPN) lo describen año tras año desde 2012, con sequía y calor y con escolítidos (Ips spp., Tomicus minor), Armillaria y hongos foliares como agentes, y con un agravamiento en 2017 en las solanas de Peguera y de Sant Maurici. Como es una presión y no un pulso, se mide como la pérdida relativa respecto a un control (BACI): la diferencia solana − control de la media de verano (julio–septiembre) de cada año, que quita el efecto del clima de cada verano, su tendencia de Mann-Kendall y Sen y sus anomalías.\n\nLa deriva: la solana de Sant Maurici tiene más NDVI que el control, pero su ventaja baja de 0,0700 en 1985–2011 a 0,0426 en 2013–2026 (−39,1 %). La tendencia de la diferencia de NDVI es de −0,0079 por década en 1985–2011 (p = 0,0040), −0,0157 en 2013–2026 (p = 0,0010) y −0,0118 en 1985–2026 (p < 0,0001); la del LSWI, −0,0025 (p = 0,297), −0,0281 (p = 0,0001) y −0,0081 (p < 0,0001): el índice de agua pierde un 30,5 % de su ventaja. La pérdida ya existía antes de 2012, pero se acelera después.\n\nLas caídas de 2017 y 2022: la diferencia de NDVI tiene z < −2 (respecto a 1985–2011) en 2018, 2019, 2020 y de 2022 a 2026, y la de LSWI en 2020 y sin interrupción de 2022 a 2026 (cinco veranos seguidos, z mínimo −2,76). Con las métricas de Marcos et al. (2023) sobre la serie anual de verano de la diferencia, el pulso de 2017 da −6,4 MAD en NDVI y −5,4 MAD en LSWI respecto a 2014–2016, con inflexión (tINF) en 2019 y 2018 y sin volver a la referencia (sin RRT); tras 2022 el LSWI relativo baja otra vez (−1,3 MAD, tINF en 2024) y se estabiliza en una meseta más baja en 2025 (RET de 3 años). La caída llega uno o dos veranos después de cada pulso, lo esperable si los árboles mueren tras el ataque de escolítidos y pierden la acícula después. Las métricas son provisionales: el último pulso tiene menos de 5 años.\n\nTarea 3 (dinámica de referencia, tendencias y anomalías): antes de 2012 todo el pinar reverdece, pero la solana menos que el control: solo el 53,5 % de sus píxeles tiene aumento significativo del NDVI en 1985–2011, frente al 74,1 % del control. En 2013–2026 (Landsat 8/9, sin cambio de sensor) el 12,3 % de la solana (20,0 ha) baja de forma significativa frente al 4,0 % del control, unas 13,5 ha de «exceso» de pinar en descenso (11,0 % frente a 1,9 % con solo julio–agosto); en LSWI, el 13,0 % frente al 2,7 %. Con el control en anillo, sin emparejar la orientación, el resultado es casi el mismo (NDVI −0,0120 por década, p < 0,0001, y LSWI −0,0310, p = 0,0005, en 2013–2026).\n\nTarea 4.3 (trayectorias y resiliencia por dimensión): la más sensible es el agua (LSWI relativo), después el carbono (NDVI relativo); la energía no responde (diferencia de LST −0,0436 por década, p = 0,375, y de albedo 0,0005, p = 0,238, en 1985–2026). Ninguna dimensión se recupera: el LSWI relativo parece haber llegado a una nueva meseta más baja y el NDVI relativo sigue bajando. Sentinel-2 (julio–agosto, 2017–2026) no muestra tendencia significativa en la solana (NDVI −0,0109 por década, p = 0,371; LSWI −0,0163, p = 0,107), aunque su LSWI relativo tiene z < −2 en 2023, 2025 y 2026.\n\nValidación, con reservas: la señal más fuerte del parque está donde la sitúan las memorias de 2012 y 2017 (las solanas de Sant Maurici, con el agravamiento de los perforadores de 2017) y coincide con las «bajas acumuladas anteriores y/o recientes» en Espot de la memoria de 2024 y con los dos veranos muy secos de 2022 y 2023 de la de 2023. No hay superficie oficial del decaimiento ni un contraste independiente (los polígonos de DeBosCat y el mapa de Senf y Seidl no están en MonitorEO), y la defoliación de las parcelas fitosanitarias del parque, estable en el 21–23 %, es coherente con una afección dispersa que el NDVI medio apenas registra.",
- "method": "Datos: Landsat 5, 7, 8 y 9 (USGS Collection 2 Level-2, Tier 1: LANDSAT/LT05/C02/T1_L2, LANDSAT/LE07/C02/T1_L2, LANDSAT/LC08/C02/T1_L2 y LANDSAT/LC09/C02/T1_L2; 30 m) de 1985 a 2026 y Sentinel-2 (COPERNICUS/S2_SR_HARMONIZED, Level-2A; 10–20 m) de 2017 a 2026; Copernicus DEM GLO-30 y ESA WorldCover 2021 para limitar las zonas. MonitorEO usa Landsat 7 solo hasta 2003-05-31, por lo que no hay datos entre 2012-05-05 y 2013-03-18. Herramientas del servidor MCP de MonitorEO: time_series, compare_series, trend_table, area_by_class con trend, download_trend, compare_map y region_stats, en Google Earth Engine; filtros de píxel por defecto (nubes, agua, nieve, aerosoles).\n\nZonas: la zona afectada es la solana de Sant Maurici (218,2 ha): el bosque de WorldCover en orientación 90–270° a menos de 500 m de Font de Pui Pla, Clot de la Garganta, Clot dels Miquelets, Bosc del Matet, Clot dels Bous, Pletiu de Sant Maurici y Sant Salvador (toponimia del ICGC), dentro del WDPA 196014, entre 1730 y 2290 m. El control (373,4 ha) es el pinar del parque a 300 m–2,5 km de los parajes de las memorias, en 1783–2248 m, sin aludes conocidos y con un 60 % en solana; como sensibilidad, un control en anillo de 880 ha sin emparejar la orientación. Las series tienen también los otros parajes (solana de Peguera, Planell Gran–Aiguadassi, Morrano) y la zona afectada de los cuatro parajes (677 ha), que quedan como análisis complementario.\n\nPeriodos y métricas: verano = julio–septiembre (julio–agosto en Sentinel-2 y como sensibilidad en Landsat), para evitar la nieve y la sombra; en las medias de verano solo entran los meses en que la zona y el control tienen al menos la mitad de sus píxeles válidos. Referencia 1985–2011 y periodo posterior 2013–2026, sin mezclar Landsat 5/7 (TM, ETM+) con Landsat 8/9 (OLI), cuyo NDVI es algo mayor (Roy et al. 2016, doi:10.1016/j.rse.2015.12.024): por eso solo se interpretan la diferencia solana − control en la serie completa y las tendencias dentro de cada periodo. Tendencias de Mann-Kendall y Sen de la diferencia y por píxel; anomalías z respecto a 1985–2011; métricas de pulso de Marcos et al. (2023, doi:10.1016/j.rse.2022.113441: S95, DIT, RRT y RET) en 2003, 2012, 2017 y 2022 sobre la serie anual de verano de la zona, del control y de su diferencia.\n\nAvisos: ninguno en las respuestas guardadas del servidor MCP. Dos llamadas de area_by_class de 1985–2026 fallaron por «User memory limit exceeded» y se sustituyeron por los periodos 1985–2011 y 2013–2026. Septiembre de 2024 tiene en Sentinel-2 un NDVI anómalo en todas las zonas (nieve temprana o sombra), por lo que Sentinel-2 se analiza con julio–agosto.",
+ "summary": "Main results. Yes, it can be seen, as a slow loss with two drops. On the south-facing slope of Sant Maurici (218 ha of mountain pine forest between 1,730 and 2,290 m), the summer Landsat NDVI, which measures greenness, was higher than in a similar control pine forest and has lost 39 % of that advantage: 0.070 in 1985–2011 and 0.043 in 2013–2026 (−0.0118 per decade, p < 0.0001). The vegetation water index (LSWI) has lost 30 % of its advantage. The loss already existed before 2012, but it accelerates afterwards: in 2013–2026, 12.3 % of the pine forest of the slope (20.0 ha) decreases significantly, versus 4.0 % of the control, about 13.5 ha in excess; it is scattered mortality, not a continuous gap. There are two drops, one or two summers after 2017 and another after 2022, as expected if the pines die after the bark beetle attack and lose their needles later; neither has recovered, and the relative LSWI has been well below normal (z < −2) for five summers in a row (2022–2026). Land surface temperature and albedo do not change. The signal agrees in place and date with the annual reports of the park (decline on the south-facing slopes of Sant Maurici, worsened by bark beetles in 2017; accumulated tree deaths in Espot in 2024). Caveats: there is no official area of the decline and no independent contrast (field plots or mortality maps); the area was located from place names and not with the plots of the park; the control is only 60 % south-facing; Sentinel-2 (2017–2026) does not confirm the trend; 2012 cannot be observed (no Landsat); and the metrics of the 2022 pulse are provisional.",
+ "answer": "The decline of mountain pine (Pinus uncinata) in the park has no perimeter and no start date: the annual reports of the park (OAPN) describe it year after year since 2012, with drought and heat and with bark beetles (Ips spp., Tomicus minor), Armillaria and foliar fungi as agents, and with a worsening in 2017 on the south-facing slopes of Peguera and Sant Maurici. Since it is a press and not a pulse, it is measured as the relative loss with respect to a control (BACI): the difference south-facing slope − control of the summer mean (July–September) of each year, which removes the effect of the weather of each summer, its Mann-Kendall and Sen trend and its anomalies.\n\nThe drift: the south-facing slope of Sant Maurici has higher NDVI than the control, but its advantage drops from 0.0700 in 1985–2011 to 0.0426 in 2013–2026 (−39.1 %). The trend of the NDVI difference is −0.0079 per decade in 1985–2011 (p = 0.0040), −0.0157 in 2013–2026 (p = 0.0010) and −0.0118 in 1985–2026 (p < 0.0001); that of LSWI, −0.0025 (p = 0.297), −0.0281 (p = 0.0001) and −0.0081 (p < 0.0001): the water index loses 30.5 % of its advantage. The loss already existed before 2012, but it accelerates afterwards.\n\nThe drops of 2017 and 2022: the NDVI difference has z < −2 (relative to 1985–2011) in 2018, 2019, 2020 and from 2022 to 2026, and that of LSWI in 2020 and without interruption from 2022 to 2026 (five summers in a row, minimum z −2.76). With the metrics of Marcos et al. (2023) on the annual summer series of the difference, the 2017 pulse gives −6.4 MAD in NDVI and −5.4 MAD in LSWI relative to 2014–2016, with the inflection (tINF) in 2019 and 2018 and without returning to the reference (no RRT); after 2022 the relative LSWI drops again (−1.3 MAD, tINF in 2024) and settles on a lower plateau in 2025 (RET of 3 years). The drop comes one or two summers after each pulse, as expected if the trees die after the bark beetle attack and lose their needles later. The metrics are provisional: the last pulse is less than 5 years old.\n\nTask 3 (reference dynamics, trends and anomalies): before 2012 the whole pine forest becomes greener, but the south-facing slope less than the control: only 53.5 % of its pixels have a significant NDVI increase in 1985–2011, versus 74.1 % of the control. In 2013–2026 (Landsat 8/9, no change of sensor) 12.3 % of the slope (20.0 ha) decreases significantly versus 4.0 % of the control, about 13.5 ha of «excess» pine forest in decline (11.0 % versus 1.9 % with July–August only); in LSWI, 13.0 % versus 2.7 %. With the ring control, without matching aspect, the result is almost the same (NDVI −0.0120 per decade, p < 0.0001, and LSWI −0.0310, p = 0.0005, in 2013–2026).\n\nTask 4.3 (trajectories and resilience by dimension): the most sensitive is water (relative LSWI), then carbon (relative NDVI); energy does not respond (LST difference −0.0436 per decade, p = 0.375, and albedo 0.0005, p = 0.238, in 1985–2026). No dimension recovers: the relative LSWI seems to have reached a new, lower plateau and the relative NDVI keeps decreasing. Sentinel-2 (July–August, 2017–2026) shows no significant trend on the slope (NDVI −0.0109 per decade, p = 0.371; LSWI −0.0163, p = 0.107), although its relative LSWI has z < −2 in 2023, 2025 and 2026.\n\nValidation, with caveats: the strongest signal of the park is where the reports of 2012 and 2017 place it (the south-facing slopes of Sant Maurici, with the worsening of the bark beetles in 2017) and it agrees with the «previous and/or recent accumulated tree deaths» in Espot of the 2024 report and with the two very dry summers of 2022 and 2023 of the 2023 report. There is no official area of the decline and no independent contrast (the DeBosCat polygons and the map of Senf and Seidl are not in MonitorEO), and the defoliation of the forest health plots of the park, stable at 21–23 %, is consistent with scattered damage that the mean NDVI barely records.",
+ "method": "Data: Landsat 5, 7, 8 and 9 (USGS Collection 2 Level-2, Tier 1: LANDSAT/LT05/C02/T1_L2, LANDSAT/LE07/C02/T1_L2, LANDSAT/LC08/C02/T1_L2 and LANDSAT/LC09/C02/T1_L2; 30 m) from 1985 to 2026 and Sentinel-2 (COPERNICUS/S2_SR_HARMONIZED, Level-2A; 10–20 m) from 2017 to 2026; Copernicus DEM GLO-30 and ESA WorldCover 2021 to delimit the areas. MonitorEO uses Landsat 7 only until 2003-05-31, so there are no data between 2012-05-05 and 2013-03-18. Tools of the MonitorEO MCP server: time_series, compare_series, trend_table, area_by_class with trend, download_trend, compare_map and region_stats, in Google Earth Engine; default pixel filters (clouds, water, snow, aerosols).\n\nAreas: the affected area is the south-facing slope of Sant Maurici (218.2 ha): the WorldCover forest with aspect 90–270° less than 500 m from Font de Pui Pla, Clot de la Garganta, Clot dels Miquelets, Bosc del Matet, Clot dels Bous, Pletiu de Sant Maurici and Sant Salvador (place names of the ICGC), inside WDPA 196014, between 1730 and 2290 m. The control (373.4 ha) is the pine forest of the park 300 m–2.5 km from the sites of the reports, at 1783–2248 m, without known avalanches and 60 % south-facing; as a sensitivity test, a ring control of 880 ha without matching aspect. The series also include the other sites (south-facing slope of Peguera, Planell Gran–Aiguadassi, Morrano) and the affected area of the four sites (677 ha), which remain as a complementary analysis.\n\nPeriods and metrics: summer = July–September (July–August in Sentinel-2 and as a sensitivity test in Landsat), to avoid snow and shadow; the summer means only include the months in which both the area and the control have at least half of their pixels valid. Reference 1985–2011 and later period 2013–2026, without mixing Landsat 5/7 (TM, ETM+) with Landsat 8/9 (OLI), whose NDVI is somewhat higher (Roy et al. 2016, doi:10.1016/j.rse.2015.12.024): that is why only the difference south-facing slope − control over the whole series and the trends within each period are interpreted. Mann-Kendall and Sen trends of the difference and per pixel; z anomalies relative to 1985–2011; pulse metrics of Marcos et al. (2023, doi:10.1016/j.rse.2022.113441: S95, DIT, RRT and RET) in 2003, 2012, 2017 and 2022 on the annual summer series of the area, of the control and of their difference.\n\nWarnings: none in the saved responses of the MCP server. Two area_by_class calls for 1985–2026 failed with «User memory limit exceeded» and were replaced by the periods 1985–2011 and 2013–2026. September 2024 has an anomalous Sentinel-2 NDVI in all areas (early snow or shadow), so Sentinel-2 is analysed with July–August.",
  "sections": [
   {
-   "title": "Validación",
-   "text": "Validado para la solana de Sant Maurici, con reservas. Fuente: la memoria de 2017 del parque nombra las solanas de Sant Maurici y el agravamiento de los perforadores de 2017; la de 2012, los muchos pinos negros muertos del pinar del sector de Espot; la de 2024, las bajas acumuladas «anteriores y/o recientes» en Espot; y la de 2023, dos años meteorológicamente muy secos (2022 y 2023). Fecha: la caída relativa se acelera uno o dos veranos después de 2017 (NDVI relativo con z < −2 desde 2018) y vuelve tras 2022 (LSWI relativo con z < −2 de 2022 a 2026), mientras el control sigue reverdeciendo; no es un salto inmediato, sino el desfase esperable entre el ataque y la pérdida de acícula, y la deriva ya existía antes (1985–2011). Lugar: es la zona del parque con más píxeles en descenso del NDVI en 2013–2026, y el resultado no cambia con el control en anillo ni quitando septiembre.\n\nSuperficie: no hay superficie oficial (las memorias citan parajes y pies muertos); con satélite, 20,0 ha de la solana con descenso significativo del NDVI en 2013–2026 (12,3 % frente al 4,0 % del control; exceso de unas 13,5 ha). Contraste independiente: ninguno; solo el cualitativo con la revisión fitosanitaria del parque (defoliación media del 21–23 % en 2013–2019 y del 23 % en 2023).\n\nEl resto de parajes no se valida y queda como complementario: la solana de Peguera, también citada, pierde NDVI y LSWI relativos desde los años noventa (NDVI −0,0098 por década en 1985–2026, p < 0,0001); en Planell Gran–Aiguadassi y Morrano, citados en 2012 y 2024, la diferencia con el control apenas cambia con Landsat; y en la zona periférica de Cabanyeres–Campolado–Clot Gran (fuera del WDPA), el foco de 2012, el 21,5 % del pinar baja de forma significativa en 2013–2026 frente al 8,7 % de su control.\n\nFuentes: Parque Nacional de Aigüestortes i Estany de Sant Maurici / OAPN (MITECO), memorias de 2012 (https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/Memoria_2012ESP_tcm30-59514.pdf), 2017 (https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/memoria-aigues-2017-cast_tcm30-503773.pdf), 2023 y 2024."
+   "title": "Validation",
+   "text": "Validated for the south-facing slope of Sant Maurici, with caveats. Source: the 2017 report of the park names the south-facing slopes of Sant Maurici and the worsening of the bark beetles in 2017; that of 2012, the many dead mountain pines of the pine forest of the Espot sector; that of 2024, the «previous and/or recent» accumulated tree deaths in Espot; and that of 2023, two meteorologically very dry years (2022 and 2023). Date: the relative drop accelerates one or two summers after 2017 (relative NDVI with z < −2 from 2018) and returns after 2022 (relative LSWI with z < −2 from 2022 to 2026), while the control keeps getting greener; it is not an immediate jump, but the expected lag between the attack and the loss of needles, and the drift already existed before (1985–2011). Place: it is the area of the park with the most pixels with decreasing NDVI in 2013–2026, and the result does not change with the ring control or without September.\n\nArea: there is no official area (the reports cite sites and dead trees); with satellite, 20.0 ha of the slope with a significant NDVI decrease in 2013–2026 (12.3 % versus 4.0 % of the control; excess of about 13.5 ha). Independent contrast: none; only the qualitative one with the forest health survey of the park (mean defoliation of 21–23 % in 2013–2019 and 23 % in 2023).\n\nThe other sites are not validated and remain complementary: the south-facing slope of Peguera, also cited, has been losing relative NDVI and LSWI since the 1990s (NDVI −0.0098 per decade in 1985–2026, p < 0.0001); in Planell Gran–Aiguadassi and Morrano, cited in 2012 and 2024, the difference with the control barely changes with Landsat; and in the peripheral area of Cabanyeres–Campolado–Clot Gran (outside the WDPA), the focus of 2012, 21.5 % of the pine forest decreases significantly in 2013–2026 versus 8.7 % of its control.\n\nSources: Parque Nacional de Aigüestortes i Estany de Sant Maurici / OAPN (MITECO), annual reports of 2012 (https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/Memoria_2012ESP_tcm30-59514.pdf), 2017 (https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/memoria-aigues-2017-cast_tcm30-503773.pdf), 2023 and 2024."
   },
   {
-   "title": "Qué dice la literatura",
-   "text": "En doce sitios de pino negro del entorno del parque, la sequía estival limita cada vez más el crecimiento (Galván et al. 2015, doi:10.1016/j.gloplacha.2014.11.011), coherente con que el decaimiento se concentre en las solanas y en verano. En el registro sedimentario del Estany de Sant Maurici la cobertura forestal llegó a su máximo a mediados de los noventa y después disminuye, en relación con el calentamiento y la sequía (Rull et al. 2024, doi:10.3390/plants13081144): la solana reverdece menos que el control ya en 1985–2011.\n\nEn un pinar mediterráneo con decaimiento, el índice de humedad (NDWI) empezó a bajar antes que el NDVI (Moreno-Fernández et al. 2022, doi:10.1007/s10021-022-00793-2), como aquí el LSWI relativo, que cae con más fuerza y persistencia tras 2022. En el pino silvestre del Pirineo navarro, en verano las zonas más dañadas pueden tener más verdor por el sotobosque (Rodes-Blanco et al. 2025, doi:10.4995/raet.2025.23097), y en 502 bosques de España los anillos son más sensibles a la sequía que el NDVI (Gazol et al. 2018, doi:10.1111/gcb.14082): el NDVI de verano infravalora una mortalidad dispersa. En abetales pirenaicos el NDVI de 1984–2023 sube tanto con decaimiento como sin él y solo los separa después de 2012 (Crespo-Antia et al. 2024, doi:10.3390/rs16234564), como aquí.\n\nEl legado de la sequía en el crecimiento dura de 3 a 4 años en 1338 bosques del mundo (Anderegg et al. 2015, doi:10.1126/science.aab1833); en la solana la pérdida relativa dura más de 4 años tras 2017 y 2022: más que un legado, una deriva sostenida por pulsos repetidos y agentes bióticos. La sequía de 2012 bajó el NDVI de dos bosques de coníferas con decaimiento del NE peninsular (Gazol et al. 2018, doi:10.3389/fpls.2018.01546), pero en el parque no se puede medir (hueco de Landsat). La sequía del verano de 2022 fue excepcional en el sur de Europa (Gharun et al. 2024, doi:10.5194/bg-21-5481-2024). En rodales de pino negro del Pirineo catalán central la defoliación va del 20 al 66 % (Díaz-de-Quijano et al. 2016, doi:10.1007/s10342-016-0964-9); la del parque (21–23 %) está en el extremo bajo."
+   "title": "What the literature says",
+   "text": "In twelve mountain pine sites around the park, summer drought increasingly limits growth (Galván et al. 2015, doi:10.1016/j.gloplacha.2014.11.011), consistent with the decline being concentrated on the south-facing slopes and in summer. In the sediment record of the Estany de Sant Maurici, forest cover peaked in the mid-1990s and has been decreasing since, in relation to warming and drought (Rull et al. 2024, doi:10.3390/plants13081144): the south-facing slope already became greener less than the control in 1985–2011.\n\nIn a Mediterranean pine forest with decline, the moisture index (NDWI) started to decrease before the NDVI (Moreno-Fernández et al. 2022, doi:10.1007/s10021-022-00793-2), as the relative LSWI here, which falls more strongly and persistently after 2022. In Scots pine of the Navarrese Pyrenees, in summer the most damaged areas may have more greenness because of the understorey (Rodes-Blanco et al. 2025, doi:10.4995/raet.2025.23097), and in 502 forests of Spain tree rings are more sensitive to drought than NDVI (Gazol et al. 2018, doi:10.1111/gcb.14082): summer NDVI underestimates scattered mortality. In Pyrenean silver fir forests the NDVI of 1984–2023 rises both with and without decline and only separates them after 2012 (Crespo-Antia et al. 2024, doi:10.3390/rs16234564), as here.\n\nThe legacy of drought on growth lasts 3 to 4 years in 1338 forests worldwide (Anderegg et al. 2015, doi:10.1126/science.aab1833); on the south-facing slope the relative loss lasts more than 4 years after 2017 and 2022: more than a legacy, a drift sustained by repeated pulses and biotic agents. The 2012 drought lowered the NDVI of two declining conifer forests of the north-east of the Iberian Peninsula (Gazol et al. 2018, doi:10.3389/fpls.2018.01546), but in the park it cannot be measured (Landsat gap). The drought of summer 2022 was exceptional in southern Europe (Gharun et al. 2024, doi:10.5194/bg-21-5481-2024). In mountain pine stands of the central Catalan Pyrenees defoliation ranges from 20 to 66 % (Díaz-de-Quijano et al. 2016, doi:10.1007/s10342-016-0964-9); that of the park (21–23 %) is at the low end."
   },
   {
-   "title": "Artículos relacionados con el método",
-   "text": "Por qué el LSWI y el NDVI en un decaimiento. El LSWI de MonitorEO es la diferencia normalizada del infrarrojo cercano y el de onda corta 1, la misma fórmula que el NDMI (índice de humedad) que se usa para perturbaciones forestales; aunque MonitorEO lo toma de un modelo de la producción primaria de un bosque caducifolio (Xiao et al. 2004), mide el contenido de agua de la copa, que es lo que pierde un pinar que se defolia y se seca en pie. El NDVI capta la pérdida de verdor, pero el sotobosque y la saturación la atenúan. Como el decaimiento no tiene fecha ni perímetro, el método no busca un salto, sino una tendencia y anomalías respecto a un control y a la propia referencia. Las métricas de Marcos et al. (2023) se diseñaron para trayectorias tras incendios; aquí se aplican a la diferencia con el control y se leen como descriptivas.\n\n- Vogelmann et al. (2009, https://doi.org/10.1016/j.rse.2009.04.014) siguen con Landsat TM (1988–2006) los bosques de coníferas de montaña de Nuevo México y encuentran, desde 1995, cambios graduales y sostenidos del índice infrarrojo de onda corta / infrarrojo cercano que en el campo corresponden a daño y mortalidad por insectos y sequía: el decaimiento se ve como una deriva y no como un salto, como en la solana.\n- Assal et al. (2016, https://doi.org/10.1016/j.foreco.2016.01.017) analizan tendencias de Landsat de 1985–2012 en un bosque con sequía: el NDMI fue el índice más correlacionado con el área foliar y la fracción de huecos medidos en campo, el 25 % del bosque tuvo tendencia negativa significativa y esas parcelas tenían más árboles muertos; respalda el LSWI (la misma fórmula) y el recuento de píxeles con tendencia significativa.\n- Moreno-Fernández et al. (2021, https://doi.org/10.1016/j.scitotenv.2021.148578) comparan 31 años de Landsat (1990–2020) con el decaimiento medido en 31 parcelas de un pinar mediterráneo de Pinus pinaster: el decaimiento se relaciona con la tendencia de los índices y no con la fenología, y los índices de humedad caen antes que los de verdor, por lo que proponen usarlos como señal temprana.\n- Buras et al. (2021, https://doi.org/10.3389/fpls.2021.689220) localizan focos de decaimiento forestal en Europa situando el NDVI de MODIS de cada estación respecto al registro del propio píxel desde 2001, con ejemplos de sequía y muerte de árboles; es la idea de las anomalías z respecto a 1985–2011."
+   "title": "Papers related to the method",
+   "text": "Why LSWI and NDVI in a decline. The LSWI of MonitorEO is the normalized difference of the near infrared and shortwave infrared 1, the same formula as the NDMI (moisture index) used for forest disturbances; although MonitorEO takes it from a model of the primary production of a deciduous forest (Xiao et al. 2004), it measures the water content of the canopy, which is what a pine forest that defoliates and dries out standing loses. NDVI captures the loss of greenness, but the understorey and saturation attenuate it. Since the decline has no date or perimeter, the method does not look for a jump, but for a trend and anomalies relative to a control and to its own reference. The metrics of Marcos et al. (2023) were designed for post-fire trajectories; here they are applied to the difference with the control and read as descriptive.\n\n- Vogelmann et al. (2009, https://doi.org/10.1016/j.rse.2009.04.014) follow with Landsat TM (1988–2006) the mountain conifer forests of New Mexico and find, since 1995, gradual and sustained changes of the shortwave infrared / near infrared index that in the field correspond to damage and mortality from insects and drought: decline shows up as a drift and not as a jump, as on the south-facing slope.\n- Assal et al. (2016, https://doi.org/10.1016/j.foreco.2016.01.017) analyse Landsat trends of 1985–2012 in a forest under drought: NDMI was the index most correlated with the leaf area and gap fraction measured in the field, 25 % of the forest had a significant negative trend and those plots had more dead trees; it supports LSWI (the same formula) and the count of pixels with a significant trend.\n- Moreno-Fernández et al. (2021, https://doi.org/10.1016/j.scitotenv.2021.148578) compare 31 years of Landsat (1990–2020) with the decline measured in 31 plots of a Mediterranean Pinus pinaster forest: decline is related to the trend of the indices and not to phenology, and the moisture indices fall before the greenness indices, so they propose using them as an early signal.\n- Buras et al. (2021, https://doi.org/10.3389/fpls.2021.689220) locate hotspots of forest decline in Europe by placing the MODIS NDVI of each season relative to the record of the pixel itself since 2001, with examples of drought and tree death; it is the idea of the z anomalies relative to 1985–2011."
   },
   {
-   "title": "Limitaciones",
-   "text": "La zona se ha situado con la toponimia del ICGC y un radio de 500 m, no con los itinerarios ni las parcelas fitosanitarias del parque, que no son públicos; incluye pinar sano y el control puede incluir pies afectados (la memoria de 2024 habla de afección en todo Sant Nicolau), lo que reduce el contraste. WorldCover no separa el pino negro del pino silvestre ni del abeto. El control no es todo solana (60 %), mientras la zona lo es por completo. La delimitación no usa la tendencia, para no caer en la circularidad: la tendencia se ha medido después, dentro de la zona, y se compara con el control.\n\nEl pulso de 2012 no es observable (sin Landsat de 2012-05-05 a 2013-03-18 y con cambio de sensor); las series completas de cada zona suben por el salto de TM/ETM+ a OLI (el 99,5 % del bosque del parque con aumento significativo en 1985–2026), por lo que solo se interpreta la diferencia con el control. Sentinel-2 no confirma la tendencia en 2017–2026 (solo cinco años de referencia y sin septiembre). Las métricas de los pulsos son provisionales, porque el de 2022 tiene menos de 5 años. No hay contraste independiente: faltan las coordenadas de las parcelas y trampas del parque, los polígonos de DeBosCat y el estudio dendroecológico del CREAF."
+   "title": "Limitations",
+   "text": "The area was located with the place names of the ICGC and a 500 m radius, not with the routes or the forest health plots of the park, which are not public; it includes healthy pine forest and the control may include affected trees (the 2024 report speaks of damage throughout Sant Nicolau), which reduces the contrast. WorldCover does not separate mountain pine from Scots pine or silver fir. The control is not entirely south-facing (60 %), while the area is entirely so. The delimitation does not use the trend, to avoid circularity: the trend was measured afterwards, inside the area, and is compared with the control.\n\nThe 2012 pulse is not observable (no Landsat from 2012-05-05 to 2013-03-18 and a change of sensor); the full series of each area rises because of the jump from TM/ETM+ to OLI (99.5 % of the forest of the park with a significant increase in 1985–2026), so only the difference with the control is interpreted. Sentinel-2 does not confirm the trend in 2017–2026 (only five reference years and without September). The pulse metrics are provisional, because the 2022 pulse is less than 5 years old. There is no independent contrast: the coordinates of the plots and traps of the park, the DeBosCat polygons and the dendroecological study of CREAF are missing."
   }
  ],
  "region": {
   "name": "Parc Nacional d'Aigüestortes i Estany de Sant Maurici",
-  "designation": "Parque Nacional",
+  "designation": "National Park",
   "wdpa_id": 196014,
   "area_km2": 139.3,
   "bounds": [
@@ -91,13 +92,13 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+ "collection": "EVEREST · disturbances in the mountain national parks (November 2026)",
  "keywords": [
-  "decaimiento forestal",
-  "pino negro",
+  "forest decline",
+  "mountain pine",
   "Pinus uncinata",
-  "escolítidos",
-  "sequía",
+  "bark beetles",
+  "drought",
   "NDVI",
   "LSWI",
   "Landsat",
@@ -106,7 +107,7 @@
   "Aigüestortes"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -120,8 +121,8 @@
   {
    "id": "r1",
    "kind": "map",
-   "title": "Tendencia del NDVI de verano en el bosque del parque, 2013–2026 (Landsat 8/9)",
-   "caption": "Pendiente de Sen del NDVI medio de julio–septiembre de cada año (Landsat 8 y 9, 30 m) en el bosque de WorldCover del parque entre 1600 y 2400 m; los píxeles sin tendencia significativa (Mann-Kendall, p ≥ 0,05) se pueden ocultar. En rojo, descenso. El núcleo de descensos está en la solana de Sant Maurici, al norte del estany.",
+   "title": "Trend of summer NDVI in the forest of the park, 2013–2026 (Landsat 8/9)",
+   "caption": "Sen's slope of the mean July–September NDVI of each year (Landsat 8 and 9, 30 m) in the WorldCover forest of the park between 1600 and 2400 m; pixels without a significant trend (Mann-Kendall, p ≥ 0.05) can be hidden. In red, decrease. The core of the decreases is on the south-facing slope of Sant Maurici, north of the lake.",
    "tool": "download_trend",
    "cog": "maps/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.tif",
    "nodata": -9999,
@@ -413,8 +414,8 @@
    "id": "r2",
    "kind": "chart",
    "chart": "series",
-   "title": "NDVI de verano de cada año en la solana de Sant Maurici, el control y los demás parajes (Landsat, 1985–2026)",
-   "caption": "Media de julio–septiembre de cada año (solo los meses en que la zona y el control tienen al menos la mitad de sus píxeles válidos), calculada con verano_anual.py a partir de la serie mensual de time_series de MonitorEO. Compara afectada_solana_sant_maurici con control: la ventaja de la solana se reduce. Sin datos en 2012; el salto de 2013 es el cambio de Landsat 5/7 a Landsat 8.",
+   "title": "Summer NDVI of each year on the south-facing slope of Sant Maurici, the control and the other sites (Landsat, 1985–2026)",
+   "caption": "Mean of July–September of each year (only the months in which both the area and the control have at least half of their pixels valid), computed with verano_anual.py from the monthly time_series of MonitorEO. Compare the south-facing slope of Sant Maurici with the control: the advantage of the slope shrinks. No data in 2012; the jump of 2013 is the change from Landsat 5/7 to Landsat 8.",
    "tool": null,
    "csv": "data/NDVI_Landsat_verano_anual.csv",
    "png": null,
@@ -429,6 +430,15 @@
     9,
     12
    ],
+   "region_labels": {
+    "afectada": "Affected area of the four sites",
+    "afectada_solana_sant_maurici": "South-facing slope of Sant Maurici",
+    "afectada_solana_peguera": "South-facing slope of Peguera",
+    "afectada_planell_gran_aiguadassi": "Planell Gran–Aiguadassi",
+    "afectada_morrano": "Morrano",
+    "control": "Control",
+    "control_anillo": "Ring control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -442,8 +452,8 @@
    "id": "r3",
    "kind": "chart",
    "chart": "series",
-   "title": "LSWI de verano de cada año en la solana de Sant Maurici, el control y los demás parajes (Landsat, 1985–2026)",
-   "caption": "Índice de agua de la superficie (LSWI), media de julio–septiembre de cada año, como la del NDVI. En 2013–2026 el LSWI sube en el control (+0,0257 por década, p = 0,010) y no en la solana de Sant Maurici (−0,0067, p = 0,412).",
+   "title": "Summer LSWI of each year on the south-facing slope of Sant Maurici, the control and the other sites (Landsat, 1985–2026)",
+   "caption": "Land surface water index (LSWI), mean of July–September of each year, like that of NDVI. In 2013–2026 LSWI rises in the control (+0.0257 per decade, p = 0.010) and not on the south-facing slope of Sant Maurici (−0.0067, p = 0.412).",
    "tool": null,
    "csv": "data/LSWI_Landsat_verano_anual.csv",
    "png": null,
@@ -458,6 +468,15 @@
     9,
     16
    ],
+   "region_labels": {
+    "afectada": "Affected area of the four sites",
+    "afectada_solana_sant_maurici": "South-facing slope of Sant Maurici",
+    "afectada_solana_peguera": "South-facing slope of Peguera",
+    "afectada_planell_gran_aiguadassi": "Planell Gran–Aiguadassi",
+    "afectada_morrano": "Morrano",
+    "control": "Control",
+    "control_anillo": "Ring control"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -471,8 +490,8 @@
    "id": "r4",
    "kind": "chart",
    "chart": "comparison",
-   "title": "Curva estacional del NDVI en 1985–2011 y en 2013–2026 (Landsat)",
-   "caption": "NDVI medio de cada mes de junio a octubre en cada periodo y su diferencia (elige la zona). El desplazamiento entre periodos incluye el cambio de sensor: en julio–agosto es de 0,071–0,073 en la solana de Sant Maurici y de 0,098–0,096 en el control. Fuera de junio–octubre la nieve deja muy pocos píxeles.",
+   "title": "Seasonal NDVI curve in 1985–2011 and in 2013–2026 (Landsat)",
+   "caption": "Mean NDVI of each month from June to October in each period and their difference (choose the area). The shift between periods includes the change of sensor: in July–August it is 0.071–0.073 on the south-facing slope of Sant Maurici and 0.098–0.096 in the control. Outside June–October snow leaves very few pixels.",
    "tool": "compare_series",
    "csv": "data/comparison_NDVI_Landsat_1985-01-01_2011-12-31_2013-01-01_2026-10-31.csv",
    "png": "files/comparison_NDVI_Landsat_1985-01-01_2011-12-31_2013-01-01_2026-10-31.png",
@@ -538,6 +557,15 @@
     14,
     17
    ],
+   "region_labels": {
+    "afectada": "Affected area of the four sites",
+    "afectada_solana_sant_maurici": "South-facing slope of Sant Maurici",
+    "afectada_solana_peguera": "South-facing slope of Peguera",
+    "afectada_planell_gran_aiguadassi": "Planell Gran–Aiguadassi",
+    "afectada_morrano": "Morrano",
+    "control": "Control",
+    "control_anillo": "Ring control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -557,8 +585,8 @@
    "id": "r5",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del NDVI de verano de cada zona, 2013–2026 (Landsat 8/9)",
-   "caption": "Mann-Kendall y pendiente de Sen de la media de julio–septiembre de cada año, por zona. Las tendencias de cada zona no son significativas; la señal está en su diferencia con el control (−0,0157 por década en la solana de Sant Maurici, p = 0,0010).",
+   "title": "Trend of summer NDVI of each area, 2013–2026 (Landsat 8/9)",
+   "caption": "Mann-Kendall and Sen's slope of the July–September mean of each year, by area. The trends of each area are not significant; the signal is in their difference with the control (−0.0157 per decade on the south-facing slope of Sant Maurici, p = 0.0010).",
    "tool": "trend_table",
    "csv": "data/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.csv",
    "png": "files/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.png",
@@ -626,6 +654,15 @@
     14,
     17
    ],
+   "region_labels": {
+    "afectada": "Affected area of the four sites",
+    "afectada_solana_sant_maurici": "South-facing slope of Sant Maurici",
+    "afectada_solana_peguera": "South-facing slope of Peguera",
+    "afectada_planell_gran_aiguadassi": "Planell Gran–Aiguadassi",
+    "afectada_morrano": "Morrano",
+    "control": "Control",
+    "control_anillo": "Ring control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -645,8 +682,8 @@
    "id": "r6",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del LSWI de verano de cada zona, 2013–2026 (Landsat 8/9)",
-   "caption": "Mann-Kendall y pendiente de Sen de la media de julio–septiembre de cada año, por zona: el LSWI sube en el control y no en la solana de Sant Maurici (diferencia −0,0281 por década, p = 0,0001).",
+   "title": "Trend of summer LSWI of each area, 2013–2026 (Landsat 8/9)",
+   "caption": "Mann-Kendall and Sen's slope of the July–September mean of each year, by area: LSWI rises in the control and not on the south-facing slope of Sant Maurici (difference −0.0281 per decade, p = 0.0001).",
    "tool": "trend_table",
    "csv": "data/trend_LSWI_Landsat_annual_2013-01-01_2026-09-30.csv",
    "png": "files/trend_LSWI_Landsat_annual_2013-01-01_2026-09-30.png",
@@ -714,6 +751,15 @@
     16,
     17
    ],
+   "region_labels": {
+    "afectada": "Affected area of the four sites",
+    "afectada_solana_sant_maurici": "South-facing slope of Sant Maurici",
+    "afectada_solana_peguera": "South-facing slope of Peguera",
+    "afectada_planell_gran_aiguadassi": "Planell Gran–Aiguadassi",
+    "afectada_morrano": "Morrano",
+    "control": "Control",
+    "control_anillo": "Ring control"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -733,8 +779,8 @@
    "id": "r7",
    "kind": "chart",
    "chart": "areas",
-   "title": "Superficie de pinar con tendencia significativa del NDVI de verano, 2013–2026 (Landsat 8/9)",
-   "caption": "Hectáreas de cada zona con descenso, sin tendencia o con aumento significativo (Mann-Kendall por píxel, p < 0,05) del NDVI de julio–septiembre: 12,3 % de descenso en la solana de Sant Maurici (20,0 ha) frente al 4,0 % del control.",
+   "title": "Area of pine forest with a significant trend of summer NDVI, 2013–2026 (Landsat 8/9)",
+   "caption": "Hectares of each area with a significant decrease, no trend or a significant increase (Mann-Kendall per pixel, p < 0.05) of July–September NDVI: 12.3 % decreasing on the south-facing slope of Sant Maurici (20.0 ha) versus 4.0 % in the control.",
    "tool": "area_by_class",
    "csv": "data/areas_NDVI_Landsat_trend_2013-01-01_2026-09-30.csv",
    "png": "files/areas_NDVI_Landsat_trend_2013-01-01_2026-09-30.png",
@@ -788,17 +834,17 @@
    "classes": [
     {
      "class": -1,
-     "label": "Descenso significativo",
+     "label": "Significant decrease",
      "colour": "d7191c"
     },
     {
      "class": 0,
-     "label": "Sin tendencia significativa",
+     "label": "No significant trend",
      "colour": "bdbdbd"
     },
     {
      "class": 1,
-     "label": "Aumento significativo",
+     "label": "Significant increase",
      "colour": "1a9641"
     }
    ],
@@ -818,6 +864,15 @@
     15,
     17
    ],
+   "region_labels": {
+    "afectada": "Affected area of the four sites",
+    "afectada_solana_sant_maurici": "South-facing slope of Sant Maurici",
+    "afectada_solana_peguera": "South-facing slope of Peguera",
+    "afectada_planell_gran_aiguadassi": "Planell Gran–Aiguadassi",
+    "afectada_morrano": "Morrano",
+    "control": "Control",
+    "control_anillo": "Ring control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -837,91 +892,91 @@
  "files": [
   {
    "path": "maps/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.tif",
-   "title": "Map (GeoTIFF): Tendencia del NDVI de verano en el bosque del parque, 2013–2026 (Landsat 8/9)",
+   "title": "Map (GeoTIFF): Trend of summer NDVI in the forest of the park, 2013–2026 (Landsat 8/9)",
    "type": "GeoTIFF",
    "bytes": 888270
   },
   {
    "path": "data/NDVI_Landsat_verano_anual.csv",
-   "title": "Table (CSV): NDVI de verano de cada año en la solana de Sant Maurici, el control y los demás parajes (Landsat, 1985–2026)",
+   "title": "Table (CSV): Summer NDVI of each year on the south-facing slope of Sant Maurici, the control and the other sites (Landsat, 1985–2026)",
    "type": "CSV",
    "bytes": 54733
   },
   {
    "path": "data/LSWI_Landsat_verano_anual.csv",
-   "title": "Table (CSV): LSWI de verano de cada año en la solana de Sant Maurici, el control y los demás parajes (Landsat, 1985–2026)",
+   "title": "Table (CSV): Summer LSWI of each year on the south-facing slope of Sant Maurici, the control and the other sites (Landsat, 1985–2026)",
    "type": "CSV",
    "bytes": 54868
   },
   {
    "path": "data/comparison_NDVI_Landsat_1985-01-01_2011-12-31_2013-01-01_2026-10-31.csv",
-   "title": "Table (CSV): Curva estacional del NDVI en 1985–2011 y en 2013–2026 (Landsat)",
+   "title": "Table (CSV): Seasonal NDVI curve in 1985–2011 and in 2013–2026 (Landsat)",
    "type": "CSV",
    "bytes": 15003
   },
   {
    "path": "files/comparison_NDVI_Landsat_1985-01-01_2011-12-31_2013-01-01_2026-10-31.png",
-   "title": "Chart (PNG): Curva estacional del NDVI en 1985–2011 y en 2013–2026 (Landsat)",
+   "title": "Chart (PNG): Seasonal NDVI curve in 1985–2011 and in 2013–2026 (Landsat)",
    "type": "PNG",
    "bytes": 280015
   },
   {
    "path": "data/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.csv",
-   "title": "Table (CSV): Tendencia del NDVI de verano de cada zona, 2013–2026 (Landsat 8/9)",
+   "title": "Table (CSV): Trend of summer NDVI of each area, 2013–2026 (Landsat 8/9)",
    "type": "CSV",
    "bytes": 1548
   },
   {
    "path": "files/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.png",
-   "title": "Chart (PNG): Tendencia del NDVI de verano de cada zona, 2013–2026 (Landsat 8/9)",
+   "title": "Chart (PNG): Trend of summer NDVI of each area, 2013–2026 (Landsat 8/9)",
    "type": "PNG",
    "bytes": 75028
   },
   {
    "path": "data/trend_LSWI_Landsat_annual_2013-01-01_2026-09-30.csv",
-   "title": "Table (CSV): Tendencia del LSWI de verano de cada zona, 2013–2026 (Landsat 8/9)",
+   "title": "Table (CSV): Trend of summer LSWI of each area, 2013–2026 (Landsat 8/9)",
    "type": "CSV",
    "bytes": 1537
   },
   {
    "path": "files/trend_LSWI_Landsat_annual_2013-01-01_2026-09-30.png",
-   "title": "Chart (PNG): Tendencia del LSWI de verano de cada zona, 2013–2026 (Landsat 8/9)",
+   "title": "Chart (PNG): Trend of summer LSWI of each area, 2013–2026 (Landsat 8/9)",
    "type": "PNG",
    "bytes": 80330
   },
   {
    "path": "data/areas_NDVI_Landsat_trend_2013-01-01_2026-09-30.csv",
-   "title": "Table (CSV): Superficie de pinar con tendencia significativa del NDVI de verano, 2013–2026 (Landsat 8/9)",
+   "title": "Table (CSV): Area of pine forest with a significant trend of summer NDVI, 2013–2026 (Landsat 8/9)",
    "type": "CSV",
    "bytes": 2591
   },
   {
    "path": "files/areas_NDVI_Landsat_trend_2013-01-01_2026-09-30.png",
-   "title": "Chart (PNG): Superficie de pinar con tendencia significativa del NDVI de verano, 2013–2026 (Landsat 8/9)",
+   "title": "Chart (PNG): Area of pine forest with a significant trend of summer NDVI, 2013–2026 (Landsat 8/9)",
    "type": "PNG",
    "bytes": 94009
   },
   {
    "path": "files/figura_baci_NDVI_LSWI.png",
-   "title": "Diferencia afectada − control del NDVI y del LSWI de verano (Landsat), como anomalía respecto a 1985–2011, de cada paraje (PNG)",
+   "title": "Affected − control difference of summer NDVI and LSWI (Landsat), as an anomaly relative to 1985–2011, of each site (PNG)",
    "type": "PNG",
-   "bytes": 604262
+   "bytes": 610325
   },
   {
    "path": "files/metricas_LSWI_Landsat_verano_2017_sant_maurici.png",
-   "title": "LSWI de verano de la solana de Sant Maurici y del control y su diferencia, con las métricas del pulso de 2017 (PNG)",
+   "title": "Summer LSWI of the south-facing slope of Sant Maurici and of the control and their difference, with the metrics of the 2017 pulse (PNG)",
    "type": "PNG",
-   "bytes": 175851
+   "bytes": 176590
   },
   {
    "path": "files/metricas_NDVI_Landsat_verano_2017_sant_maurici.png",
-   "title": "NDVI de verano de la solana de Sant Maurici y del control y su diferencia, con las métricas del pulso de 2017 (PNG)",
+   "title": "Summer NDVI of the south-facing slope of Sant Maurici and of the control and their difference, with the metrics of the 2017 pulse (PNG)",
    "type": "PNG",
-   "bytes": 166558
+   "bytes": 168334
   }
  ],
  "software": {
-  "monitoreo": "0.3.90"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

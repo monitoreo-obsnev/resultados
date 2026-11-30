@@ -1,29 +1,30 @@
 {
  "schema": 1,
  "id": "2026-11-everest-c19-amortiguacion-termica",
- "title": "¿Cuánto enfrían de día y templan de noche los bosques y matorrales de Sierra Nevada su superficie frente al pasto y el suelo desnudo, y cuánto amortiguan los días más calurosos y las noches más frías?",
+ "lang": "en",
+ "title": "How much do the forests and shrublands of Sierra Nevada cool their surface by day and keep it warmer by night compared with grassland and bare ground, and how much do they buffer the hottest days and the coldest nights?",
  "question": null,
- "summary": "Resumen para gestores. Todo lo que sigue es temperatura de la superficie (LST: copas, suelo y piedra vistos desde el satélite), no la temperatura del aire bajo el dosel. De día, el pinar denso es el refugio térmico más claro: en verano, a media mañana (Landsat, 30 m), su superficie está de media 6,2 °C más fresca que el pastizal-matorral de su misma banda de 200 m de altitud y su misma orientación (de 3,9 a 8,0 °C según la banda); el robledal, 5,2 °C; el pinar claro, 3,8 °C (pierde casi la mitad del efecto); el encinar y el matorral, 1,7 °C. A las 13:30 (MODIS, 2003-2025, recálculo con MonitorEO 0.3.100) el pinar denso está 2,5 °C más fresco en un día medio de julio-agosto y 4,0 °C en los días más calurosos. De noche el pinar denso templa: +0,9 a +1,4 °C por encima del abierto, y +1,6 a +2,2 °C en las noches más frías de invierno sin nieve, tanto más cuanto más alto; el robledal, en cambio, está más frío de noche (−0,5 a −1,1 °C con MODIS). Para el encinar vale el dato de Landsat (1,3-1,7 °C más fresco): MODIS, a 1 km, no lo ve más fresco. Medidas propuestas (deducidas de estos resultados, sin evaluar su coste): (1) en las claras y la naturalización de los pinares de las solanas de 1.600-2.400 m, mantener la cabida cubierta alta o aclarar de forma gradual y por bosquetes; (2) el robledal da frescor de día casi como el pinar denso, pero no sirve de refugio frente al frío de noche; y (3) medir el aire con sensores emparejados bajo dosel y en abierto (pinar denso, pinar claro y pastizal de 1.800-2.200 m en solana) para saber qué significa esto para las plantas y los animales.",
- "answer": "1. Qué se ha medido. Se compararon las temperaturas de la superficie (LST) de ocho cubiertas del Mapa Forestal de España 1:50.000 (MFE50, MITECO) en el espacio natural de Sierra Nevada (Parque Nacional y Parque Natural): pinar denso (pinares de repoblación con fracción de cabida cubierta del arbolado de 60 % o más; 29.382 ha), pinar claro (menos de 60 %; 15.093 ha), robledal (melojar; 2.679 ha), encinar (17.298 ha), matorral (6.683 ha), pastizal-matorral (56.855 ha), herbazal (11.147 ha) y suelo desnudo (5.817 ha). Cada cubierta se compara con el abierto (sobre todo el pastizal-matorral) de su misma banda de 200 m de altitud y su misma orientación (ΔLST = cubierta − abierto). Importante: es la temperatura de la superficie (copas, suelo, piedra) vista desde el satélite, no la del aire bajo el dosel que viven las plantas del sotobosque y los animales; el satélite mide cuánto amortigua la cubierta su propia superficie, no el microclima. La temperatura del aire usada como referencia (HighResClimNevada) es un modelo, no una medida.\n\n2. De día, en verano (Landsat 8/9, ~10:50 h, 30 m, julio-agosto de 2013-2025). Frente al pastizal-matorral: pinar denso −6,24 °C (de −8,0 a −3,9 según la banda; 15 estratos de 1.000 a 2.600 m), robledal −5,15 °C, pinar claro −3,77 °C, matorral −1,72 °C y encinar −1,71 °C. Frente al herbazal: pinar denso −7,36 °C, robledal −6,99, pinar claro −4,83, encinar −3,63. En invierno sin nieve (Landsat filtra la nieve píxel a píxel), el pinar denso está 3,29 °C más fresco, sobre todo en las solanas (−3,3 a −6,0 °C por banda), y casi nada en las umbrías.\n\n3. A las 13:30 y en los días más calurosos (MODIS Aqua, 1 km, julio-agosto de 2003-2025, celdas MODIS con 75 % o más de una sola cubierta; recálculo con MonitorEO 0.3.100, que reduce MODIS en su propia rejilla, un valor por píxel). El pinar denso está 2,54 °C más fresco que el pastizal-matorral en un día medio y 3,98 °C en los días más calurosos (los del 5 % más cálido del pastizal-matorral de cada estrato), y su LST varía menos que la del abierto (pendiente 0,70; menos de 1 es amortiguación); el robledal, −1,73 y −3,53 °C; el pinar claro, −1,41 y −2,49 °C, el 56 % del enfriamiento del denso (con Landsat, el 60 %). En los días de las olas de calor de AEMET que afectaron a Granada (2003-2024), el pinar denso está 2,35 °C más fresco, frente a 2,56 °C el resto de días: la ola calienta a todas las cubiertas y el pinar sigue más fresco, sin una ventaja añadida a las 13:30. A 1 km la diferencia es menor que con Landsat: la celda mezcla claros, caminos y bordes. Con la versión anterior (0.3.98, que muestreaba MODIS a 1.000 m y mezclaba píxeles vecinos) eran −2,18 y −3,50 °C, con pendiente 0,73: las conclusiones no cambian y se refuerzan.\n\n4. De noche, el pinar templa y el robledal no. Con ECOSTRESS (70 m, de 22 a 04 h, 2018-2025), el pinar denso está 0,91 °C más templado que el pastizal-matorral en verano y 1,25 °C en invierno (pinar claro +0,61 y +0,83; encinar +0,19 y +0,22; robledal −0,43 y −0,25). Con MODIS (recálculo 0.3.100), el pinar denso está +1,16 °C (Terra, 22:30) y +1,43 °C (Aqua, 01:30) en verano, +1,30 y +1,40 °C en las noches de invierno sin nieve y +1,61 y +2,24 °C en las noches de invierno más frías (el 5 % más frío del abierto). El efecto crece con la cota: casi nulo a 1.000-1.200 m y de +1 a +2 °C a 1.600-2.200 m. El robledal está más frío de noche que el abierto (verano −0,46 °C con Terra y −0,74 °C con Aqua; invierno −0,65 y −1,05 °C): ocupa fondos y laderas donde se acumula el aire frío y en invierno está sin hoja.\n\n5. Menos oscilación diaria bajo los pinares. La diferencia entre la superficie a las 13:30 y a las 01:30 del mismo día de verano (MODIS Aqua, 1.400-2.200 m, recálculo 0.3.100) es de 19,7 °C en el pinar claro y 20,0 °C en el pinar denso, frente a 21,4 °C en el robledal, 22,7 °C en el encinar, 23,7 °C en el pastizal-matorral y 25,1 °C en el herbazal.\n\n6. Frente al aire (HighResClimNevada, modelo WRF a 1 km, 2003-2022, bandas de 1.600-2.200 m; recálculo 0.3.100). En los días de aire más caluroso (temperatura máxima diaria tasmax en el 5 % más alto de julio-agosto), la superficie del pinar denso queda 7,0 °C por encima del aire de su celda, frente a 9,6 °C la del pastizal-matorral y 11,6 °C la del herbazal; en las noches de invierno más frías (tasmin en el 5 % más bajo, Terra), +3,6 °C frente a +1,4 °C. La pendiente de la LST frente al aire es parecida en todas las cubiertas (0,62 en el pinar denso y 0,49 en el pastizal-matorral): con este modelo de aire el pinar amortigua el nivel (está más fresco), no tanto la respuesta al calor del aire de un día a otro.\n\n7. El encinar, corregido. Con MODIS el encinar salía más cálido que el pastizal-matorral (+0,96 °C de día en verano con 0.3.98; +0,52 °C con 0.3.100), y con Landsat 1,7 °C más fresco. En las mismas celdas MODIS (10 parejas de estratos, verano 2013-2025), Landsat da el encinar 1,30 °C más fresco, mientras MODIS Aqua da +0,44 °C y MODIS Terra +0,10 °C con la rejilla nativa (+0,85 y +0,46 °C con 0.3.98). No es el lugar ni la hora, sino la LST de MODIS a 1 km en un encinar abierto (el 55 % con fracción de cabida cubierta menor de 40 %: a 1 km pesa el suelo entre las copas), con relieve abrupto y pocas celdas de referencia (no comprobado). La discrepancia se reduce, pero no se resuelve: para el encinar vale el dato de Landsat (1,3-1,7 °C más fresco a media mañana en verano); sus cifras de MODIS no son fiables. El pinar y el robledal sí coinciden en signo con Landsat.\n\n8. Anomalías y olas de calor (MODIS, z cada 16 días, julio-agosto de 2003-2025, pinar denso y pastizal-matorral de 1.600-2.000 m, recálculo 0.3.100). Los episodios cálidos de día coinciden en las dos cubiertas: el del 1 de julio de 2015 (ola de AEMET del 27 de junio al 22 de julio) da z = 2,02 en el pastizal-matorral y 2,19 en el pinar denso; los fríos de julio de 2004 y de 2011 también salen en ambas. Las anomalías de las dos cubiertas son casi iguales: el satélite no muestra que el pinar «se libre» de las olas, solo que parte de un nivel más fresco. De noche (Terra) los episodios cálidos se agrupan en 2022-2025, en parte porque Terra pasa cada vez más temprano (ver Limitaciones).",
- "method": "Cubiertas: Mapa Forestal de España 1:50.000 de Granada y Almería (MITECO), recortado a la ZEC/ZEPA Sierra Nevada (WDPA 555588878) y agrupado en ocho cubiertas (pinar denso con TFCCARB ≥ 60 %, pinar claro, robledal, encinar, matorral, pastizal-matorral, herbazal y suelo desnudo). Contraste con capas de Earth Engine: la cubierta arbórea de Hansen (2000) media es 67 % en el pinar denso, 30 % en el pinar claro, 33 % en el robledal, 30 % en el encinar y 1-6 % en herbazal, pastizal-matorral y suelo desnudo; la altura del dosel de ETH (2020), 14,6 m en el pinar denso, 15,6 m en el robledal, 9,9 m en el pinar claro y 9,2 m en el encinar. Cotas medianas: encinar 1.492 m, pinar claro 1.624 m, robledal 1.700 m, pinar denso 1.736 m, pastizal-matorral 1.976 m, herbazal 2.680 m y suelo desnudo 2.808 m.\n\nHerramientas de MonitorEO (0.3.98 y, para las series diarias y las anomalías de MODIS, 0.3.100): image_count (Landsat 8/9, mediana de 4,0 observaciones válidas por píxel y verano en 13 veranos y 4,2 por invierno; MODIS, 32 por verano de día con Aqua y 41 de noche con Terra, y 16,6 por invierno de noche con Aqua; ECOSTRESS de noche, 1,8 por verano, con 2 veranos sin datos, y 3,3 por invierno); region_stats de la LST media de la temporada por cubierta (julio-agosto de 2013-2025 y diciembre-febrero de 2013/14-2024/25 con Landsat 8/9; los mismos meses de 2018-2025 con ECOSTRESS de noche), con zones de altitud (Copernicus DEM, cada 200 m de 1.000 a 3.200 m) y where de orientación (solana, 135-225°; umbría, 0-45° y 315-360° en dos llamadas); time_series diarias de la LST de MODIS (Aqua MYD11A1 de día, ~13:30; Terra MOD11A1, ~22:30, y Aqua, ~01:30, de noche) en julio-agosto de 2003-2025 y diciembre-febrero de 2003/04-2024/25, y de la nieve de MOD10A1 en invierno, sobre 105 estratos cubierta|banda|orientación de celdas MODIS con 75 % o más de una cubierta (676 celdas); anomalies (z, paso de 16 días, umbral 1,5) de la LST de día y de noche del pinar denso y del pastizal-matorral de 1.600-2.000 m; transect de la LST de día (Landsat) y de noche (ECOSTRESS) en la cara norte y la sur. Avisos de MonitorEO: las llamadas de ECOSTRESS de verano empiezan el 2018-07-01 y sus imágenes el 2018-07-09 (8 días sin datos); las demás no tuvieron avisos.\n\nCálculos fuera de MonitorEO (Python): en cada banda y orientación, ΔLST = LST de la cubierta − LST del abierto si ambas tienen 100 píxeles de 30 m o más (20 de 70 m), y su media ponderada por el menor número de píxeles; en MODIS, para cada día y estrato emparejado (misma banda y orientación) ΔLST, extremos (días con la LST del abierto en su percentil 95 o más en verano, o 5 o menos en invierno sin nieve), pendiente de la anomalía de la cubierta frente a la del abierto (De Frenne et al. 2019) y los días de las olas de calor de AEMET en Granada; en invierno solo los días con NDSI_Snow_Cover de MOD10A1 menor de 10 en las dos celdas comparadas (con 0.3.100 la LST de MODIS lleva además el filtro de nieve del mismo día de MonitorEO). Aire: cada celda MODIS toma la celda más cercana de HighResClimNevada (diferencia de cota −8 ± 76 m), y se compara la LST de día con tasmax y la de noche con tasmin del mismo día (2003-2022).",
+ "summary": "Main results. Everything that follows is land surface temperature (LST: canopies, soil and rock as seen from the satellite), not the air temperature under the canopy. By day, the dense pine forest is the clearest thermal refuge: in summer, at mid-morning (Landsat, 30 m), its surface is on average 6.2 °C cooler than the grassland-shrubland of its same 200 m elevation band and its same aspect (from 3.9 to 8.0 °C depending on the band); the Pyrenean oak forest, 5.2 °C; the open pine forest, 3.8 °C (it loses almost half of the effect); the holm oak forest and the shrubland, 1.7 °C. At 13:30 (MODIS Aqua, 2003-2025) the dense pine forest is 2.5 °C cooler on an average day of July-August and 4.0 °C on the hottest days; on heat-wave days it stays cooler, but without an added advantage. At night the dense pine forest keeps warmer: +0.9 to +1.4 °C above the open ground, and +1.6 to +2.2 °C on the coldest winter nights without snow, the more so the higher it is; the Pyrenean oak forest, on the other hand, is colder at night (−0.5 to −1.1 °C with MODIS), perhaps because it occupies valley bottoms and slopes where cold air collects. The range between day and night is smaller under the pine forests (about 20 °C) than in the grassland-shrubland (23.7 °C) and the grassland (25.1 °C). For the holm oak forest the Landsat figure holds (1.3-1.7 °C cooler): MODIS, at 1 km, does not see it as cooler, and the cause has not been resolved. Main limits: there has been no validation with weather stations or with sensors under the canopy, so it is not known what these differences mean for the air in which plants and animals live; the reference air (HighResClimNevada) is a model; the comparison is matched by elevation and aspect, not by soil or slope position; and the overpass times of MODIS change since 2022 (Terra) and 2023 (Aqua).",
+ "answer": "1. What was measured. The land surface temperatures (LST) of eight cover types of the Spanish Forest Map 1:50,000 (Mapa Forestal de España, MFE50, MITECO) were compared in the Sierra Nevada protected area (National Park and Natural Park): dense pine forest (pine plantations with a tree canopy cover fraction of 60 % or more; 29,382 ha), open pine forest (less than 60 %; 15,093 ha), Pyrenean oak forest (Quercus pyrenaica; 2,679 ha), holm oak forest (17,298 ha), shrubland (6,683 ha), grassland-shrubland (56,855 ha), grassland (11,147 ha) and bare ground (5,817 ha). Each cover is compared with the open ground (mainly the grassland-shrubland) of its same 200 m elevation band and its same aspect (ΔLST = cover − open ground). Important: it is the temperature of the surface (canopies, soil, rock) as seen from the satellite, not that of the air under the canopy where the understorey plants and the animals live; the satellite measures how much the cover buffers its own surface, not the microclimate. The air temperature used as reference (HighResClimNevada) is a model, not a measurement.\n\n2. By day, in summer (Landsat 8/9, ~10:50 h, 30 m, July-August of 2013-2025). Against the grassland-shrubland: dense pine forest −6.24 °C (from −8.0 to −3.9 depending on the band; 15 strata from 1,000 to 2,600 m), Pyrenean oak forest −5.15 °C, open pine forest −3.77 °C, shrubland −1.72 °C and holm oak forest −1.71 °C. Against the grassland: dense pine forest −7.36 °C, Pyrenean oak forest −6.99, open pine forest −4.83, holm oak forest −3.63. In winter without snow (Landsat filters snow pixel by pixel), the dense pine forest is 3.29 °C cooler, above all on south-facing slopes (−3.3 to −6.0 °C per band), and hardly at all on north-facing slopes.\n\n3. At 13:30 and on the hottest days (MODIS Aqua, 1 km, July-August of 2003-2025, MODIS cells with 75 % or more of a single cover; MODIS reduced on its own grid, one value per pixel). The dense pine forest is 2.54 °C cooler than the grassland-shrubland on an average day and 3.98 °C on the hottest days (those in the warmest 5 % of the grassland-shrubland of each stratum), and its LST varies less than that of the open ground (slope 0.70; less than 1 is buffering); the Pyrenean oak forest, −1.73 and −3.53 °C; the open pine forest, −1.41 and −2.49 °C, 56 % of the cooling of the dense one (with Landsat, 60 %). On the days of the AEMET heat waves that affected Granada (2003-2024), the dense pine forest is 2.35 °C cooler, against 2.56 °C on the other days: the heat wave warms all covers and the pine forest stays cooler, without an added advantage at 13:30. At 1 km the difference is smaller than with Landsat: the cell mixes clearings, tracks and edges.\n\n4. At night, the pine forest keeps warmer and the Pyrenean oak forest does not. With ECOSTRESS (70 m, from 22 to 04 h, 2018-2025), the dense pine forest is 0.91 °C warmer than the grassland-shrubland in summer and 1.25 °C in winter (open pine forest +0.61 and +0.83; holm oak forest +0.19 and +0.22; Pyrenean oak forest −0.43 and −0.25). With MODIS, the dense pine forest is +1.16 °C (Terra, 22:30) and +1.43 °C (Aqua, 01:30) in summer, +1.30 and +1.40 °C on winter nights without snow and +1.61 and +2.24 °C on the coldest winter nights (the coldest 5 % of the open ground). The effect grows with elevation: almost nil at 1,000-1,200 m and from +1 to +2 °C at 1,600-2,200 m. The Pyrenean oak forest is colder at night than the open ground (summer −0.46 °C with Terra and −0.74 °C with Aqua; winter −0.65 and −1.05 °C): it occupies valley bottoms and slopes where cold air collects, and in winter it is leafless.\n\n5. Smaller daily range under the pine forests. The difference between the surface at 13:30 and at 01:30 of the same summer day (MODIS Aqua, 1,400-2,200 m) is 19.7 °C in the open pine forest and 20.0 °C in the dense pine forest, against 21.4 °C in the Pyrenean oak forest, 22.7 °C in the holm oak forest, 23.7 °C in the grassland-shrubland and 25.1 °C in the grassland.\n\n6. Against the air (HighResClimNevada, WRF model at 1 km, 2003-2022, bands of 1,600-2,200 m). On the days with the hottest air (daily maximum temperature tasmax in the highest 5 % of July-August), the surface of the dense pine forest is 7.0 °C above the air of its cell, against 9.6 °C for the grassland-shrubland and 11.6 °C for the grassland; on the coldest winter nights (tasmin in the lowest 5 %, Terra), +3.6 °C against +1.4 °C. The slope of the LST against the air is similar in all covers (0.62 in the dense pine forest and 0.49 in the grassland-shrubland): with this air model the pine forest buffers the level (it is cooler), not so much the response to the heat of the air from one day to the next.\n\n7. The holm oak forest, corrected. With MODIS the holm oak forest comes out warmer than the grassland-shrubland (+0.52 °C by day in summer), and with Landsat 1.7 °C cooler. In the same MODIS cells (10 pairs of strata, summer 2013-2025), Landsat gives the holm oak forest 1.30 °C cooler, while MODIS Aqua gives +0.44 °C and MODIS Terra +0.10 °C. It is not the place or the time, but the MODIS LST at 1 km in an open holm oak forest (55 % with a canopy cover fraction below 40 %: at 1 km the soil between the crowns weighs in), with rugged terrain and few reference cells (not checked). The discrepancy is not resolved: for the holm oak forest the Landsat figure holds (1.3-1.7 °C cooler at mid-morning in summer); its MODIS figures are not reliable. The pine forest and the Pyrenean oak forest do agree in sign with Landsat.\n\n8. Anomalies and heat waves (MODIS, z every 16 days, July-August of 2003-2025, dense pine forest and grassland-shrubland of 1,600-2,000 m). The warm daytime episodes coincide in the two covers: that of 1 July 2015 (AEMET heat wave from 27 June to 22 July) gives z = 2.02 in the grassland-shrubland and 2.19 in the dense pine forest; the cold ones of July 2004 and of 2011 also appear in both. The anomalies of the two covers are almost the same: the satellite does not show that the pine forest «escapes» the heat waves, only that it starts from a cooler level. At night (Terra) the warm episodes cluster in 2022-2025, partly because Terra passes earlier and earlier (see Limitations).",
+ "method": "Covers: Spanish Forest Map 1:50,000 of Granada and Almería (MITECO), clipped to the SAC/SPA Sierra Nevada (WDPA 555588878) and grouped into eight covers (dense pine forest with TFCCARB ≥ 60 %, open pine forest, Pyrenean oak forest, holm oak forest, shrubland, grassland-shrubland, grassland and bare ground). Check against Earth Engine layers: the mean Hansen tree cover (2000) is 67 % in the dense pine forest, 30 % in the open pine forest, 33 % in the Pyrenean oak forest, 30 % in the holm oak forest and 1-6 % in grassland, grassland-shrubland and bare ground; the ETH canopy height (2020), 14.6 m in the dense pine forest, 15.6 m in the Pyrenean oak forest, 9.9 m in the open pine forest and 9.2 m in the holm oak forest. Median elevations: holm oak forest 1,492 m, open pine forest 1,624 m, Pyrenean oak forest 1,700 m, dense pine forest 1,736 m, grassland-shrubland 1,976 m, grassland 2,680 m and bare ground 2,808 m.\n\nMonitorEO tools: image_count (Landsat 8/9, median of 4.0 valid observations per pixel and summer in 13 summers and 4.2 per winter; MODIS, 32 per summer by day with Aqua and 41 at night with Terra, and 16.6 per winter at night with Aqua; ECOSTRESS at night, 1.8 per summer, with 2 summers without data, and 3.3 per winter); region_stats of the mean seasonal LST by cover (July-August of 2013-2025 and December-February of 2013/14-2024/25 with Landsat 8/9; the same months of 2018-2025 with ECOSTRESS at night), with elevation zones (Copernicus DEM, every 200 m from 1,000 to 3,200 m) and an aspect where (south-facing, 135-225°; north-facing, 0-45° and 315-360° in two calls); daily time_series of the MODIS LST reduced on its own grid, with one value per pixel (Aqua MYD11A1 by day, ~13:30; Terra MOD11A1, ~22:30, and Aqua, ~01:30, at night) in July-August of 2003-2025 and December-February of 2003/04-2024/25, and of the MOD10A1 snow in winter, over 105 cover|band|aspect strata of MODIS cells with 75 % or more of one cover (676 cells); anomalies (z, 16-day step, threshold 1.5) of the day and night LST of the dense pine forest and the grassland-shrubland of 1,600-2,000 m; transect of the daytime LST (Landsat) and night-time LST (ECOSTRESS) on the north and south faces. Warnings of MonitorEO: the summer ECOSTRESS calls start on 2018-07-01 and its images on 2018-07-09 (8 days without data); the others had no warnings.\n\nCalculations outside MonitorEO (Python): in each band and aspect, ΔLST = LST of the cover − LST of the open ground if both have 100 pixels of 30 m or more (20 of 70 m), and its mean weighted by the smaller number of pixels; in MODIS, for each day and matched stratum (same band and aspect) ΔLST, extremes (days with the LST of the open ground at or above its 95th percentile in summer, or at or below the 5th in winter without snow), slope of the anomaly of the cover against that of the open ground (De Frenne et al. 2019) and the days of the AEMET heat waves in Granada; in winter only the days with MOD10A1 NDSI_Snow_Cover below 10 in the two compared cells (the MODIS LST also carries the same-day snow filter of MonitorEO). Air: each MODIS cell takes the nearest cell of HighResClimNevada (elevation difference −8 ± 76 m), and the daytime LST is compared with tasmax and the night-time LST with tasmin of the same day (2003-2022).",
  "sections": [
   {
-   "title": "Lo que no se ha comprobado y las limitaciones",
-   "text": "Comprobado: el número de imágenes y observaciones de cada sensor y temporada; que las cubiertas del MFE50 se corresponden con la cubierta arbórea de Hansen y la altura del dosel de ETH; que las celdas del modelo de aire están a la cota de las celdas MODIS (−8 ± 76 m); que cada cifra sale de las tablas del caso o de las respuestas de MonitorEO guardadas; los DOI de la literatura (scite). No comprobado: la LST frente a la temperatura del aire medida (no hay estaciones en el análisis); la exactitud del MFE50 en 2013-2025; la significación estadística de los ΔLST (son medias de muchos días y estratos, autocorrelados, sin test formal).\n\nLa LST no es microclima. El satélite mide la superficie (copas, suelo); bajo un pinar denso el aire del sotobosque puede estar a otra temperatura. No se ha validado con estaciones: no se encontró una descarga abierta de las series de las estaciones del OBSNEV (hay un conjunto LTER de 2008-2014 en B2SHARE, sin revisar).\n\nHoras de paso. De día, 10:50 (Landsat) y 13:30 (MODIS Aqua), antes del máximo de la tarde; de noche, 22:30-01:30 (MODIS) y de 22 a 04 h (ECOSTRESS, irregular y con pocas noches despejadas: mediana de 1,8 por píxel y verano), antes del mínimo del alba. La hora de paso de MODIS Terra se adelanta desde 2022 y la de Aqua se retrasa desde 2023 (comprobado con la banda Day_view_time en el caso C14 de EVEREST): las anomalías nocturnas cálidas de 2022-2025 pueden deberse en parte a eso, y la LST absoluta de esos años no es comparable con la de antes. Las diferencias cubierta − abierto del mismo día son menos sensibles a la deriva.\n\nMezcla a 1 km. MODIS solo se usa en celdas con 75 % o más de una cubierta: quedan pocas de robledal (5 estratos, 7 celdas) y ninguna de herbazal ni suelo desnudo a la cota de los bosques, por lo que el abierto de MODIS es el pastizal-matorral, que tiene matas y algo de arbolado (cubierta arbórea media de Hansen, 6 %). Las series de MODIS de 0.3.98 se muestrearon a 1.000 m y mezclaban píxeles vecinos; el recálculo con 0.3.100 lo corrige, con menos días emparejados (pinar denso de día en verano, de 14.885 a 13.962 días-estrato), pero el encinar sigue sin coincidir con Landsat.\n\nConfusión con el terreno. Se empareja por banda de 200 m y orientación, no por suelo, pendiente, posición en la ladera ni historia (repoblaciones): el robledal más frío de noche puede deberse a su posición en fondos y umbrías con aire frío, no a la cubierta. Nieve: Landsat la filtra píxel a píxel y MODIS de invierno solo usa los días sin nieve; las noches más frías con nieve no se comparan. Landsat solo es 8/9 (2013-2025). La fecha del MFE50 de Granada y Almería es 2013 y puede no recoger cambios recientes (claras, incendios); su densidad es la del polígono, no la del píxel.\n\nHighResClimNevada es un modelo (WRF + Noah-MP, sin asimilación ni corrección de sesgo), con su propia vegetación (no es aire «libre»), a 1 km y hasta 2022, y tasmax y tasmin no son a la hora del paso del satélite; su TXx anual es 3-4 °C menor que el máximo anual de tasmax diaria de la misma celda (sin aclarar), por lo que los extremos se definen con los valores diarios. Olas de calor de AEMET: por provincia (Granada) y hasta 2024; una ola de 2016 con fechas incoherentes se descartó. anomalies no admite paso diario: el de 16 días diluye olas de 3 a 5 días.\n\nLo que haría falta: series de temperatura del aire bajo dosel y en abierto (estaciones del OBSNEV, o sensores nuevos emparejados) para pasar de la superficie al microclima; un sensor de hora de paso estable (VIIRS, Landsat o ECOSTRESS) para seguir el calor desde 2022."
+   "title": "What has not been checked and the limitations",
+   "text": "Checked: the number of images and observations of each sensor and season; that the MFE50 covers match the Hansen tree cover and the ETH canopy height; that the cells of the air model are at the elevation of the MODIS cells (−8 ± 76 m); that each figure comes from the tables of the case or from the saved MonitorEO responses; the DOIs of the literature (scite). Not checked: the LST against the measured air temperature (there are no stations in the analysis); the accuracy of the MFE50 in 2013-2025; the statistical significance of the ΔLST (they are means of many days and strata, autocorrelated, without a formal test).\n\nLST is not microclimate. The satellite measures the surface (canopies, soil); under a dense pine forest the air of the understorey may be at another temperature. It has not been validated with weather stations: no open download of the series of the OBSNEV stations was found (there is an LTER dataset of 2008-2014 in B2SHARE, not reviewed).\n\nOverpass times. By day, 10:50 (Landsat) and 13:30 (MODIS Aqua), before the afternoon maximum; at night, 22:30-01:30 (MODIS) and from 22 to 04 h (ECOSTRESS, irregular and with few clear nights: median of 1.8 per pixel and summer), before the dawn minimum. The overpass time of MODIS Terra is getting earlier since 2022 and that of Aqua later since 2023 (checked with the band Day_view_time in the EVEREST case C14): the warm night-time anomalies of 2022-2025 may be partly due to that, and the absolute LST of those years is not comparable with that of before. The same-day cover − open ground differences are less sensitive to the drift.\n\nMixing at 1 km. MODIS is only used in cells with 75 % or more of one cover: few remain for the Pyrenean oak forest (5 strata, 7 cells) and none for grassland or bare ground at the elevation of the forests, so the open ground of MODIS is the grassland-shrubland, which has shrubs and some trees (mean Hansen tree cover, 6 %). MODIS is reduced on its own grid (one value per pixel), but even so the holm oak forest does not agree with Landsat.\n\nConfounding with terrain. Matching is by 200 m band and aspect, not by soil, slope, slope position or history (plantations): the Pyrenean oak forest being colder at night may be due to its position in valley bottoms and north-facing slopes with cold air, not to the cover. Snow: Landsat filters it pixel by pixel and the winter MODIS only uses days without snow; the coldest nights with snow are not compared. Landsat is only 8/9 (2013-2025). The date of the MFE50 of Granada and Almería is 2013 and it may not capture recent changes (thinning, fires); its density is that of the polygon, not of the pixel.\n\nHighResClimNevada is a model (WRF + Noah-MP, without assimilation or bias correction), with its own vegetation (it is not «free» air), at 1 km and up to 2022, and tasmax and tasmin are not at the time of the satellite overpass; its annual TXx is 3-4 °C lower than the annual maximum of the daily tasmax of the same cell (unexplained), so the extremes are defined with the daily values. AEMET heat waves: by province (Granada) and up to 2024; a 2016 heat wave with inconsistent dates was discarded. anomalies does not accept a daily step: the 16-day one dilutes heat waves of 3 to 5 days.\n\nWhat would be needed: series of air temperature under the canopy and in the open (OBSNEV stations, or new paired sensors) to move from the surface to the microclimate; a sensor with a stable overpass time (VIIRS, Landsat or ECOSTRESS) to keep tracking the heat since 2022."
   },
   {
-   "title": "Qué dice la literatura",
-   "text": "De día la mayoría de los bosques enfrían su superficie frente al terreno abierto y de noche muchos están más templados (Li et al. 2015); los bosques amortiguan los extremos de temperatura bajo el dosel (De Frenne et al. 2019) y la amortiguación depende de la cabida cubierta, también durante una ola de calor (Environmental Research Communications 2024); las áreas protegidas actúan como amortiguadores térmicos (Xu et al. 2022). La LST no es el microclima del sotobosque (Zellweger et al. 2019). En contra (scite): la amortiguación cambia con la densidad y la estación, y un trabajo que cita a De Frenne et al. (2019) encuentra que menos densidad sube tanto los máximos como los mínimos del sotobosque.\n\nDe Frenne, P., et al. (2019). Global buffering of temperatures under forest canopies. Nature Ecology & Evolution. https://doi.org/10.1038/s41559-019-0842-1\n\nLi, Y., et al. (2015). Local cooling and warming effects of forests based on satellite observations. Nature Communications. https://doi.org/10.1038/ncomms7603\n\nXu, X., et al. (2022). Protected areas provide thermal buffer against climate change. Science Advances. https://doi.org/10.1126/sciadv.abo0119\n\nZellweger, F., et al. (2019). Advances in microclimate ecology arising from remote sensing. Trends in Ecology & Evolution. https://doi.org/10.1016/j.tree.2018.12.012\n\nForest canopy cover affects microclimate buffering during an extreme heat event (2024). Environmental Research Communications. https://doi.org/10.1088/2515-7620/ad7705\n\nGarcía-Valdecasas Ojeda, M., et al. (2025). HighResClimNevada: a high-resolution climatological dataset for a high-altitude region in southern Spain (Sierra Nevada). Earth System Science Data, 17, 2809-2829. https://doi.org/10.5194/essd-17-2809-2025"
+   "title": "What the literature says",
+   "text": "By day most forests cool their surface compared with open terrain and at night many are warmer (Li et al. 2015); forests buffer temperature extremes under the canopy (De Frenne et al. 2019) and the buffering depends on canopy cover, also during a heat wave (Environmental Research Communications 2024); protected areas act as thermal buffers (Xu et al. 2022). LST is not the microclimate of the understorey (Zellweger et al. 2019). Contrasting evidence (scite): buffering changes with density and season, and a study citing De Frenne et al. (2019) finds that lower density raises both the maxima and the minima of the understorey.\n\nDe Frenne, P., et al. (2019). Global buffering of temperatures under forest canopies. Nature Ecology & Evolution. https://doi.org/10.1038/s41559-019-0842-1\n\nLi, Y., et al. (2015). Local cooling and warming effects of forests based on satellite observations. Nature Communications. https://doi.org/10.1038/ncomms7603\n\nXu, X., et al. (2022). Protected areas provide thermal buffer against climate change. Science Advances. https://doi.org/10.1126/sciadv.abo0119\n\nZellweger, F., et al. (2019). Advances in microclimate ecology arising from remote sensing. Trends in Ecology & Evolution. https://doi.org/10.1016/j.tree.2018.12.012\n\nForest canopy cover affects microclimate buffering during an extreme heat event (2024). Environmental Research Communications. https://doi.org/10.1088/2515-7620/ad7705\n\nGarcía-Valdecasas Ojeda, M., et al. (2025). HighResClimNevada: a high-resolution climatological dataset for a high-altitude region in southern Spain (Sierra Nevada). Earth System Science Data, 17, 2809-2829. https://doi.org/10.5194/essd-17-2809-2025"
   },
   {
-   "title": "Fuentes y referencias del texto",
-   "text": "Mapa Forestal de España 1:50.000 (MFE50), provincias de Granada (18) y Almería (04), MITECO, Banco de Datos de la Naturaleza (descargado el 2026-11-28). AEMET (2024). Olas de calor en España desde 1975 (actualización 2024). Zenodo. https://doi.org/10.5281/zenodo.18005738. HighResClimNevada: García-Valdecasas Ojeda et al. (2025); datos en Zenodo, https://doi.org/10.5281/zenodo.14883471, CC BY 4.0 (tasmax y tasmin diarias, TXx y TNn anuales, 1991-2022). Polígonos de la WDPA del Parque Nacional y de la ZEC/ZEPA (UNEP-WCMC e IUCN, Protected Planet).\n\nDatos y cálculo: Landsat 8/9 Collection 2 Level-2 (cortesía del U.S. Geological Survey), ECOSTRESS L2T LSTE V2 y MODIS MYD11A1, MOD11A1 y MOD10A1 V061 (NASA LP DAAC), Copernicus DEM GLO-30, con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). Las capas de contraste de las cubiertas, que no se publican aquí: Hansen, M. C., et al. (2013). High-resolution global maps of 21st-century forest cover change. Science, 342, 850-853. https://doi.org/10.1126/science.1244693 (Hansen/UMD/Google/USGS/NASA Global Forest Change v1.13, CC BY 4.0); Lang, N., Jetz, W., Schindler, K., & Wegner, J. D. (2023). A high-resolution canopy height model of the Earth. Nature Ecology & Evolution, 7, 1778-1789. https://doi.org/10.1038/s41559-023-02206-6 (ETH Zurich, CC BY 4.0). La nieve de MOD10A1 (NDSI_Snow_Cover) se usó por su ID de Earth Engine (MODIS/061/MOD10A1). Los DOI de la literatura se verificaron con scite el 2026-11-28 (sin retractaciones). Las referencias de los datos y los métodos que devuelve cada herramienta, con sus créditos, están al final de la página."
+   "title": "Sources and references of the text",
+   "text": "Spanish Forest Map 1:50,000 (Mapa Forestal de España, MFE50), provinces of Granada (18) and Almería (04), MITECO, Banco de Datos de la Naturaleza (downloaded on 2026-11-28). AEMET (2024). Olas de calor en España desde 1975 (actualización 2024) [Heat waves in Spain since 1975, 2024 update]. Zenodo. https://doi.org/10.5281/zenodo.18005738. HighResClimNevada: García-Valdecasas Ojeda et al. (2025); data in Zenodo, https://doi.org/10.5281/zenodo.14883471, CC BY 4.0 (daily tasmax and tasmin, annual TXx and TNn, 1991-2022). WDPA polygons of the National Park and of the SAC/SPA (UNEP-WCMC and IUCN, Protected Planet).\n\nData and computation: Landsat 8/9 Collection 2 Level-2 (courtesy of the U.S. Geological Survey), ECOSTRESS L2T LSTE V2 and MODIS MYD11A1, MOD11A1 and MOD10A1 V061 (NASA LP DAAC), Copernicus DEM GLO-30, with MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) and Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). The layers used to check the covers, which are not published here: Hansen, M. C., et al. (2013). High-resolution global maps of 21st-century forest cover change. Science, 342, 850-853. https://doi.org/10.1126/science.1244693 (Hansen/UMD/Google/USGS/NASA Global Forest Change v1.13, CC BY 4.0); Lang, N., Jetz, W., Schindler, K., & Wegner, J. D. (2023). A high-resolution canopy height model of the Earth. Nature Ecology & Evolution, 7, 1778-1789. https://doi.org/10.1038/s41559-023-02206-6 (ETH Zurich, CC BY 4.0). The MOD10A1 snow (NDSI_Snow_Cover) was used by its Earth Engine ID (MODIS/061/MOD10A1). The DOIs of the literature were verified with scite on 2026-11-28 (no retractions). The references of the data and methods returned by each tool, with their credits, are at the end of the page."
   }
  ],
  "region": {
   "name": "Sierra Nevada",
-  "full_name": "Espacio natural de Sierra Nevada, Parque Nacional (WDPA 389011) y Parque Natural (ZEC/ZEPA Sierra Nevada, WDPA 555588878), Granada y Almería, España",
-  "designation": "Parque Nacional y Parque Natural (ZEC/ZEPA)",
+  "full_name": "Sierra Nevada protected area, National Park (WDPA 389011) and Natural Park (SAC/SPA Sierra Nevada, WDPA 555588878), Granada and Almería, Spain",
+  "designation": "National Park and Natural Park (SAC/SPA)",
   "wdpa_id": 555588878,
   "area_km2": 1722.4
  },
@@ -94,29 +95,28 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "collection": "EVEREST · case studies applied to management (November 2026)",
  "keywords": [
-  "amortiguación térmica",
-  "refugio térmico",
-  "temperatura de la superficie",
+  "thermal buffering",
+  "thermal refuge",
+  "land surface temperature",
   "LST",
-  "pinar de repoblación",
-  "robledal",
-  "encinar",
-  "matorral",
-  "pastizal",
+  "pine plantation",
+  "Pyrenean oak forest",
+  "holm oak forest",
+  "shrubland",
+  "grassland",
   "Landsat",
   "ECOSTRESS",
   "MODIS",
-  "olas de calor",
+  "heat waves",
   "HighResClimNevada",
-  "naturalización",
-  "claras",
-  "Sierra Nevada",
-  "gestión"
+  "naturalisation",
+  "thinning",
+  "Sierra Nevada"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -131,24 +131,34 @@
    "id": "r1",
    "kind": "chart",
    "chart": "table",
-   "title": "Cuánto más fresca (de día) o templada (de noche) está la superficie de cada cubierta que el pastizal-matorral (Landsat y ECOSTRESS)",
-   "caption": "ΔLST = LST de la cubierta − LST del pastizal-matorral de su misma banda de 200 m y su misma orientación, media de los estratos (mínimo y máximo por banda). De día en verano (Landsat 8/9, ~10:50 h): pinar denso −6,24 °C, robledal −5,15, pinar claro −3,77, matorral −1,72 y encinar −1,71. De noche (ECOSTRESS, 22-04 h): pinar denso +0,91 °C en verano y +1,25 en invierno; robledal −0,43 y −0,25. Es temperatura de la superficie, no del aire.",
+   "title": "How much cooler (by day) or warmer (by night) the surface of each cover is than the grassland-shrubland (Landsat and ECOSTRESS)",
+   "caption": "ΔLST = LST of the cover − LST of the grassland-shrubland of its same 200 m band and its same aspect, mean of the strata (minimum and maximum by band). By day in summer (Landsat 8/9, ~10:50 h): dense pine forest −6.24 °C, Pyrenean oak forest −5.15, open pine forest −3.77, shrubland −1.72 and holm oak forest −1.71. At night (ECOSTRESS, 22-04 h): dense pine forest +0.91 °C in summer and +1.25 in winter; Pyrenean oak forest −0.43 and −0.25. It is surface temperature, not air temperature.",
    "tool": null,
-   "csv": "data/delta_lst_landsat_ecostress.csv",
+   "csv": "data/delta_lst_landsat_ecostress.en.csv",
    "png": null,
    "unit": "",
    "step": null,
    "call": null,
    "references": [
     11
-   ]
+   ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   }
   },
   {
    "id": "r2",
    "kind": "chart",
    "chart": "zones",
-   "title": "Temperatura de la superficie de cada cubierta por banda de altitud, de día en verano, en las solanas (Landsat 8/9, 2013-2025)",
-   "caption": "LST media de julio-agosto de 2013-2025 (Landsat 8/9, ~10:50 h, 30 m) de cada cubierta del MFE50 en las solanas (orientación de 135 a 225°), por bandas de 200 m de altitud. En cada banda el pinar denso y el robledal son las superficies más frescas, y el herbazal, el pastizal-matorral y el suelo desnudo las más cálidas.",
+   "title": "Land surface temperature of each cover by elevation band, by day in summer, on south-facing slopes (Landsat 8/9, 2013-2025)",
+   "caption": "Mean LST of July-August of 2013-2025 (Landsat 8/9, ~10:50 h, 30 m) of each MFE50 cover on south-facing slopes (aspect from 135 to 225°), by 200 m elevation bands. In each band the dense pine forest and the Pyrenean oak forest are the coolest surfaces, and the grassland, the grassland-shrubland and the bare ground the warmest.",
    "tool": "region_stats",
    "csv": "data/zones_LST_Landsat_mean_2013-07-01_2025-08-31.csv",
    "png": "files/zones_LST_Landsat_mean_2013-07-01_2025-08-31.png",
@@ -221,6 +231,16 @@
     18,
     19
    ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   },
    "manual": [
     {
      "variable": "LST",
@@ -246,8 +266,8 @@
    "id": "r3",
    "kind": "chart",
    "chart": "zones",
-   "title": "Lo mismo en las umbrías (orientaciones de 0 a 45°; Landsat 8/9, verano 2013-2025)",
-   "caption": "LST media de julio-agosto por cubierta y banda de altitud en las umbrías (la otra mitad de la umbría, de 315 a 360°, es otra llamada; el informe suma las dos ponderando por píxeles). Las diferencias entre cubiertas son menores que en las solanas.",
+   "title": "The same on north-facing slopes (aspects from 0 to 45°; Landsat 8/9, summer 2013-2025)",
+   "caption": "Mean July-August LST by cover and elevation band on north-facing slopes (the other half of the north-facing aspects, from 315 to 360°, is another call; the report adds the two weighting by pixels). The differences between covers are smaller than on south-facing slopes.",
    "tool": "region_stats",
    "csv": "data/zones_LST_Landsat_mean_2013-07-01_2025-08-31-2.csv",
    "png": "files/zones_LST_Landsat_mean_2013-07-01_2025-08-31-2.png",
@@ -320,6 +340,16 @@
     18,
     19
    ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   },
    "manual": [
     {
      "variable": "LST",
@@ -345,8 +375,8 @@
    "id": "r4",
    "kind": "chart",
    "chart": "zones",
-   "title": "Temperatura de la superficie de cada cubierta por banda de altitud, de noche en verano, en las solanas (ECOSTRESS, 2018-2025)",
-   "caption": "LST nocturna media de julio-agosto (ECOSTRESS, de 22 a 04 h, 70 m) en las solanas. El templado nocturno del pinar denso crece con la cota: de −0,3/−0,1 °C a 1.000-1.200 m a +1,0/+1,4 °C a 1.800-2.000 m frente al pastizal-matorral. ECOSTRESS tiene pocas noches despejadas (mediana de 1,8 por píxel y verano): son medias de pocas pasadas, a horas distintas. Aviso de MonitorEO: sus imágenes empiezan el 2018-07-09 (8 días del periodo sin datos).",
+   "title": "Land surface temperature of each cover by elevation band, at night in summer, on south-facing slopes (ECOSTRESS, 2018-2025)",
+   "caption": "Mean night-time LST of July-August (ECOSTRESS, from 22 to 04 h, 70 m) on south-facing slopes. The night-time warmth of the dense pine forest grows with elevation: from −0.3/−0.1 °C at 1,000-1,200 m to +1.0/+1.4 °C at 1,800-2,000 m against the grassland-shrubland. ECOSTRESS has few clear nights (median of 1.8 per pixel and summer): these are means of few overpasses, at different times. Warning of MonitorEO: its images start on 2018-07-09 (8 days of the period without data).",
    "tool": "region_stats",
    "csv": "data/zones_LST_NIGHT_ECOSTRESS_mean_2018-07-01_2025-08-31.csv",
    "png": "files/zones_LST_NIGHT_ECOSTRESS_mean_2018-07-01_2025-08-31.png",
@@ -419,6 +449,16 @@
     18,
     19
    ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   },
    "manual": [
     {
      "variable": "LST_NIGHT",
@@ -444,8 +484,8 @@
    "id": "r5",
    "kind": "chart",
    "chart": "zones",
-   "title": "Temperatura de la superficie de cada cubierta por banda de altitud, de noche en invierno, en las umbrías (ECOSTRESS, 2018/19-2024/25)",
-   "caption": "LST nocturna media de diciembre-febrero (ECOSTRESS) en las umbrías de 0 a 45°. En invierno el pinar denso está de media 1,25 °C más templado que el pastizal-matorral, y hasta +2,0 °C a 1.800 m en umbría.",
+   "title": "Land surface temperature of each cover by elevation band, at night in winter, on north-facing slopes (ECOSTRESS, 2018/19-2024/25)",
+   "caption": "Mean night-time LST of December-February (ECOSTRESS) on north-facing slopes from 0 to 45°. In winter the dense pine forest is on average 1.25 °C warmer than the grassland-shrubland, and up to +2.0 °C at 1,800 m on north-facing slopes.",
    "tool": "region_stats",
    "csv": "data/zones_LST_NIGHT_ECOSTRESS_mean_2018-12-01_2025-02-28.csv",
    "png": "files/zones_LST_NIGHT_ECOSTRESS_mean_2018-12-01_2025-02-28.png",
@@ -518,6 +558,16 @@
     18,
     19
    ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   },
    "manual": [
     {
      "variable": "LST_NIGHT",
@@ -543,72 +593,112 @@
    "id": "r6",
    "kind": "chart",
    "chart": "table",
-   "title": "Diferencia de cada cubierta con el pastizal-matorral cada día, de día y de noche, y en los días extremos (MODIS 2003-2025, MonitorEO 0.3.100)",
-   "caption": "ΔLST diaria en celdas MODIS homogéneas (75 % o más de una cubierta) de la misma banda y orientación, con MODIS reducido en su propia rejilla (recálculo con MonitorEO 0.3.100): media, mediana, días extremos (el 5 % más cálido del abierto en verano o el 5 % más frío en invierno sin nieve), pendiente de la cubierta frente al abierto (menos de 1: amortigua) y días de olas de calor de AEMET. Pinar denso de día en verano: −2,54 °C de media, −3,98 en los días más calurosos, pendiente 0,70; en las noches de invierno más frías, +1,61 (Terra) y +2,24 °C (Aqua). La fila del encinar no es fiable (siguiente tabla).",
+   "title": "Difference of each cover from the grassland-shrubland each day, by day and by night, and on the extreme days (MODIS, 2003-2025)",
+   "caption": "Daily ΔLST in homogeneous MODIS cells (75 % or more of one cover) of the same band and aspect, with MODIS reduced on its own grid: mean, median, extreme days (the warmest 5 % of the open ground in summer or the coldest 5 % in winter without snow), slope of the cover against the open ground (less than 1: it buffers) and days of AEMET heat waves. Dense pine forest by day in summer: −2.54 °C on average, −3.98 on the hottest days, slope 0.70; on the coldest winter nights, +1.61 (Terra) and +2.24 °C (Aqua). The row of the holm oak forest is not reliable (next table).",
    "tool": null,
-   "csv": "data/delta_lst_modis_celdas_0_3_100.csv",
+   "csv": "data/delta_lst_modis_cells.csv",
    "png": null,
    "unit": "",
    "step": null,
    "call": null,
    "references": [
     11
-   ]
+   ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   }
   },
   {
    "id": "r7",
    "kind": "chart",
    "chart": "table",
-   "title": "El encinar, más fresco con Landsat y no con MODIS (verano 2013-2025, 10 parejas de estratos)",
-   "caption": "Encinar − pastizal-matorral de su banda y orientación según el sensor, la hora y el lugar, antes (MonitorEO 0.3.98) y después del recálculo (0.3.100). En las mismas celdas MODIS, Landsat da el encinar 1,30 °C más fresco, mientras MODIS lo da 0,44 °C (Aqua) y 0,10 °C (Terra) más cálido: la discrepancia se reduce, pero no se resuelve. Para el encinar vale Landsat.",
+   "title": "The holm oak forest, cooler with Landsat and not with MODIS (summer 2013-2025, 10 pairs of strata)",
+   "caption": "Holm oak forest − grassland-shrubland of its band and aspect by sensor, time and place. In the same MODIS cells, Landsat gives the holm oak forest 1.30 °C cooler, while MODIS gives it 0.44 °C (Aqua) and 0.10 °C (Terra) warmer: the discrepancy is not resolved. For the holm oak forest, Landsat holds.",
    "tool": null,
-   "csv": "data/verificacion_encinar.csv",
+   "csv": "data/holm_oak_landsat_vs_modis.csv",
    "png": null,
    "unit": "",
    "step": null,
    "call": null,
    "references": [
     11
-   ]
+   ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   }
   },
   {
    "id": "r8",
    "kind": "chart",
    "chart": "table",
-   "title": "Oscilación diaria de la superficie en verano por cubierta (MODIS Aqua 13:30 − 01:30, 1.400-2.200 m)",
-   "caption": "Diferencia entre la LST de las 13:30 y la de las 01:30 del mismo día de julio-agosto (recálculo con MonitorEO 0.3.100): 19,7 °C en el pinar claro y 20,0 en el pinar denso, frente a 23,7 en el pastizal-matorral y 25,1 en el herbazal (el suelo desnudo, con una sola celda).",
+   "title": "Daily range of the surface temperature in summer by cover (MODIS Aqua 13:30 − 01:30, 1,400-2,200 m)",
+   "caption": "Difference between the LST at 13:30 and at 01:30 of the same day of July-August: 19.7 °C in the open pine forest and 20.0 in the dense pine forest, against 23.7 in the grassland-shrubland and 25.1 in the grassland (bare ground, with a single cell).",
    "tool": null,
-   "csv": "data/amplitud_dia_noche_0_3_100.csv",
+   "csv": "data/day_night_range.csv",
    "png": null,
    "unit": "",
    "step": null,
    "call": null,
    "references": [
     11
-   ]
+   ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   }
   },
   {
    "id": "r9",
    "kind": "chart",
    "chart": "table",
-   "title": "Temperatura de la superficie frente a la del aire del modelo HighResClimNevada (1.600-2.200 m, 2003-2022)",
-   "caption": "LST de MODIS de cada cubierta frente a la temperatura máxima (de día) o mínima (de noche) del aire del mismo día de HighResClimNevada (WRF, 1 km): diferencia media, diferencia en los días extremos del aire (tasmax en su percentil 95 o más; tasmin en su percentil 5 o menos) y pendiente. En los días de aire más caluroso, +7,0 °C en el pinar denso frente a +9,6 °C en el pastizal-matorral. El aire es un modelo con su propia vegetación, no una medida.",
+   "title": "Land surface temperature against the air temperature of the HighResClimNevada model (1,600-2,200 m, 2003-2022)",
+   "caption": "MODIS LST of each cover against the maximum (by day) or minimum (by night) air temperature of the same day from HighResClimNevada (WRF, 1 km): mean difference, difference on the extreme air days (tasmax at or above its 95th percentile; tasmin at or below its 5th percentile) and slope. On the days with the hottest air, +7.0 °C in the dense pine forest against +9.6 °C in the grassland-shrubland. The air is a model with its own vegetation, not a measurement.",
    "tool": null,
-   "csv": "data/lst_frente_aire_1600_2200_0_3_100.csv",
+   "csv": "data/lst_vs_air_1600_2200.csv",
    "png": null,
    "unit": "",
    "step": null,
    "call": null,
    "references": [
     11
-   ]
+   ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   }
   },
   {
    "id": "r10",
    "kind": "chart",
    "chart": "series",
-   "title": "Anomalías de la temperatura de la superficie de día en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Aqua, 2003-2025)",
-   "caption": "LST de MODIS Aqua (13:30) cada 16 días de julio-agosto y su anomalía estandarizada (z) frente a 2003-2025 (recálculo con MonitorEO 0.3.100). Los episodios cálidos y fríos coinciden en las dos cubiertas: el 1 de julio de 2015 (ola de calor de AEMET), z = 2,02 en el pastizal-matorral y 2,19 en el pinar denso. El pinar no «se libra» de las olas: parte de un nivel más fresco. Desde 2023 Aqua pasa cada vez más tarde.",
+   "title": "Anomalies of the daytime land surface temperature in summer, dense pine forest and grassland-shrubland of 1,600-2,000 m (MODIS Aqua, 2003-2025)",
+   "caption": "LST of MODIS Aqua (13:30) every 16 days of July-August and its standardised anomaly (z) against 2003-2025. The warm and cold episodes coincide in the two covers: on 1 July 2015 (AEMET heat wave), z = 2.02 in the grassland-shrubland and 2.19 in the dense pine forest. The pine forest does not «escape» the heat waves: it starts from a cooler level. Since 2023 Aqua passes later and later.",
    "tool": "anomalies",
    "csv": "data/anomalies_LST_Modis_16-day_2003-07-01_2025-08-31.csv",
    "png": "files/anomalies_LST_Modis_16-day_2003-07-01_2025-08-31.png",
@@ -643,6 +733,16 @@
     15,
     16
    ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   },
    "manual": [
     {
      "variable": "LST",
@@ -656,8 +756,8 @@
    "id": "r11",
    "kind": "chart",
    "chart": "series",
-   "title": "Anomalías de la temperatura de la superficie de noche en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Terra, 2003-2025)",
-   "caption": "LST nocturna de MODIS Terra (22:30) cada 16 días de julio-agosto y su z. Los episodios cálidos se agrupan en 2022-2025 (en el pinar denso, episodios en 2022, 2023, 2024 y 2025), en parte porque desde 2022 Terra pasa cada vez más temprano: no son solo noches más cálidas.",
+   "title": "Anomalies of the night-time land surface temperature in summer, dense pine forest and grassland-shrubland of 1,600-2,000 m (MODIS Terra, 2003-2025)",
+   "caption": "Night-time LST of MODIS Terra (22:30) every 16 days of July-August and its z. The warm episodes cluster in 2022-2025 (in the dense pine forest, episodes in 2022, 2023, 2024 and 2025), partly because since 2022 Terra passes earlier and earlier: they are not only warmer nights.",
    "tool": "anomalies",
    "csv": "data/anomalies_LST_NIGHT_Modis_16-day_2003-07-01_2025-08-31.csv",
    "png": "files/anomalies_LST_NIGHT_Modis_16-day_2003-07-01_2025-08-31.png",
@@ -692,6 +792,16 @@
     15,
     17
    ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   },
    "manual": [
     {
      "variable": "LST_NIGHT",
@@ -705,8 +815,8 @@
    "id": "r12",
    "kind": "chart",
    "chart": "transect",
-   "title": "Perfil de la temperatura de la superficie de día en la cara norte, de Güéjar Sierra al Veleta (Landsat, verano 2013-2025)",
-   "caption": "LST media de julio-agosto cada 150 m a lo largo de 10,8 km, de 1.650 m al Veleta. De día no sigue la cota: oscila entre 26,5 y 38,1 °C según la cubierta que cruza (26,5-27,9 °C a 2.135-2.155 m y 38,1 °C a 2.090 m; no se ha cruzado cada punto con el MFE50).",
+   "title": "Profile of the daytime land surface temperature on the north face, from Güéjar Sierra to the Veleta (Landsat, summer 2013-2025)",
+   "caption": "Mean July-August LST every 150 m along 10.8 km, from 1,650 m to the Veleta. By day it does not follow elevation: it oscillates between 26.5 and 38.1 °C depending on the cover it crosses (26.5-27.9 °C at 2,135-2,155 m and 38.1 °C at 2,090 m; each point has not been crossed with the MFE50).",
    "tool": "transect",
    "csv": "data/transect_LST_Landsat_mean_2013-07-01_2025-08-31.csv",
    "png": "files/transect_LST_Landsat_mean_2013-07-01_2025-08-31.png",
@@ -749,6 +859,16 @@
     12,
     18
    ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   },
    "manual": [
     {
      "variable": "LST",
@@ -762,8 +882,8 @@
    "id": "r13",
    "kind": "chart",
    "chart": "transect",
-   "title": "Perfil de la temperatura de la superficie de noche en la cara norte (ECOSTRESS, verano 2018-2025)",
-   "caption": "LST nocturna media de julio-agosto a lo largo del mismo perfil: de noche sí baja con la cota, de 16,2 °C a 1.645 m a 6,0 °C a 3.266 m.",
+   "title": "Profile of the night-time land surface temperature on the north face (ECOSTRESS, summer 2018-2025)",
+   "caption": "Mean night-time July-August LST along the same profile: at night it does go down with elevation, from 16.2 °C at 1,645 m to 6.0 °C at 3,266 m.",
    "tool": "transect",
    "csv": "data/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31.csv",
    "png": "files/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31.png",
@@ -806,6 +926,16 @@
     12,
     18
    ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   },
    "manual": [
     {
      "variable": "LST_NIGHT",
@@ -819,8 +949,8 @@
    "id": "r14",
    "kind": "chart",
    "chart": "transect",
-   "title": "Perfil de la temperatura de la superficie de noche en la cara sur, del pinar sobre la Alpujarra al Mulhacén (ECOSTRESS, verano 2018-2025)",
-   "caption": "LST nocturna media de julio-agosto a lo largo de 10,5 km: de 14,4 °C a 1.933 m a 4,3 °C en el Mulhacén. De día, Landsat no da valores por encima de unos 2.580 m en este perfil (nieve o nubes filtradas en todos los veranos).",
+   "title": "Profile of the night-time land surface temperature on the south face, from the pine forest above the Alpujarra to the Mulhacén (ECOSTRESS, summer 2018-2025)",
+   "caption": "Mean night-time July-August LST along 10.5 km: from 14.4 °C at 1,933 m to 4.3 °C on the Mulhacén. By day, Landsat gives no values above about 2,580 m on this profile (snow or clouds filtered in every summer).",
    "tool": "transect",
    "csv": "data/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31-2.csv",
    "png": "files/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31-2.png",
@@ -863,6 +993,16 @@
     12,
     18
    ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   },
    "manual": [
     {
      "variable": "LST_NIGHT",
@@ -876,8 +1016,8 @@
    "id": "r15",
    "kind": "chart",
    "chart": "table",
-   "title": "Noches despejadas de ECOSTRESS cada verano en el espacio natural (2018-2025)",
-   "caption": "Imágenes y observaciones válidas por píxel de ECOSTRESS de noche en julio-agosto: mediana de 1,8 por píxel y verano, con 2 veranos sin datos. Las medias nocturnas de ECOSTRESS son de pocas pasadas. Aviso de MonitorEO: sus imágenes empiezan el 2018-07-09.",
+   "title": "Clear ECOSTRESS nights each summer in the protected area (2018-2025)",
+   "caption": "Images and valid observations per pixel of ECOSTRESS at night in July-August: median of 1.8 per pixel and summer, with 2 summers without data. The ECOSTRESS night-time means come from few overpasses. Warning of MonitorEO: its images start on 2018-07-09.",
    "tool": "image_count",
    "csv": "data/image_count_LST_NIGHT_ECOSTRESS_annual_2018-07-01_2025-08-31.csv",
    "png": "files/image_count_LST_NIGHT_ECOSTRESS_annual_2018-07-01_2025-08-31.png",
@@ -909,6 +1049,16 @@
     11,
     13
    ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   },
    "manual": [
     {
      "variable": "LST_NIGHT",
@@ -922,8 +1072,8 @@
    "id": "r16",
    "kind": "chart",
    "chart": "table",
-   "title": "Observaciones válidas de Landsat 8/9 cada verano en el espacio natural (2013-2025)",
-   "caption": "Imágenes y observaciones válidas por píxel de la LST de Landsat 8/9 en julio-agosto: mediana de 4,0 por píxel y verano en 13 veranos.",
+   "title": "Valid Landsat 8/9 observations each summer in the protected area (2013-2025)",
+   "caption": "Images and valid observations per pixel of the Landsat 8/9 LST in July-August: median of 4.0 per pixel and summer in 13 summers.",
    "tool": "image_count",
    "csv": "data/image_count_LST_Landsat_annual_2013-07-01_2025-08-31.csv",
    "png": "files/image_count_LST_Landsat_annual_2013-07-01_2025-08-31.png",
@@ -955,6 +1105,16 @@
     11,
     13
    ],
+   "region_labels": {
+    "encinar": "Holm oak forest",
+    "herbazal": "Grassland",
+    "matorral": "Shrubland",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_claro": "Open pine forest",
+    "pinar_denso": "Dense pine forest",
+    "robledal": "Pyrenean oak forest",
+    "suelo_desnudo": "Bare ground"
+   },
    "manual": [
     {
      "variable": "LST",
@@ -967,200 +1127,194 @@
  ],
  "files": [
   {
-   "path": "data/delta_lst_landsat_ecostress.csv",
-   "title": "Table (CSV): Cuánto más fresca (de día) o templada (de noche) está la superficie de cada cubierta que el pastizal-matorral (Landsat y ECOSTRESS)",
+   "path": "data/delta_lst_landsat_ecostress.en.csv",
+   "title": "Table (CSV): How much cooler (by day) or warmer (by night) the surface of each cover is than the grassland-shrubland (Landsat and ECOSTRESS)",
    "type": "CSV",
-   "bytes": 1929
+   "bytes": 2013
   },
   {
    "path": "data/zones_LST_Landsat_mean_2013-07-01_2025-08-31.csv",
-   "title": "Table (CSV): Temperatura de la superficie de cada cubierta por banda de altitud, de día en verano, en las solanas (Landsat 8/9, 2013-2025)",
+   "title": "Table (CSV): Land surface temperature of each cover by elevation band, by day in summer, on south-facing slopes (Landsat 8/9, 2013-2025)",
    "type": "CSV",
    "bytes": 11652
   },
   {
    "path": "files/zones_LST_Landsat_mean_2013-07-01_2025-08-31.png",
-   "title": "Chart (PNG): Temperatura de la superficie de cada cubierta por banda de altitud, de día en verano, en las solanas (Landsat 8/9, 2013-2025)",
+   "title": "Chart (PNG): Land surface temperature of each cover by elevation band, by day in summer, on south-facing slopes (Landsat 8/9, 2013-2025)",
    "type": "PNG",
    "bytes": 133106
   },
   {
    "path": "data/zones_LST_Landsat_mean_2013-07-01_2025-08-31-2.csv",
-   "title": "Table (CSV): Lo mismo en las umbrías (orientaciones de 0 a 45°; Landsat 8/9, verano 2013-2025)",
+   "title": "Table (CSV): The same on north-facing slopes (aspects from 0 to 45°; Landsat 8/9, summer 2013-2025)",
    "type": "CSV",
    "bytes": 11390
   },
   {
    "path": "files/zones_LST_Landsat_mean_2013-07-01_2025-08-31-2.png",
-   "title": "Chart (PNG): Lo mismo en las umbrías (orientaciones de 0 a 45°; Landsat 8/9, verano 2013-2025)",
+   "title": "Chart (PNG): The same on north-facing slopes (aspects from 0 to 45°; Landsat 8/9, summer 2013-2025)",
    "type": "PNG",
    "bytes": 126860
   },
   {
    "path": "data/zones_LST_NIGHT_ECOSTRESS_mean_2018-07-01_2025-08-31.csv",
-   "title": "Table (CSV): Temperatura de la superficie de cada cubierta por banda de altitud, de noche en verano, en las solanas (ECOSTRESS, 2018-2025)",
+   "title": "Table (CSV): Land surface temperature of each cover by elevation band, at night in summer, on south-facing slopes (ECOSTRESS, 2018-2025)",
    "type": "CSV",
    "bytes": 12612
   },
   {
    "path": "files/zones_LST_NIGHT_ECOSTRESS_mean_2018-07-01_2025-08-31.png",
-   "title": "Chart (PNG): Temperatura de la superficie de cada cubierta por banda de altitud, de noche en verano, en las solanas (ECOSTRESS, 2018-2025)",
+   "title": "Chart (PNG): Land surface temperature of each cover by elevation band, at night in summer, on south-facing slopes (ECOSTRESS, 2018-2025)",
    "type": "PNG",
    "bytes": 124596
   },
   {
    "path": "data/zones_LST_NIGHT_ECOSTRESS_mean_2018-12-01_2025-02-28.csv",
-   "title": "Table (CSV): Temperatura de la superficie de cada cubierta por banda de altitud, de noche en invierno, en las umbrías (ECOSTRESS, 2018/19-2024/25)",
+   "title": "Table (CSV): Land surface temperature of each cover by elevation band, at night in winter, on north-facing slopes (ECOSTRESS, 2018/19-2024/25)",
    "type": "CSV",
    "bytes": 12283
   },
   {
    "path": "files/zones_LST_NIGHT_ECOSTRESS_mean_2018-12-01_2025-02-28.png",
-   "title": "Chart (PNG): Temperatura de la superficie de cada cubierta por banda de altitud, de noche en invierno, en las umbrías (ECOSTRESS, 2018/19-2024/25)",
+   "title": "Chart (PNG): Land surface temperature of each cover by elevation band, at night in winter, on north-facing slopes (ECOSTRESS, 2018/19-2024/25)",
    "type": "PNG",
    "bytes": 121533
   },
   {
-   "path": "data/delta_lst_modis_celdas_0_3_100.csv",
-   "title": "Table (CSV): Diferencia de cada cubierta con el pastizal-matorral cada día, de día y de noche, y en los días extremos (MODIS 2003-2025, MonitorEO 0.3.100)",
+   "path": "data/delta_lst_modis_cells.csv",
+   "title": "Table (CSV): Difference of each cover from the grassland-shrubland each day, by day and by night, and on the extreme days (MODIS, 2003-2025)",
    "type": "CSV",
-   "bytes": 3160
+   "bytes": 3294
   },
   {
-   "path": "data/verificacion_encinar.csv",
-   "title": "Table (CSV): El encinar, más fresco con Landsat y no con MODIS (verano 2013-2025, 10 parejas de estratos)",
+   "path": "data/holm_oak_landsat_vs_modis.csv",
+   "title": "Table (CSV): The holm oak forest, cooler with Landsat and not with MODIS (summer 2013-2025, 10 pairs of strata)",
    "type": "CSV",
-   "bytes": 381
+   "bytes": 313
   },
   {
-   "path": "data/amplitud_dia_noche_0_3_100.csv",
-   "title": "Table (CSV): Oscilación diaria de la superficie en verano por cubierta (MODIS Aqua 13:30 − 01:30, 1.400-2.200 m)",
+   "path": "data/day_night_range.csv",
+   "title": "Table (CSV): Daily range of the surface temperature in summer by cover (MODIS Aqua 13:30 − 01:30, 1,400-2,200 m)",
    "type": "CSV",
-   "bytes": 356
+   "bytes": 380
   },
   {
-   "path": "data/lst_frente_aire_1600_2200_0_3_100.csv",
-   "title": "Table (CSV): Temperatura de la superficie frente a la del aire del modelo HighResClimNevada (1.600-2.200 m, 2003-2022)",
+   "path": "data/lst_vs_air_1600_2200.csv",
+   "title": "Table (CSV): Land surface temperature against the air temperature of the HighResClimNevada model (1,600-2,200 m, 2003-2022)",
    "type": "CSV",
-   "bytes": 4390
+   "bytes": 4500
   },
   {
    "path": "data/anomalies_LST_Modis_16-day_2003-07-01_2025-08-31.csv",
-   "title": "Table (CSV): Anomalías de la temperatura de la superficie de día en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Aqua, 2003-2025)",
+   "title": "Table (CSV): Anomalies of the daytime land surface temperature in summer, dense pine forest and grassland-shrubland of 1,600-2,000 m (MODIS Aqua, 2003-2025)",
    "type": "CSV",
    "bytes": 31826
   },
   {
    "path": "files/anomalies_LST_Modis_16-day_2003-07-01_2025-08-31.png",
-   "title": "Chart (PNG): Anomalías de la temperatura de la superficie de día en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Aqua, 2003-2025)",
+   "title": "Chart (PNG): Anomalies of the daytime land surface temperature in summer, dense pine forest and grassland-shrubland of 1,600-2,000 m (MODIS Aqua, 2003-2025)",
    "type": "PNG",
    "bytes": 45562
   },
   {
    "path": "data/anomalies_LST_NIGHT_Modis_16-day_2003-07-01_2025-08-31.csv",
-   "title": "Table (CSV): Anomalías de la temperatura de la superficie de noche en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Terra, 2003-2025)",
+   "title": "Table (CSV): Anomalies of the night-time land surface temperature in summer, dense pine forest and grassland-shrubland of 1,600-2,000 m (MODIS Terra, 2003-2025)",
    "type": "CSV",
    "bytes": 33099
   },
   {
    "path": "files/anomalies_LST_NIGHT_Modis_16-day_2003-07-01_2025-08-31.png",
-   "title": "Chart (PNG): Anomalías de la temperatura de la superficie de noche en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Terra, 2003-2025)",
+   "title": "Chart (PNG): Anomalies of the night-time land surface temperature in summer, dense pine forest and grassland-shrubland of 1,600-2,000 m (MODIS Terra, 2003-2025)",
    "type": "PNG",
    "bytes": 45420
   },
   {
    "path": "data/transect_LST_Landsat_mean_2013-07-01_2025-08-31.csv",
-   "title": "Table (CSV): Perfil de la temperatura de la superficie de día en la cara norte, de Güéjar Sierra al Veleta (Landsat, verano 2013-2025)",
+   "title": "Table (CSV): Profile of the daytime land surface temperature on the north face, from Güéjar Sierra to the Veleta (Landsat, summer 2013-2025)",
    "type": "CSV",
    "bytes": 7605
   },
   {
    "path": "files/transect_LST_Landsat_mean_2013-07-01_2025-08-31.png",
-   "title": "Chart (PNG): Perfil de la temperatura de la superficie de día en la cara norte, de Güéjar Sierra al Veleta (Landsat, verano 2013-2025)",
+   "title": "Chart (PNG): Profile of the daytime land surface temperature on the north face, from Güéjar Sierra to the Veleta (Landsat, summer 2013-2025)",
    "type": "PNG",
    "bytes": 75784
   },
   {
    "path": "data/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31.csv",
-   "title": "Table (CSV): Perfil de la temperatura de la superficie de noche en la cara norte (ECOSTRESS, verano 2018-2025)",
+   "title": "Table (CSV): Profile of the night-time land surface temperature on the north face (ECOSTRESS, summer 2018-2025)",
    "type": "CSV",
    "bytes": 8206
   },
   {
    "path": "files/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31.png",
-   "title": "Chart (PNG): Perfil de la temperatura de la superficie de noche en la cara norte (ECOSTRESS, verano 2018-2025)",
+   "title": "Chart (PNG): Profile of the night-time land surface temperature on the north face (ECOSTRESS, summer 2018-2025)",
    "type": "PNG",
    "bytes": 57278
   },
   {
    "path": "data/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31-2.csv",
-   "title": "Table (CSV): Perfil de la temperatura de la superficie de noche en la cara sur, del pinar sobre la Alpujarra al Mulhacén (ECOSTRESS, verano 2018-2025)",
+   "title": "Table (CSV): Profile of the night-time land surface temperature on the south face, from the pine forest above the Alpujarra to the Mulhacén (ECOSTRESS, summer 2018-2025)",
    "type": "CSV",
    "bytes": 7951
   },
   {
    "path": "files/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31-2.png",
-   "title": "Chart (PNG): Perfil de la temperatura de la superficie de noche en la cara sur, del pinar sobre la Alpujarra al Mulhacén (ECOSTRESS, verano 2018-2025)",
+   "title": "Chart (PNG): Profile of the night-time land surface temperature on the south face, from the pine forest above the Alpujarra to the Mulhacén (ECOSTRESS, summer 2018-2025)",
    "type": "PNG",
    "bytes": 58046
   },
   {
    "path": "data/image_count_LST_NIGHT_ECOSTRESS_annual_2018-07-01_2025-08-31.csv",
-   "title": "Table (CSV): Noches despejadas de ECOSTRESS cada verano en el espacio natural (2018-2025)",
+   "title": "Table (CSV): Clear ECOSTRESS nights each summer in the protected area (2018-2025)",
    "type": "CSV",
    "bytes": 775
   },
   {
    "path": "files/image_count_LST_NIGHT_ECOSTRESS_annual_2018-07-01_2025-08-31.png",
-   "title": "Chart (PNG): Noches despejadas de ECOSTRESS cada verano en el espacio natural (2018-2025)",
+   "title": "Chart (PNG): Clear ECOSTRESS nights each summer in the protected area (2018-2025)",
    "type": "PNG",
    "bytes": 43502
   },
   {
    "path": "data/image_count_LST_Landsat_annual_2013-07-01_2025-08-31.csv",
-   "title": "Table (CSV): Observaciones válidas de Landsat 8/9 cada verano en el espacio natural (2013-2025)",
+   "title": "Table (CSV): Valid Landsat 8/9 observations each summer in the protected area (2013-2025)",
    "type": "CSV",
    "bytes": 1344
   },
   {
    "path": "files/image_count_LST_Landsat_annual_2013-07-01_2025-08-31.png",
-   "title": "Chart (PNG): Observaciones válidas de Landsat 8/9 cada verano en el espacio natural (2013-2025)",
+   "title": "Chart (PNG): Valid Landsat 8/9 observations each summer in the protected area (2013-2025)",
    "type": "PNG",
    "bytes": 47984
   },
   {
    "path": "files/delta_landsat_ecostress_bandas.csv",
-   "title": "ΔLST de cada cubierta frente al abierto por banda de altitud y orientación (Landsat y ECOSTRESS; CSV)",
+   "title": "ΔLST of each cover against the open ground by elevation band and aspect (Landsat and ECOSTRESS; CSV)",
    "type": "CSV",
    "bytes": 105470
   },
   {
    "path": "files/delta_modis_celdas.csv",
-   "title": "ΔLST de MODIS por cubierta y abierto de referencia, todas las cifras (recálculo 0.3.100; CSV)",
+   "title": "MODIS ΔLST by cover and reference open ground, all the figures (CSV)",
    "type": "CSV",
    "bytes": 7952
   },
   {
-   "path": "files/comparacion_0_3_98_vs_0_3_100.csv",
-   "title": "Cifras de MODIS antes y después del recálculo con MonitorEO 0.3.100 (CSV)",
-   "type": "CSV",
-   "bytes": 14645
-  },
-  {
    "path": "files/lst_frente_aire_wrf.csv",
-   "title": "LST frente al aire de HighResClimNevada, todas las bandas (recálculo 0.3.100; CSV)",
+   "title": "LST against the HighResClimNevada air, all the bands (CSV)",
    "type": "CSV",
    "bytes": 18031
   },
   {
    "path": "files/olas_calor_aemet.csv",
-   "title": "Olas de calor de AEMET que afectaron a Granada, 2003-2024 (CSV; AEMET, Zenodo)",
+   "title": "AEMET heat waves that affected Granada, 2003-2024 (CSV; AEMET, Zenodo)",
    "type": "CSV",
    "bytes": 1864
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

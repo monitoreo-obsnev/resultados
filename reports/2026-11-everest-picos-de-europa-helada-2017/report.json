@@ -1,36 +1,37 @@
 {
  "schema": 1,
  "id": "2026-11-everest-picos-de-europa-helada-2017",
- "title": "¿Cuánto defolió la helada tardía de abril de 2017 los hayedos y robledales de los Picos de Europa, y cuánto tardaron en recuperarse?",
+ "lang": "en",
+ "title": "How much did the late frost of April 2017 defoliate the beech and oak forests of the Picos de Europa, and how long did they take to recover?",
  "question": null,
- "summary": "La helada de finales de abril de 2017 defolió 2.363 ha de hayedo y robledal entre 1.214 y 1.574 m: el NDVI de MODIS cayó 0,13 (−11 %; −3,8 MAD en la diferencia con el control). El verdor volvió a la normalidad a finales de julio de 2017 (RRT del NDVI 0,43 años), con un legado en la primavera de 2018 y normalidad en 2019, como la defoliación medida en campo por el OAPN (26,4 % → 21,6 % → 21 %).",
- "answer": "Severidad. La helada defolió 2.363 ha de hayedo y robledal: los píxeles de bosque del PN con anomalía z ≤ −2 del NDVI de MODIS de mayo–junio de 2017 (1.263–5.106 ha según el umbral de z, de −3 a −1). La anomalía es altitudinal: la z mediana del bosque es positiva por debajo de 1.200 m y negativa entre 1.200 y 1.500 m (−1,09; 29,7 % de píxeles con z ≤ −2) y entre 1.500 y 1.800 m (−1,49; 37,7 %). La zona afectada está entre 1.214 y 1.574 m (mediana 1.401 m), sobre todo en umbría (56 % N), en el sector suroccidental (Valdeón, Sajambre y vertiente leonesa) y en la cara sur de Liébana. En ella el NDVI medio cayó S95 = −0,13 (−11,2 % de la referencia; −3,24 MAD); en la serie diferencia afectada − control, S95 = −0,075 y −3,83 MAD, y la z de la diferencia llegó a −7,05 en la composición del 25 de mayo de 2017. El LAI (−7,39 MAD), el EVI (−4,44) y el albedo (−3,87) confirman la caída. Sentinel-2 (20 m) la confirma con otro sensor: mediana del ΔNDVI 2017 − 2018 de −0,060 en la zona afectada (633 ha por debajo de −0,1) frente a +0,024 en el control, una cota inferior porque la primavera de 2018 también fue anómala.\n\nDinámica de referencia y anomalías (tarea 3). La diferencia afectada − control ya es negativa en la composición del 23 de abril–8 de mayo de 2017 (z −1,84), cae a −4,26 el 9 de mayo, llega a −7,05 el 25 de mayo y vuelve a |z| < 1 el 28 de julio: unas 10–12 semanas, lo esperado de una defoliación por helada seguida de una segunda brotación. El control no se aparta (z −0,15 a 0,29). La helada se ve en primavera y solo en la zona afectada (z de la diferencia del NDVI −5,24), mientras que la sequía y el calor del verano de 2017 se ven en el NDWI de las dos zonas por igual (z −3,30 y −2,84). En 2018 la diferencia de primavera sigue baja (z −2,09 NDVI; −3,64 EVI) y en 2019 ya es normal (−0,35; −0,49). El deshielo de 2017 fue de los más tempranos (día 52 frente a 88 ± 20 en 2003–2016), compatible con una brotación adelantada que dejó el follaje expuesto. El NDVI de primavera no tuvo tendencia significativa ni antes (2003–2016; afectada τ −0,03, p 0,87) ni después del evento (2018–2026; τ 0,17, p 0,53), y la tendencia posterior de la diferencia es nula (τ 0,00, p 1,0): la zona afectada no ha divergido del control.\n\nTrayectorias y resiliencia (tarea 4.3). Con las métricas de Marcos et al. (2023) en la diferencia afectada − control, la variable más sensible es el LAI (−7,39 MAD), seguida del NDWI (−5,23), el EVI (−4,44), la ET (−4,33), la LST (+4,21: la copa dañada se calienta), el albedo (−3,87) y el NDVI (−3,83), que se satura en dosel denso. La energía y el agua vuelven antes (RRT de la LST 0,08 años y de la ET 0,26), luego el EVI (0,30), el NDVI (0,43), el albedo (0,52) y el LAI (0,61); el NDWI tarda 1,95 años por la sequía. El RET es de 1,04–1,30 años en NDVI, LST, ET, EVI y LAI y de 3,08 en el albedo; el NDWI no llega a un equilibrio estable antes de 2023. El % recuperado en el último año es de 100–135 % en todas las variables salvo el albedo (55 % en la zona afectada) y el LAI (86 %). Con 9 estaciones posteriores, las métricas no son provisionales.\n\nValidación. El caso está validado: cuatro informes oficiales del OAPN dan la helada «a finales de abril» de 2017 y la defoliación media del PN más alta de la serie 1992–2017 (26,4 %, +8,8 puntos), con 21,6 % en 2018 y ~21 % en 2019; la fecha, el lugar (hayedos de 1.200–1.600 m del sector suroccidental, donde están las parcelas del OAPN) y la recuperación medidos por satélite coinciden con ellos y con Olano et al. (2021) y Sangüesa-Barreda et al. (2021). Dos salvedades: la zona afectada se delimitó con el propio NDVI de 2017 y no hay defoliación publicada por parcela para un contraste cuantitativo con campo.",
- "method": "Datos: MODIS de 2003 a octubre de 2026 en pasos de 16 días (NDVI y EVI MOD13Q1 v061, 250 m; LAI MCD15A3H, 500 m; ET MOD16A2GF/MOD16A2, 500 m; NDWI MOD09GA, 463 m, solo hasta febrero de 2023; LST MOD11A1, 1 km; albedo MCD43A3, 500 m; día de deshielo SMOD de MOD10A1 como covariable), Sentinel-2 SR armonizado a 20 m (de 2017-03-28 a octubre de 2026, y la comparación de mayo–junio de 2017 con 2018), Copernicus DEM GLO-30 y CORINE Land Cover 2018. Herramientas de MonitorEO: download_image, time_series, compare_series, trend_table, download_comparison y compare_map. Ninguna respuesta de MonitorEO dio avisos (warnings).\n\nZona afectada (2.363 ha): bosque del PN (CORINE 2018, árboles) con z ≤ −2 del NDVI de MODIS (mediana de las composiciones del 9 de mayo al 25 de junio de 2017 frente a 2003–2016, píxel a píxel, como Olano et al. 2021), en grupos de ≥ 2 píxeles de 250 m contiguos, sin los perímetros de EFFIS de 2000–2026 con 100 m de margen (45 ha del fuego de Valdeón de 2025). Zona de control (759 ha): elegida a mano, bosque del PN con z > −0,5 en 2017, en la misma franja de altitud (1.214–1.574 m, percentiles 5–95 de la afectada), a más de un píxel de la zona afectada y con la misma proporción de orientaciones (muestreo estratificado por cuadrante). Todas las series se calcularon en las dos zonas con la condición de altitud ELEVATION 1.214–1.574 m.\n\nPeriodos: referencia 2003–2016; evento 2017-04-25 (la fecha exacta de la helada no está en las fuentes); ventanas de primavera (9 de mayo–25 de junio) y de verano (12 de julio–29 de septiembre); posterior 2018–2026.\n\nMétricas: S95, DIT, RRT y RET de Marcos et al. (2023), con paso de 16 días, en la zona afectada y en la serie diferencia afectada − control, que quita la variabilidad climática del año; impacto en MAD de la referencia; z por ventana estacional frente a 2003–2016; tendencias de Mann-Kendall y Sen del NDVI anual por ventana. Las métricas y la anomalía z se calcularon fuera de MonitorEO con los CSV y GeoTIFF que escribió (scripts de EVEREST).",
+ "summary": "Main results. The late frost of late April 2017 defoliated about 2,363 ha of beech and oak forest in the park (between 1,263 and 5,106 ha depending on the chosen threshold), between 1,214 and 1,574 m of elevation, mostly on north-facing slopes and in the south-western sector (Valdeón, Sajambre and the León side) and on the southern face of Liébana. In that area the MODIS greenness (NDVI) dropped by 0.14 (−11 %; −3.6 MAD in the difference with an undamaged control area at the same elevation), with the minimum in late May; the leaf area index was the most affected vegetation variable. Sentinel-2 confirms the signal with another satellite. Greenness was back to normal by late July 2017, after about 10–12 weeks (the second leaf flush), with a legacy in spring 2018 and normal values in 2019, like the defoliation measured in the field by the OAPN (the Spanish National Parks Autonomous Agency; 26.4 % → 21.6 % → 21 %). Since 2018 the affected area has not diverged from the control. The drought of summer 2017 shows in the vegetation water of both areas alike, not as frost damage. Limits: the affected area was delineated with the 2017 NDVI itself (partly circular); the exact date of the frost is not in the sources; there is no published defoliation per plot to compare with the field; 500 m and 1 km pixels mix the affected area with its surroundings; and recovery here means greenness and functioning, not growth or forest structure.",
+ "answer": "Severity. The frost defoliated 2,363 ha of beech and oak forest: the forest pixels of the National Park with a z anomaly ≤ −2 of the MODIS NDVI of May–June 2017 (1,263–5,106 ha depending on the z threshold, from −3 to −1). The anomaly depends on elevation: the median z of the forest is positive below 1,200 m and negative between 1,200 and 1,500 m (−1.09; 29.7 % of pixels with z ≤ −2) and between 1,500 and 1,800 m (−1.49; 37.7 %). The affected area lies between 1,214 and 1,574 m (median 1,401 m), mostly on north-facing slopes (56 % N), in the south-western sector (Valdeón, Sajambre and the León side) and on the southern face of Liébana. There the mean NDVI dropped by S95 = −0.14 (−11.2 % of the reference; −3.45 MAD); in the difference series affected − control, S95 = −0.12 and −3.60 MAD, and the z of the difference reached −6.08 in the composite of 25 May 2017. The LAI (−8.21 MAD), the EVI (−4.10) and the albedo (−24.1) confirm the drop. Sentinel-2 (20 m) confirms it with another sensor: median ΔNDVI 2017 − 2018 of −0.060 in the affected area (633 ha below −0.1) against +0.024 in the control, a lower bound because spring 2018 was also anomalous.\n\nReference dynamics and anomalies (task 3). The difference affected − control is already negative in the composite of 23 April–8 May 2017 (z −2.04), drops to −3.67 on 9 May, reaches −6.08 on 25 May and returns to |z| < 1 on 28 July: about 10–12 weeks, as expected from a frost defoliation followed by a second leaf flush. The control does not depart (z −0.27 to 0.17). The frost shows in spring and only in the affected area (z of the NDVI difference −4.96), while the drought and heat of summer 2017 show in the NDWI of both areas alike (z −3.26 and −2.91). In 2018 the spring difference is still low (z −1.91 NDVI; −3.53 EVI) and in 2019 it is already normal (−0.28; −0.45). The 2017 snowmelt was one of the earliest (day 52 against 88 ± 20 in 2003–2016), consistent with an early leaf-out that left the foliage exposed. The spring NDVI had no significant trend either before (2003–2016; affected τ −0.03, p 0.87) or after the event (2018–2026; τ 0.17, p 0.53), and the post-event trend of the difference is not significant either (τ −0.28, p 0.35): the affected area has not diverged from the control.\n\nTrajectories and resilience (task 4.3). With the metrics of Marcos et al. (2023) on the difference affected − control, the most sensitive variable is the albedo (−24.1 MAD, because its difference barely varied before the event), followed by the LAI (−8.21), the NDWI (−4.72), the EVI (−4.10), the ET (−4.05), the NDVI (−3.60), which saturates in dense canopies, and the LST (+1.36: the damaged canopy warms up somewhat). The first to return is the LST (RRT of 0.04 years), then the LAI (0.26), the albedo (0.30), the NDVI (0.34), the EVI (0.39) and the ET (0.69); the NDWI takes 1.82 years because of the drought. The RET is 1.04–1.69 years in NDVI, LST, ET, EVI and LAI and 3.08 in the albedo; the NDWI does not reach a stable equilibrium before 2023. The percentage recovered in the last year is, in the affected area, 102–127 % in NDVI, EVI and NDWI, and lower in the ET (87 %), the LAI (84.5 %), the LST (66 %) and the albedo (4 %); in the difference with the control, from 63 % (LST) to 113 % (albedo). The albedo is still far from its reference both in the affected area and in the control (4 % and −63 % recovered), a change shared by both areas and therefore not specific to the frost. With 9 post-event seasons, the metrics are not provisional.\n\nValidation. The case is validated: four official OAPN reports give the frost «at the end of April» 2017 and the highest mean defoliation of the National Park in the 1992–2017 series (26.4 %, +8.8 points), with 21.6 % in 2018 and ~21 % in 2019; the date, the place (beech forests of 1,200–1,600 m in the south-western sector, where the OAPN plots are) and the recovery measured by satellite agree with them and with Olano et al. (2021) and Sangüesa-Barreda et al. (2021). Two caveats: the affected area was delineated with the 2017 NDVI itself, and there is no published defoliation per plot for a quantitative comparison with the field.",
+ "method": "Data: MODIS from 2003 to October 2026 in 16-day steps (NDVI and EVI MOD13Q1 v061, 250 m; LAI MCD15A3H, 500 m; ET MOD16A2GF/MOD16A2, 500 m; NDWI MOD09GA, 463 m, only up to February 2023; LST MOD11A1, 1 km; albedo MCD43A3, 500 m; snow melt-out day SMOD from MOD10A1 as a covariate), harmonized Sentinel-2 SR at 20 m (from 2017-03-28 to October 2026, and the comparison of May–June 2017 with 2018), Copernicus DEM GLO-30 and CORINE Land Cover 2018. MonitorEO tools: download_image, time_series, compare_series, trend_table, download_comparison and compare_map. The MODIS series were computed on the native sinusoidal grid of MODIS, the LST without snowy days and the albedo with its quality filter. No MonitorEO response returned warnings.\n\nAffected area (2,363 ha): forest of the National Park (CORINE 2018, trees) with z ≤ −2 of the MODIS NDVI (median of the composites from 9 May to 25 June 2017 against 2003–2016, pixel by pixel, as in Olano et al. 2021), in groups of ≥ 2 contiguous 250 m pixels, without the EFFIS perimeters of 2000–2026 with a 100 m margin (45 ha of the 2025 Valdeón fire). Control area (759 ha): chosen by hand, forest of the National Park with z > −0.5 in 2017, in the same elevation band (1,214–1,574 m, 5th–95th percentiles of the affected area), more than one pixel away from the affected area and with the same proportion of aspects (sampling stratified by quadrant). All series were computed in both areas with the elevation condition ELEVATION 1,214–1,574 m.\n\nPeriods: reference 2003–2016; event 2017-04-25 (the exact date of the frost is not in the sources); spring (9 May–25 June) and summer (12 July–29 September) windows; post-event 2018–2026.\n\nMetrics: S95, DIT, RRT and RET of Marcos et al. (2023), with a 16-day step, in the affected area and in the difference series affected − control, which removes the climatic variability of the year; impact in MAD of the reference; z per seasonal window against 2003–2016; Mann-Kendall and Sen trends of the annual NDVI per window. The metrics and the z anomaly were computed outside MonitorEO with the CSV and GeoTIFF files it wrote (EVEREST scripts).",
  "sections": [
   {
-   "title": "Validación",
-   "text": "Fuentes verificadas: los informes del OAPN de seguimiento fitosanitario de 2017, 2018 y 2019 y de fenología 2008/2017 («a finales de abril una extensa helada tardía» en el PN de los Picos de Europa), Olano et al. (2021) y Sangüesa-Barreda et al. (2021).\n\nFecha: la diferencia afectada − control se aparta en la composición del 23 de abril–8 de mayo de 2017 (z −1,84), cae a −4,26 el 9 de mayo y a −7,05 el 25 de mayo; tINF del NDVI de la diferencia 2017-05-09 (DIT 0,04 años). El control no se aparta (z −0,15 a 0,29).\n\nLugar: hayedos y robledales de 1.200–1.600 m del sector suroccidental (Valdeón, Sajambre, vertiente leonesa), donde están las parcelas del OAPN. Las parcelas PIC 10 y 11 (haya y roble albar, 1.342 m, N) caen dentro de la zona afectada (z −2,59); PIC 08, 09, 13, 19 y 24 (1.103–1.592 m) tienen píxeles con z ≤ −2,5 a menos de 250 m; las parcelas por debajo de 1.000 m no muestran anomalía. El OAPN no publica la defoliación de cada parcela, así que no se puede correlacionar parcela a parcela.\n\nSuperficie: no hay superficie oficial. Por satélite, 2.363 ha (MODIS, z ≤ −2), entre 1.263 y 5.106 ha según el umbral; Sentinel-2 da 633 ha con ΔNDVI 2017 − 2018 < −0,1 dentro de la zona afectada (cota inferior).\n\nContraste independiente: el European Forest Disturbance Atlas (EFDA v2.1.1; Viana-Soto y Senf 2025) solo marca como perturbado en 2017 el 0,1 % de la zona afectada (2,4 ha), frente al 0,2 % del control: no ve la helada, como se esperaba, porque no mata el árbol. Con otro sensor, Sentinel-2 da una mediana del ΔNDVI de −0,060 en la zona afectada frente a +0,024 en el control."
+   "title": "Validation",
+   "text": "Verified sources: the OAPN reports on forest health monitoring of 2017, 2018 and 2019 and on phenology 2008/2017 («at the end of April an extensive late frost» in Picos de Europa National Park), Olano et al. (2021) and Sangüesa-Barreda et al. (2021).\n\nDate: the difference affected − control departs in the composite of 23 April–8 May 2017 (z −2.04), drops to −3.67 on 9 May and to −6.08 on 25 May; tINF of the NDVI of the difference 2017-05-09 (DIT 0.04 years). The control does not depart (z −0.27 to 0.17).\n\nPlace: beech and oak forests of 1,200–1,600 m in the south-western sector (Valdeón, Sajambre, León side), where the OAPN plots are. Plots PIC 10 and 11 (beech and sessile oak, 1,342 m, N) fall within the affected area (z −2.59); PIC 08, 09, 13, 19 and 24 (1,103–1,592 m) have pixels with z ≤ −2.5 within 250 m; the plots below 1,000 m show no anomaly. The OAPN does not publish the defoliation of each plot, so no plot-by-plot correlation is possible.\n\nArea: there is no official area. By satellite, 2,363 ha (MODIS, z ≤ −2), between 1,263 and 5,106 ha depending on the threshold; Sentinel-2 gives 633 ha with ΔNDVI 2017 − 2018 < −0.1 within the affected area (lower bound).\n\nIndependent check: the European Forest Disturbance Atlas (EFDA v2.1.1; Viana-Soto and Senf 2025) only marks as disturbed in 2017 0.1 % of the affected area (2.4 ha), against 0.2 % of the control: as expected, it does not see the frost, because the frost does not kill the tree. With another sensor, Sentinel-2 gives a median ΔNDVI of −0.060 in the affected area against +0.024 in the control."
   },
   {
-   "title": "Qué dice la literatura",
-   "text": "Olano et al. (2021), con NDVI de MODIS en 2003–2018: las defoliaciones por helada tardía de los hayedos ibéricos son raras (una cada ~15 años) y se concentran en los hayedos occidentales de mayor altitud. Coincide: la anomalía de 2017 se concentra por encima de 1.200 m (30–38 % del bosque con z ≤ −2, frente a < 1,5 % por debajo) y en el sector occidental-sur.\n\nNolè et al. (2018), con Landsat 8: la helada de 2016 en el sur de Italia dañó el hayedo sobre todo hacia 1.250–1.500 m y la copa se recuperó en unos 3 meses. Muy parecido a la franja de 1.214–1.574 m y a la vuelta del NDVI a la normalidad a finales de julio; en Picos el daño es mayor en umbría.\n\nMenzel et al. (2015): tras la helada de mayo de 2011 el haya rebrotó 19–38 días después y la copa estaba recuperada hacia el día 178. Coincide con el mínimo del NDVI a finales de mayo y la recuperación entre finales de junio y julio de 2017.\n\nZohner et al. (2018): la refoliación tarda ~48 días en haya y 43 en roble, y la segunda cohorte de hojas retrasa la senescencia. La duración de la señal (10–12 semanas) es compatible, pero en 2017 no se ve compensación otoñal (z de la diferencia en otoño 0,05), probablemente por la sequía del verano.\n\nBaumgarten et al. (2023): en brinzales, la helada tras la brotación redujo el crecimiento aéreo del año un 98 % en haya y un 62 % en roble. Explica que el verdor se recupere en semanas aunque el crecimiento (no medido aquí) quede penalizado; la anomalía de 2018 puede ser en parte ese legado.\n\nSangüesa-Barreda et al. (2021) describen la defoliación de los hayedos de mayor elevación en 2017 y una segunda brotación tras otra helada tardía en 2018, lo que coincide con la altitud de la zona afectada y con la anomalía de la primavera de 2018."
+   "title": "What the literature says",
+   "text": "Olano et al. (2021), with MODIS NDVI in 2003–2018: late frost defoliations of Iberian beech forests are rare (one every ~15 years) and concentrate in the western beech forests at higher elevations. This agrees: the 2017 anomaly concentrates above 1,200 m (30–38 % of the forest with z ≤ −2, against < 1.5 % below) and in the western-southern sector.\n\nNolè et al. (2018), with Landsat 8: the 2016 frost in southern Italy damaged beech forest mostly around 1,250–1,500 m and the canopy recovered in about 3 months. Very similar to the band of 1,214–1,574 m and to the return of the NDVI to normal in late July; in Picos the damage is greater on north-facing slopes.\n\nMenzel et al. (2015): after the frost of May 2011, beech resprouted 19–38 days later and the canopy had recovered by around day 178. This agrees with the NDVI minimum in late May and the recovery between late June and July 2017.\n\nZohner et al. (2018): refoliation takes ~48 days in beech and 43 in oak, and the second leaf cohort delays senescence. The duration of the signal (10–12 weeks) is consistent, but in 2017 no autumn compensation is seen (z of the difference in autumn −0.05), probably because of the summer drought.\n\nBaumgarten et al. (2023): in saplings, frost after leaf-out reduced the aboveground growth of the year by 98 % in beech and 62 % in oak. This explains why greenness recovers within weeks even though growth (not measured here) remains penalized; the 2018 anomaly may be partly that legacy.\n\nSangüesa-Barreda et al. (2021) describe the defoliation of the highest beech forests in 2017 and a second leaf flush after another late frost in 2018, which agrees with the elevation of the affected area and with the anomaly of spring 2018."
   },
   {
-   "title": "Artículos relacionados con el método",
-   "text": "Por qué el NDVI de MODIS en una helada. Una helada tardía no mata el árbol ni cambia la estructura del bosque (por eso el EFDA no la ve), sino que quema las hojas recién brotadas y deja la copa sin follaje unas semanas, hasta la segunda brotación. Lo que se mide, por tanto, es una caída breve del verdor en primavera, y se detecta como anomalía frente a los años de referencia del mismo píxel y la misma época, no con umbrales absolutos ni con índices de perturbación pensados para la pérdida de bosque. Varios trabajos han usado así el NDVI (y el EVI) para heladas tardías en hayedos y otros bosques caducifolios de montaña.\n\n- Allevato et al. (2019, https://doi.org/10.1016/j.rse.2019.03.023) cartografían con Landsat 8 el daño de la helada de finales de abril de 2016 en todo el Apenino como diferencia del NDVI, el EVI y el GI de mayo–julio frente a la media de 2014–2015; los tres índices detectaron el daño foliar y coincidieron entre sí, con el máximo entre 1.500 y 1.700 m. Respalda medir la helada como anomalía del verdor frente a años de referencia y el uso conjunto de NDVI y EVI.\n- Greco et al. (2018, https://doi.org/10.3390/f9070388) usan los perfiles del NDVI de MOD13Q1 (composiciones de 16 días) de 2015 y 2016 para identificar los hayedos dañados por la helada de 2016 en el Pollino: secado de copas por encima de 1.400 m, recuperado en unas semanas. Es el mismo producto y paso que la curva estacional y la serie de 16 días de este caso.\n- Buras et al. (2021, https://doi.org/10.3389/fpls.2021.689220) presentan el European Forest Condition Monitor, que expresa el NDVI de MODIS de cada píxel frente a su propio registro desde 2001, y muestran entre sus ejemplos la helada de mayo de 2011 en los hayedos de Baviera. Respalda la anomalía píxel a píxel frente a la serie del propio píxel (aquí, la z frente a 2003–2016).\n- Wright et al. (2024, https://doi.org/10.3390/rs16183477) detectan la defoliación del álamo temblón por la helada de junio de 2020 en Utah combinando datos de 250–500 m y de ~10 m: comparan el NDVI posterior con la norma histórica y con el previo, hallan caídas de 0,10 a 0,40 y una recuperación por segunda brotación. Respalda combinar MODIS con Sentinel-2 para confirmar la señal y seguir la recuperación.\n- Hufkens et al. (2012, https://doi.org/10.1111/j.1365-2486.2012.02712.x): tras una helada posterior a una brotación adelantada por una primavera cálida (2010, noreste de EE. UU.), la teledetección confirmó un daño extenso por encima de 500 m y una pérdida del 7–14 % de la productividad anual. Respalda que el daño se concentre en altitud y que la brotación temprana (aquí, el deshielo adelantado de 2017) agrave el riesgo."
+   "title": "Articles related to the method",
+   "text": "Why MODIS NDVI for a frost. A late frost does not kill the tree or change the structure of the forest (which is why the EFDA does not see it), but burns the newly flushed leaves and leaves the canopy without foliage for a few weeks, until the second flush. What is measured is therefore a brief drop of greenness in spring, and it is detected as an anomaly against the reference years of the same pixel and the same time of year, not with absolute thresholds or with disturbance indices designed for forest loss. Several studies have used the NDVI (and the EVI) in this way for late frosts in beech forests and other deciduous mountain forests.\n\n- Allevato et al. (2019, https://doi.org/10.1016/j.rse.2019.03.023) map with Landsat 8 the damage of the late-April 2016 frost across the Apennines as the difference of the NDVI, the EVI and the GI of May–July against the mean of 2014–2015; the three indices detected the leaf damage and agreed with each other, with the maximum between 1,500 and 1,700 m. This supports measuring the frost as a greenness anomaly against reference years and the joint use of NDVI and EVI.\n- Greco et al. (2018, https://doi.org/10.3390/f9070388) use the MOD13Q1 NDVI profiles (16-day composites) of 2015 and 2016 to identify the beech forests damaged by the 2016 frost in the Pollino: canopy dieback above 1,400 m, recovered within a few weeks. It is the same product and step as the seasonal curve and the 16-day series of this case.\n- Buras et al. (2021, https://doi.org/10.3389/fpls.2021.689220) present the European Forest Condition Monitor, which expresses the MODIS NDVI of each pixel against its own record since 2001, and show among their examples the frost of May 2011 in the beech forests of Bavaria. This supports the pixel-by-pixel anomaly against the series of the pixel itself (here, the z against 2003–2016).\n- Wright et al. (2024, https://doi.org/10.3390/rs16183477) detect the defoliation of quaking aspen by the June 2020 frost in Utah by combining 250–500 m and ~10 m data: they compare the subsequent NDVI with the historical norm and with the previous one, find drops of 0.10 to 0.40 and a recovery by a second leaf flush. This supports combining MODIS with Sentinel-2 to confirm the signal and follow the recovery.\n- Hufkens et al. (2012, https://doi.org/10.1111/j.1365-2486.2012.02712.x): after a frost following a leaf-out brought forward by a warm spring (2010, north-eastern USA), remote sensing confirmed extensive damage above 500 m and a loss of 7–14 % of annual productivity. This supports the damage being concentrated at elevation and early leaf-out (here, the early snowmelt of 2017) increasing the risk."
   },
   {
-   "title": "Limitaciones",
-   "text": "La zona afectada se delimitó con el propio NDVI de 2017, así que la anomalía de primavera de la diferencia afectada − control está en parte forzada por la selección (circularidad). Las pruebas independientes son la fecha de la señal (16 días), Sentinel-2, la altitud y el sector (que coinciden con las fuentes) y el comportamiento antes del evento: la diferencia de 2003–2016 no tiene tendencia (τ 0,30, p 0,15).\n\nLas variables de 500 m y 1 km (LAI, ET, NDWI, albedo, LST) mezclan la zona afectada con su entorno, así que sus impactos son conservadores. La fecha de la helada no está en las fuentes; se usa el 25 de abril de 2017. No hay defoliación por parcela publicada. En la primavera de 2018 hubo otra anomalía (posible helada) que se suma a la recuperación y no se puede separar sin temperaturas diarias. Con el paso de 16 días, la z del NDVI vuelve a |z| < 1 el 28 de julio de 2017 (~0,25 años), antes que el RRT de 0,43 años, porque la descomposición STL con ventana de un año suaviza una señal de pocas semanas. Recuperación es aquí verdor y función (NDVI, EVI, LAI, ET, LST, albedo), no crecimiento ni estructura del bosque."
+   "title": "Limitations",
+   "text": "The affected area was delineated with the 2017 NDVI itself, so the spring anomaly of the difference affected − control is partly forced by the selection (circularity). The independent evidence is the date of the signal (16 days), Sentinel-2, the elevation and the sector (which agree with the sources) and the behaviour before the event: the difference of 2003–2016 has no trend (τ 0.14, p 0.51).\n\nThe 500 m and 1 km variables (LAI, ET, NDWI, albedo, LST) mix the affected area with its surroundings, so their impacts are conservative. The date of the frost is not in the sources; 25 April 2017 is used. There is no published defoliation per plot. In spring 2018 there was another anomaly (a possible frost) that adds to the recovery and cannot be separated without daily temperatures. With the 16-day step, the NDVI z returns to |z| < 1 on 28 July 2017 (~0.25 years), before the RRT of the difference (0.34 years), because the STL decomposition with a one-year window smooths a signal of a few weeks. Recovery here means greenness and functioning (NDVI, EVI, LAI, ET, LST, albedo), not growth or forest structure."
   },
   {
-   "title": "Fuentes",
+   "title": "Sources",
    "text": "OAPN. Seguimiento del estado fitosanitario de las masas forestales en la Red de Parques Nacionales. Periodo 1986/2017. https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/seguimiento/informe-fitosanitario-2017_tcm30-484093.pdf\n\nOAPN. Seguimiento de la fenología de especies forestales en la Red de Parques Nacionales. Periodo 2008/2017. https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/seguimiento/fenologia-2017_tcm30-502374.pdf\n\nOAPN. Seguimiento del estado fitosanitario de las masas forestales en la Red de Parques Nacionales. Periodo 1986/2018. https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/seguimiento/informe-fitosanitario-2018_tcm30-509180.pdf\n\nOAPN. Informe de resultados 2019. Seguimiento fitosanitario de la Red de Parques Nacionales. https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/seguimiento/0221_08informe_resultados_2019_fitosanitario_difusion-srdrjs442022_tcm30-539095.pdf\n\nOlano, J. M., García-Cervigón, A. I., Sangüesa-Barreda, G., et al. (2021). Satellite data and machine learning reveal the incidence of late frost defoliations on Iberian beech forests. Ecological Applications, 31. https://doi.org/10.1002/eap.2288\n\nSangüesa-Barreda, G., Rozas, V., García-Cervigón, A. I., García-Pedrero, Á., García-Hidalgo, M., Olano, J. M. (2021). Los daños por heladas tardías en los hayedos ibéricos: un reto emergente del cambio climático. Foresta, 81. https://www.forestales.net/revistas/articulos/550/completo/los_danos_por_heladas_tardias_en_los_hayedos_iberi.pdf\n\nNolè, A., Rita, A., Ferrara, A., et al. (2018). Effects of a large-scale late spring frost on a beech (Fagus sylvatica L.) dominated Mediterranean mountain forest derived from the spatio-temporal variations of NDVI. Annals of Forest Science, 75. https://doi.org/10.1007/s13595-018-0763-1\n\nMenzel, A., Zang, C., et al. (2015). Patterns of late spring frost leaf damage and recovery in a European beech (Fagus sylvatica L.) stand in south-eastern Germany based on repeated digital photographs. Frontiers in Plant Science, 6. https://doi.org/10.3389/fpls.2015.00110\n\nZohner, C. M., Rockinger, A., Renner, S. S., et al. (2018). Increased autumn productivity permits temperate trees to compensate for spring frost damage. New Phytologist, 221, 789–795. https://doi.org/10.1111/nph.15445\n\nBaumgarten, F., Gessler, A., Vitasse, Y. (2023). No risk—no fun: Penalty and recovery from spring frost damage in deciduous temperate trees. Functional Ecology, 37, 648–663. https://doi.org/10.1111/1365-2435.14243\n\nMarcos, B., Gonçalves, J., Alcaraz-Segura, D., Cunha, M., Honrado, J. P. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment, 286, 113441. https://doi.org/10.1016/j.rse.2022.113441"
   }
  ],
  "region": {
-  "name": "Parque Nacional de los Picos de Europa",
-  "designation": "Parque Nacional",
+  "name": "Picos de Europa National Park",
+  "designation": "National Park",
   "wdpa_id": 71213,
   "area_km2": 660.3,
   "bounds": [
@@ -123,20 +124,20 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+ "collection": "EVEREST · disturbances in the mountain national parks (November 2026)",
  "keywords": [
-  "helada tardía",
-  "defoliación",
-  "hayedo",
+  "late frost",
+  "defoliation",
+  "beech forest",
   "Fagus sylvatica",
   "Quercus petraea",
-  "resiliencia",
+  "resilience",
   "NDVI",
   "MODIS",
   "Picos de Europa"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -150,15 +151,15 @@
   {
    "id": "r1",
    "kind": "map",
-   "title": "Anomalía z del NDVI de la primavera de 2017 en el bosque del parque (MODIS)",
-   "caption": "z del NDVI de MODIS (MOD13Q1 v061, 250 m): mediana de las composiciones del 9 de mayo al 25 de junio de 2017 frente a la media y la desviación típica de 2003–2016, píxel a píxel, solo en el bosque del PN (CORINE 2018, árboles). En rojo, NDVI por debajo de lo normal; la zona afectada son los píxeles con z ≤ −2 (las dos clases rojas) en grupos de ≥ 2, sin los perímetros de EFFIS. Calculado fuera de MonitorEO con los 17 mapas de download_image (scripts de EVEREST): es la banda z de ndvi_modis_z_primavera_2017.tif.",
+   "title": "z anomaly of the spring 2017 NDVI in the forest of the park (MODIS)",
+   "caption": "z of the MODIS NDVI (MOD13Q1 v061, 250 m): median of the composites from 9 May to 25 June 2017 against the mean and standard deviation of 2003–2016, pixel by pixel, only in the forest of the National Park (CORINE 2018, trees). In red, NDVI below normal; the affected area consists of the pixels with z ≤ −2 (the two red classes) in groups of ≥ 2, without the EFFIS perimeters. Computed outside MonitorEO with the 17 maps of download_image (EVEREST scripts): it is the z band of ndvi_modis_z_primavera_2017.tif.",
    "tool": null,
-   "cog": "maps/anomalia_z_ndvi_modis_primavera_2017.tif",
+   "cog": "maps/ndvi_z_anomaly_modis_spring_2017.tif",
    "nodata": -9999,
    "bands": [
     {
-     "name": "Anomalía z del NDVI (2017 frente a 2003–2016)",
-     "label": "Anomalía z del NDVI (2017 frente a 2003–2016)",
+     "name": "NDVI z anomaly (2017 against 2003–2016)",
+     "label": "NDVI z anomaly (2017 against 2003–2016)",
      "unit": "",
      "legend": {
       "type": "breaks",
@@ -174,15 +175,15 @@
         "color": "#a50026"
        },
        {
-        "label": "−3 a −2",
+        "label": "−3 to −2",
         "color": "#f46d43"
        },
        {
-        "label": "−2 a −1",
+        "label": "−2 to −1",
         "color": "#fee08b"
        },
        {
-        "label": "−1 a 1",
+        "label": "−1 to 1",
         "color": "#ffffbf"
        },
        {
@@ -201,7 +202,7 @@
      }
     }
    ],
-   "band": "Anomalía z del NDVI (2017 frente a 2003–2016)",
+   "band": "NDVI z anomaly (2017 against 2003–2016)",
    "significance": null,
    "images": null,
    "call": null,
@@ -232,8 +233,8 @@
   {
    "id": "r2",
    "kind": "map",
-   "title": "NDVI de mayo–junio de 2017 frente a 2018 en el sector suroccidental (Sentinel-2)",
-   "caption": "Diferencia de la mediana del NDVI de Sentinel-2 (20 m) del 9 de mayo al 25 de junio de 2017 menos la de 2018 en el sector suroccidental del PN (Valdeón, Sajambre y vertiente leonesa). En rojo, menos verdor en 2017: mediana −0,060 en la zona afectada frente a +0,024 en el control. Es una cota inferior, porque la primavera de 2018 también fue anómala.",
+   "title": "NDVI of May–June 2017 against 2018 in the south-western sector (Sentinel-2)",
+   "caption": "Difference of the median Sentinel-2 NDVI (20 m) from 9 May to 25 June 2017 minus that of 2018 in the south-western sector of the National Park (Valdeón, Sajambre and the León side). In red, less greenness in 2017: median −0.060 in the affected area against +0.024 in the control. It is a lower bound, because spring 2018 was also anomalous.",
    "tool": "download_comparison",
    "cog": "maps/comparison_NDVI_Sentinel-2_median_2018-05-09_2018-06-25_2017-05-09_2017-06-25.tif",
    "nodata": -9999,
@@ -410,8 +411,8 @@
    "id": "r3",
    "kind": "chart",
    "chart": "series",
-   "title": "NDVI de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
-   "caption": "NDVI medio de MODIS (250 m) en cada composición de 16 días en la zona afectada (2.363 ha) y el control (759 ha), ambos entre 1.214 y 1.574 m. La caída de mayo–junio de 2017 solo aparece en la zona afectada (S95 −0,13; z de la diferencia −7,05 el 25 de mayo) y desaparece a finales de julio.",
+   "title": "NDVI of the affected area and the control every 16 days, 2003–2026 (MODIS)",
+   "caption": "Mean MODIS NDVI (250 m) in each 16-day composite in the affected area (2,363 ha) and the control (759 ha), both between 1,214 and 1,574 m. The drop of May–June 2017 only appears in the affected area (S95 −0.14; z of the difference −6.08 on 25 May) and disappears in late July.",
    "tool": "time_series",
    "csv": "data/NDVI_MODIS_16-day_mean_2003-01-01_2026-10-31.csv",
    "png": "files/NDVI_MODIS_16-day_mean_2003-01-01_2026-10-31.png",
@@ -453,6 +454,10 @@
     16,
     17
    ],
+   "region_labels": {
+    "afectada": "Affected area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -472,8 +477,8 @@
    "id": "r4",
    "kind": "chart",
    "chart": "comparison",
-   "title": "Curva estacional del NDVI, 2003–2016 frente a 2017",
-   "caption": "NDVI medio de cada composición de 16 días en 2003–2016 y en 2017, y su diferencia (elige la zona). La brotación va de la composición del 23 de abril a la del 25 de mayo; en 2017 la zona afectada queda por debajo de su curva normal de mayo a julio y el control no.",
+   "title": "Seasonal curve of the NDVI, 2003–2016 against 2017",
+   "caption": "Mean NDVI of each 16-day composite in 2003–2016 and in 2017, and their difference (choose the zone). Leaf-out runs from the composite of 23 April to that of 25 May; in 2017 the affected area stays below its normal curve from May to July and the control does not.",
    "tool": "compare_series",
    "csv": "data/comparison_NDVI_MODIS_2003-01-01_2016-12-31_2017-01-01_2017-12-31.csv",
    "png": "files/comparison_NDVI_MODIS_2003-01-01_2016-12-31_2017-01-01_2017-12-31.png",
@@ -521,6 +526,10 @@
     16,
     17
    ],
+   "region_labels": {
+    "afectada": "Affected area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -540,8 +549,8 @@
    "id": "r5",
    "kind": "chart",
    "chart": "series",
-   "title": "Índice de área foliar de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
-   "caption": "LAI de MODIS (MCD15A3H, 500 m), la variable más sensible a la helada: −7,39 MAD en la diferencia afectada − control, RRT 0,61 años y RET 1,30 años. A 500 m la zona afectada se mezcla con su entorno, así que el impacto es conservador.",
+   "title": "Leaf area index of the affected area and the control every 16 days, 2003–2026 (MODIS)",
+   "caption": "MODIS LAI (MCD15A3H, 500 m), the vegetation variable most sensitive to the frost: −8.21 MAD in the difference affected − control, RRT 0.26 years and RET 1.04 years. At 500 m the affected area mixes with its surroundings, so the impact is conservative.",
    "tool": "time_series",
    "csv": "data/LAI_MODIS_16-day_mean_2003-01-01_2026-10-31.csv",
    "png": "files/LAI_MODIS_16-day_mean_2003-01-01_2026-10-31.png",
@@ -582,6 +591,10 @@
     14,
     17
    ],
+   "region_labels": {
+    "afectada": "Affected area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "LAI",
@@ -601,8 +614,8 @@
    "id": "r6",
    "kind": "chart",
    "chart": "series",
-   "title": "NDWI de la zona afectada y del control de abril a octubre, 2010–2023 (MODIS)",
-   "caption": "NDWI de MODIS (MOD09GA, 463 m), de abril a octubre, hasta febrero de 2023. La sequía del verano de 2017 se ve en las dos zonas por igual (z −3,30 y −2,84 del 12 de julio al 29 de septiembre), no como diferencia: la helada es de primavera y de la zona afectada; la sequía, de toda la franja.",
+   "title": "NDWI of the affected area and the control from April to October, 2010–2023 (MODIS)",
+   "caption": "MODIS NDWI (MOD09GA, 463 m), from April to October, up to February 2023. The drought of summer 2017 shows in both areas alike (z −3.26 and −2.91 from 12 July to 29 September), not as a difference: the frost belongs to spring and to the affected area; the drought, to the whole band.",
    "tool": "time_series",
    "csv": "data/NDWI_MODIS_16-day_mean_2010-01-01_2023-02-15.csv",
    "png": "files/NDWI_MODIS_16-day_mean_2010-01-01_2023-02-15.png",
@@ -647,6 +660,10 @@
     17,
     18
    ],
+   "region_labels": {
+    "afectada": "Affected area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "NDWI",
@@ -666,8 +683,8 @@
    "id": "r7",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del NDVI de primavera después de la helada, 2018–2026",
-   "caption": "Mann-Kendall y pendiente de Sen del NDVI medio del 9 de mayo al 25 de junio de cada año. Ninguna zona tiene tendencia significativa (afectada τ 0,17, p 0,53; control τ 0,28, p 0,30), como antes del evento (2003–2016): la zona afectada no ha divergido del control.",
+   "title": "Trend of the spring NDVI after the frost, 2018–2026",
+   "caption": "Mann-Kendall and Sen's slope of the mean NDVI from 9 May to 25 June of each year. Neither area has a significant trend (affected τ 0.17, p 0.53; control τ 0.28, p 0.30), as before the event (2003–2016): the affected area has not diverged from the control.",
    "tool": "trend_table",
    "csv": "data/trend_NDVI_MODIS_annual_2018-01-01_2026-10-31.csv",
    "png": "files/trend_NDVI_MODIS_annual_2018-01-01_2026-10-31.png",
@@ -719,6 +736,10 @@
     16,
     17
    ],
+   "region_labels": {
+    "afectada": "Affected area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -737,98 +758,98 @@
  ],
  "files": [
   {
-   "path": "maps/anomalia_z_ndvi_modis_primavera_2017.tif",
-   "title": "Map (GeoTIFF): Anomalía z del NDVI de la primavera de 2017 en el bosque del parque (MODIS)",
+   "path": "maps/ndvi_z_anomaly_modis_spring_2017.tif",
+   "title": "Map (GeoTIFF): z anomaly of the spring 2017 NDVI in the forest of the park (MODIS)",
    "type": "GeoTIFF",
-   "bytes": 19759
+   "bytes": 19753
   },
   {
    "path": "maps/comparison_NDVI_Sentinel-2_median_2018-05-09_2018-06-25_2017-05-09_2017-06-25.tif",
-   "title": "Map (GeoTIFF): NDVI de mayo–junio de 2017 frente a 2018 en el sector suroccidental (Sentinel-2)",
+   "title": "Map (GeoTIFF): NDVI of May–June 2017 against 2018 in the south-western sector (Sentinel-2)",
    "type": "GeoTIFF",
    "bytes": 7621024
   },
   {
    "path": "data/NDVI_MODIS_16-day_mean_2003-01-01_2026-10-31.csv",
-   "title": "Table (CSV): NDVI de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
+   "title": "Table (CSV): NDVI of the affected area and the control every 16 days, 2003–2026 (MODIS)",
    "type": "CSV",
-   "bytes": 84944
+   "bytes": 85172
   },
   {
    "path": "files/NDVI_MODIS_16-day_mean_2003-01-01_2026-10-31.png",
-   "title": "Chart (PNG): NDVI de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
+   "title": "Chart (PNG): NDVI of the affected area and the control every 16 days, 2003–2026 (MODIS)",
    "type": "PNG",
-   "bytes": 181886
+   "bytes": 188701
   },
   {
    "path": "data/comparison_NDVI_MODIS_2003-01-01_2016-12-31_2017-01-01_2017-12-31.csv",
-   "title": "Table (CSV): Curva estacional del NDVI, 2003–2016 frente a 2017",
+   "title": "Table (CSV): Seasonal curve of the NDVI, 2003–2016 against 2017",
    "type": "CSV",
-   "bytes": 7777
+   "bytes": 7787
   },
   {
    "path": "files/comparison_NDVI_MODIS_2003-01-01_2016-12-31_2017-01-01_2017-12-31.png",
-   "title": "Chart (PNG): Curva estacional del NDVI, 2003–2016 frente a 2017",
+   "title": "Chart (PNG): Seasonal curve of the NDVI, 2003–2016 against 2017",
    "type": "PNG",
-   "bytes": 122831
+   "bytes": 128033
   },
   {
    "path": "data/LAI_MODIS_16-day_mean_2003-01-01_2026-10-31.csv",
-   "title": "Table (CSV): Índice de área foliar de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
+   "title": "Table (CSV): Leaf area index of the affected area and the control every 16 days, 2003–2026 (MODIS)",
    "type": "CSV",
-   "bytes": 85737
+   "bytes": 86207
   },
   {
    "path": "files/LAI_MODIS_16-day_mean_2003-01-01_2026-10-31.png",
-   "title": "Chart (PNG): Índice de área foliar de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
+   "title": "Chart (PNG): Leaf area index of the affected area and the control every 16 days, 2003–2026 (MODIS)",
    "type": "PNG",
-   "bytes": 207660
+   "bytes": 208338
   },
   {
    "path": "data/NDWI_MODIS_16-day_mean_2010-01-01_2023-02-15.csv",
-   "title": "Table (CSV): NDWI de la zona afectada y del control de abril a octubre, 2010–2023 (MODIS)",
+   "title": "Table (CSV): NDWI of the affected area and the control from April to October, 2010–2023 (MODIS)",
    "type": "CSV",
-   "bytes": 30819
+   "bytes": 30839
   },
   {
    "path": "files/NDWI_MODIS_16-day_mean_2010-01-01_2023-02-15.png",
-   "title": "Chart (PNG): NDWI de la zona afectada y del control de abril a octubre, 2010–2023 (MODIS)",
+   "title": "Chart (PNG): NDWI of the affected area and the control from April to October, 2010–2023 (MODIS)",
    "type": "PNG",
-   "bytes": 137708
+   "bytes": 137623
   },
   {
    "path": "data/trend_NDVI_MODIS_annual_2018-01-01_2026-10-31.csv",
-   "title": "Table (CSV): Tendencia del NDVI de primavera después de la helada, 2018–2026",
+   "title": "Table (CSV): Trend of the spring NDVI after the frost, 2018–2026",
    "type": "CSV",
-   "bytes": 522
+   "bytes": 520
   },
   {
    "path": "files/trend_NDVI_MODIS_annual_2018-01-01_2026-10-31.png",
-   "title": "Chart (PNG): Tendencia del NDVI de primavera después de la helada, 2018–2026",
+   "title": "Chart (PNG): Trend of the spring NDVI after the frost, 2018–2026",
    "type": "PNG",
-   "bytes": 39454
+   "bytes": 40384
   },
   {
-   "path": "files/mapa_z_ndvi_primavera_2017.png",
-   "title": "Mapa de la anomalía z del NDVI de la primavera de 2017 con la zona afectada, el control y las parcelas del OAPN (PNG)",
+   "path": "files/mapa_z_ndvi_primavera_2017_en.png",
+   "title": "Map of the z anomaly of the spring 2017 NDVI with the affected area, the control and the OAPN plots (PNG)",
    "type": "PNG",
-   "bytes": 207458
+   "bytes": 208236
   },
   {
-   "path": "files/metricas_NDVI_MODIS.png",
-   "title": "Métricas de recuperación del NDVI de Marcos et al. (2023), zona afectada, control y diferencia (PNG)",
+   "path": "files/metricas_NDVI_MODIS_en.png",
+   "title": "Recovery metrics of the NDVI of Marcos et al. (2023), affected area, control and difference (PNG)",
    "type": "PNG",
-   "bytes": 309527
+   "bytes": 328993
   },
   {
    "path": "files/zonas.geojson",
-   "title": "Zonas afectada y de control del análisis (GeoJSON)",
+   "title": "Affected and control areas of the analysis (GeoJSON)",
    "type": "GEOJSON",
    "bytes": 40497
   }
  ],
  "software": {
-  "monitoreo": "0.3.90"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

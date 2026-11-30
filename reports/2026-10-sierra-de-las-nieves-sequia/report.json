@@ -1,9 +1,10 @@
 {
  "schema": 1,
  "id": "2026-10-sierra-de-las-nieves-sequia",
+ "lang": "en",
  "title": "How much greenness did the park lose in the drought of 2023?",
  "question": null,
- "summary": "Somewhat less greenness in May (−0.05) and October (−0.06) than in 2018-2021; in summer the mean loss is small (−0.015) and lies in the southern half.",
+ "summary": "Main results. In the drought of 2023 the park lost little greenness compared with 2018-2021 (NDVI of Sentinel-2). The mean NDVI of the park was lower mostly in May (−0.05) and in October (−0.06); in August, with the vegetation at its annual minimum, there was hardly any difference.\n\nIn summer (June to September) the mean of the park falls by 0.015, and only 111 ha (0.5 % of the park) lose more than 0.1, mostly in the southern half. It is a moderate and widespread effect rather than an intense loss in particular areas.\n\nCaveats: a single year is compared with a reference of four years, so part of the difference may be due to the usual variation between years. The NDVI measures greenness: it does not show whether the plants died or only dried temporarily, which would need later images or field data.",
  "answer": "Compared with 2018-2021, the mean NDVI of 2023 was lower mostly in May (−0.05) and in October (−0.06). In August, with the vegetation at its annual minimum, there was hardly any difference.\n\nThe summer map locates the decrease: the mean of the park falls by 0.015, and 111 ha (0.5 %) lose more than 0.1, mostly in the southern half. It is a moderate and widespread effect, rather than an intense loss in particular areas.",
  "method": "Data: NDVI of Sentinel-2, 2023 against 2018-2021. MCP tools: compare_series and download_comparison; 5.5 minutes of computation in Google Earth Engine.\n\nMean of the park of the mean NDVI of each month in each period; the map is the difference of the median NDVI from June to September between 2023 and 2018-2021, with 20 m pixels. Per-pixel filters of MonitorEO: clouds and shadows (Cloud Score+), water and snow.",
  "sections": [
@@ -63,7 +64,7 @@
   "Network of National Parks"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -318,7 +319,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.88"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

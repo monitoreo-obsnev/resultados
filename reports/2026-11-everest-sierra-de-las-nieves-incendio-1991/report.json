@@ -1,41 +1,42 @@
 {
  "schema": 1,
  "id": "2026-11-everest-sierra-de-las-nieves-incendio-1991",
- "title": "¿Qué severidad tuvo el incendio de 1991 en la Sierra de las Nieves y cuánto se ha recuperado la vegetación en 35 años?",
+ "lang": "en",
+ "title": "How severe was the 1991 fire in the Sierra de las Nieves, and how much has the vegetation recovered in 35 years?",
  "question": null,
- "summary": "El incendio de agosto de 1991 quemó 7.458 ha dentro del perímetro oficial de REDIAM según el dNBR de Landsat 5, el 65,6 % con severidad moderada-alta o alta. El NDVI de la cicatriz volvió a su valor previo a los 11 años (2002), pero respecto a la zona de control solo ha recuperado el 82 % de la pérdida y desde 2004 se mantiene por debajo de la referencia.",
- "answer": "El incendio de Río Verde empezó el 7 de agosto de 1991 y recorrió 8.156,7 ha según REDIAM, 7.901,9 de ellas dentro del actual Parque Nacional (el 34 % de su superficie). Dentro del perímetro oficial, el dNBR de Landsat 5 TM (Key y Benson, 2006) da 7.458 ha quemadas (dNBR ≥ 0,1): 726 ha de severidad baja, 1.838 moderada-baja, 3.379 moderada-alta y 1.516 alta, con 254 ha sin quemar y 444 ha (5,4 %) sin dato por sombras y nubes. El 65,6 % de lo quemado tuvo severidad moderada-alta o alta, coherente con la «severidad muy alta» de Martínez-Murillo et al. (2015). Un año después, el RdNBR (Miller y Thode, 2007) da 1.122 ha de severidad baja, 5.009 moderada y 1.709 alta.\n\nAntes del incendio la zona afectada y el control tenían el mismo ritmo estacional (máximo del NDVI en diciembre y mínimo en agosto) y una variabilidad baja (NDVI desestacionalizado 0,515 ± 0,015). En 1992–1996, frente a 1985–1991, el NDVI medio mensual bajó 0,145 en la zona afectada y solo 0,009 en el control; el LSWI bajó 0,139 (control +0,012) y la LST subió 1,9 °C (control −0,6 °C). Las anomalías del primer año (z = −10,8 en NDVI y −12,0 en LSWI, frente a −1,5 y −0,2 en el control) muestran que la caída es del incendio y no del clima. En 2016–2026 la zona afectada está por encima de su referencia (NDVI +0,098), pero el control ha subido más (+0,136): después del incendio el NDVI sube +0,0076 por año en la zona afectada y +0,0052 en el control (Mann-Kendall y Sen, 1992–2026, p < 0,001), un reverdecimiento regional en el que también puede influir el cambio de Landsat 5 a Landsat 8 y 9.\n\nCon las métricas de Marcos et al. (2023) sobre la diferencia afectada − control, que quita ese reverdecimiento y el cambio de sensor, el NDVI cae 0,184 (−35,2 MAD), se estabiliza en 2004 (RET 13,2 años) y recupera el 82 % de la pérdida; el EVI cae 0,117 (−53,1 MAD) y recupera el 85 % (RET 24,2 años); el LSWI cae 0,215 (−43,2 MAD) y recupera el 87 % (RET 5,3 años); la LST sube 10,1 °C (42,0 MAD) y recupera el 92 % (RET 12,8 años). Solo el albedo vuelve al intervalo previo respecto al control (a los 20 años). Las variables de verdor y de agua del dosel son las más sensibles; el agua se estabiliza antes y el EVI, más ligado a la estructura del dosel, es la más lenta. En la tendencia por píxel del NDVI, el 97 % de la zona afectada subía de forma significativa en 1992–2011, pero en 2013–2026 solo sube el 17,2 % y baja el 3,4 % (230 ha): la cicatriz está casi estabilizada. El funcionamiento recuperó la mayor parte de la pérdida en 5–13 años, pero 35 años después no iguala el contraste previo con el control: un cambio de estado moderado, coherente con el paso de pinar a matorral en parte de la cicatriz.\n\nEl caso está validado: la fecha (el NDVI de la zona afectada pasa de 0,42 en julio a 0,16 en agosto de 1991, mientras el control no cae), el lugar (el perímetro de satélite coincide con el oficial con un IoU de 0,86 en la cuenca del río Verde) y la superficie (8.386 ha del perímetro del dNBR frente a 8.156,7 ha de REDIAM, +2,8 %) concuerdan con las fuentes, y el European Forest Disturbance Atlas confirma de forma independiente 1.821 ha de bosque perturbado por el fuego dentro de la cicatriz, con una severidad que se correlaciona con el dNBR de MonitorEO.",
- "method": "Datos: Landsat 5 TM (LANDSAT/LT05/C02/T1_L2) para la severidad; Landsat 5, 7 (hasta 2003-05-31), 8 y 9 (USGS Landsat Collection 2 Level 2, Tier 1) para las series mensuales de NDVI, EVI, LSWI, LST y albedo de 1984-03-16 a 2026-10-31 (scale 60 m); MODIS (MCD15A3H y MOD16A2GF) para el LAI y la ET de 2000–2026. Herramientas MCP de MonitorEO: burn_severity, time_series, compare_series, trend_table, area_by_class y region_stats, con los filtros por píxel de MonitorEO (nubes y sombras, agua y nieve). No hay datos de Landsat entre 2012-05-05 y 2013-03-18.\n\nSeveridad: dNBR = NBR antes − NBR después (mediana de las imágenes de cada periodo), antes 1991-05-07/1991-08-06 y después 1991-08-20/1991-10-31, con las clases del USGS (Key y Benson, 2006). RdNBR (Miller y Thode, 2007) un año después y en la misma estación: 1991-06-01/08-06 frente a 1992-06-01/08-31. Antes del incendio hay 163 escenas de Landsat 5 (1985-01/1991-07), con dato en 67 de 79 meses; en los 3 años previos, 22 de 36 meses válidos.\n\nZonas: la zona afectada es el perímetro oficial de REDIAM de 1991 (capa Area_afectada_historico, fecha_inic 19910807) recortado al PN (WDPA 555700945), sin lo perturbado después (EFDA desde 1994, pérdida de Hansen 2001–2025, EFFIS 2026 y reincendios de REDIAM: el 3,2 % del perímetro, excluido de todo el periodo). El control es un anillo de 300–3.300 m alrededor de ella recortado al PN, sin ningún incendio de REDIAM (1975–2021) ni de EFFIS (2017–2026), ni píxeles perturbados del EFDA (1985–2023) o de Hansen (2001–2025). Las dos zonas se emparejan con where: altitud (Copernicus DEM GLO-30) entre 476 y 1.276 m y CORINE 1990 solo con árboles y matorral. Quedan 7.144 ha afectadas y 958,5 ha de control, con altitud media de 853 y 884 m, orientación mediana de 157° y 155° y pendiente media de 27,9° y 28,1°.\n\nMétricas: antes de calcularlas se quitaron los meses con menos del 50 % de píxeles válidos (142 de 512 en la zona afectada y 132 en el control). S95, DIT, RRT y RET de Marcos et al. (2023) de la zona afectada, del control y de la diferencia afectada − control; anomalías z por mes respecto a 1984–1991; Mann-Kendall y Sen de las medias anuales antes (1985–1991) y después (1992–2026) del incendio; tendencia por píxel del NDVI en dos tramos (1992–2011 y 2013–2026). 2023, año de sequía, se trató en una prueba de sensibilidad sin él.\n\nAvisos de MonitorEO: Landsat 5 empieza el 1984-03-16 (el periodo de la comprobación de imágenes empezaba el 1984-03-01) y el LAI de MODIS el 2002-07-04 (el periodo pedido empezaba el 2000-03-01, así que sus dos primeros años no tienen datos). La tendencia por píxel de 1992–2026 completa superó la memoria de Earth Engine y se calculó en dos tramos. Las intersecciones, los perímetros, las exclusiones y las métricas de recuperación se calcularon fuera de MonitorEO (GeoPandas, GDAL y los guiones del proyecto EVEREST).",
+ "summary": "Main results. The Río Verde fire (7 August 1991) burned 8,156.7 ha according to the official mapping of REDIAM (the environmental information network of Andalusia), 7,901.9 ha of them inside the present National Park (34 % of its area). Inside the official perimeter, the Landsat 5 dNBR gives 7,458 ha burned, 65.6 % of them with moderate-high or high severity. The NDVI (greenness) of the burned area fell from 0.42 in July to 0.16 in August 1991, returned to its pre-fire value after 11 years (2002) and in 2016–2026 is 0.098 above it. But the control area, unburned and at the same elevation, has greened more (+0.136): against it, the scar has only recovered 82 % of the NDVI loss and since 2004 it has stayed stable below the reference. The vegetation water (LSWI) recovers 87 % and is the first to stabilise (5.3 years); the land surface temperature (LST), 92 %; and the EVI, more linked to canopy structure, 85 %, and is the slowest (24.2 years). Only the albedo returns to its pre-fire range relative to the control (after 20 years). In 2013–2026 only 17.2 % of the scar is still greening and 3.4 % (230 ha) is losing greenness: it has almost stabilised in a state somewhat different from the previous one, consistent with the shift from pine forest to scrub in part of it. The case is validated: date, place and area agree with REDIAM, and the European Forest Disturbance Atlas confirms 1,821 ha of forest disturbed by fire. Caveats: only Landsat covers 1991 and the pre-fire reference is 7 years long; shadows leave 5.4 % of the perimeter without severity data; without the polygons of the later replanting and firebreaks, natural recovery cannot be separated from that due to those works; and the recovery measured is spectral, not that of forest structure or species.",
+ "answer": "The Río Verde fire started on 7 August 1991 and burned 8,156.7 ha according to REDIAM, 7,901.9 of them inside the present National Park (34 % of its area). Inside the official perimeter, the Landsat 5 TM dNBR (Key and Benson, 2006) gives 7,458 ha burned (dNBR ≥ 0.1): 726 ha of low severity, 1,838 moderate-low, 3,379 moderate-high and 1,516 high, with 254 ha unburned and 444 ha (5.4 %) without data because of shadows and clouds. 65.6 % of the burned area had moderate-high or high severity, consistent with the «very high severity» of Martínez-Murillo et al. (2015). One year later, the RdNBR (Miller and Thode, 2007) gives 1,122 ha of low severity, 5,009 moderate and 1,709 high.\n\nBefore the fire the affected area and the control had the same seasonal rhythm (NDVI maximum in December and minimum in August) and a low variability (deseasonalised NDVI 0.515 ± 0.015). In 1992–1996, against 1985–1991, the mean monthly NDVI fell 0.145 in the affected area and only 0.009 in the control; the LSWI fell 0.139 (control +0.012) and the LST rose 1.9 °C (control −0.6 °C). The anomalies of the first year (z = −10.8 in NDVI and −12.0 in LSWI, against −1.5 and −0.2 in the control) show that the drop is due to the fire and not to the climate. In 2016–2026 the affected area is above its reference (NDVI +0.098), but the control has risen more (+0.136): after the fire the NDVI rises +0.0076 per year in the affected area and +0.0052 in the control (Mann-Kendall and Sen, 1992–2026, p < 0.001), a regional greening which may also be influenced by the change from Landsat 5 to Landsat 8 and 9.\n\nWith the metrics of Marcos et al. (2023) on the affected − control difference, which removes that greening and the change of sensor, the NDVI drops 0.184 (−35.2 MAD), stabilises in 2004 (RET 13.2 years) and recovers 82 % of the loss; the EVI drops 0.117 (−53.1 MAD) and recovers 85 % (RET 24.2 years); the LSWI drops 0.215 (−43.2 MAD) and recovers 87 % (RET 5.3 years); the LST rises 10.1 °C (42.0 MAD) and recovers 92 % (RET 12.8 years). Only the albedo returns to the pre-fire range relative to the control (after 20 years). The greenness and canopy-water variables are the most sensitive; water stabilises first and the EVI, more linked to canopy structure, is the slowest. In the per-pixel NDVI trend, 97 % of the affected area was rising significantly in 1992–2011, but in 2013–2026 only 17.2 % rises and 3.4 % (230 ha) falls: the scar has almost stabilised. Functioning recovered most of the loss in 5–13 years, but 35 years later it does not match the pre-fire contrast with the control: a moderate change of state, consistent with the shift from pine forest to scrub in part of the scar.\n\nThe case is validated: the date (the NDVI of the affected area goes from 0.42 in July to 0.16 in August 1991, while the control does not drop), the place (the satellite perimeter matches the official one with an IoU of 0.86 in the Verde river basin) and the area (8,386 ha of the dNBR perimeter against 8,156.7 ha of REDIAM, +2.8 %) agree with the sources, and the European Forest Disturbance Atlas independently confirms 1,821 ha of forest disturbed by fire inside the scar, with a severity that correlates with the dNBR of MonitorEO.",
+ "method": "Data: Landsat 5 TM (LANDSAT/LT05/C02/T1_L2) for the severity; Landsat 5, 7 (until 2003-05-31), 8 and 9 (USGS Landsat Collection 2 Level 2, Tier 1) for the monthly series of NDVI, EVI, LSWI, LST and albedo from 1984-03-16 to 2026-10-31 (scale 60 m); MODIS (MCD15A3H and MOD16A2GF) for the LAI and the ET of 2000–2026. MCP tools of MonitorEO: burn_severity, time_series, compare_series, trend_table, area_by_class and region_stats, with the MonitorEO pixel filters (clouds and shadows, water and snow). There are no Landsat data between 2012-05-05 and 2013-03-18.\n\nSeverity: dNBR = NBR before − NBR after (median of the images of each period), before 1991-05-07/1991-08-06 and after 1991-08-20/1991-10-31, with the USGS classes (Key and Benson, 2006). RdNBR (Miller and Thode, 2007) one year later and in the same season: 1991-06-01/08-06 against 1992-06-01/08-31. Before the fire there are 163 Landsat 5 scenes (1985-01/1991-07), with data in 67 of 79 months; in the 3 previous years, 22 of 36 valid months.\n\nAreas: the affected area is the official REDIAM perimeter of 1991 (layer Area_afectada_historico, fecha_inic 19910807) clipped to the NP (WDPA 555700945), without what was disturbed later (EFDA since 1994, Hansen loss 2001–2025, EFFIS 2026 and REDIAM reburns: 3.2 % of the perimeter, excluded from the whole period). The control is a ring of 300–3,300 m around it clipped to the NP, without any fire of REDIAM (1975–2021) or EFFIS (2017–2026), nor disturbed pixels of the EFDA (1985–2023) or Hansen (2001–2025). The two areas are matched with where: elevation (Copernicus DEM GLO-30) between 476 and 1,276 m and CORINE 1990 with only trees and scrub. This leaves 7,144 ha affected and 958.5 ha of control, with a mean elevation of 853 and 884 m, a median aspect of 157° and 155° and a mean slope of 27.9° and 28.1°.\n\nMetrics: before computing them, the months with less than 50 % of valid pixels were removed (142 of 512 in the affected area and 132 in the control). S95, DIT, RRT and RET of Marcos et al. (2023) of the affected area, of the control and of the affected − control difference; monthly z anomalies relative to 1984–1991; Mann-Kendall and Sen of the annual means before (1985–1991) and after (1992–2026) the fire; per-pixel NDVI trend in two stretches (1992–2011 and 2013–2026). 2023, a drought year, was handled in a sensitivity test without it.\n\nWarnings of MonitorEO: Landsat 5 starts on 1984-03-16 (the period of the image check started on 1984-03-01) and the MODIS LAI on 2002-07-04 (the period requested started on 2000-03-01, so its first two years have no data). The per-pixel trend of the whole of 1992–2026 exceeded the memory of Earth Engine and was computed in two stretches. The intersections, perimeters, exclusions and recovery metrics were computed outside MonitorEO (GeoPandas, GDAL and the scripts of the EVEREST project).",
  "sections": [
   {
-   "title": "El incendio",
-   "text": "El incendio de Río Verde se declaró el 7 de agosto de 1991 (REDIAM; el 8 según Martínez-Murillo et al., 2015) en Benahavís y se agravó con un segundo foco al estrellarse un helicóptero de extinción (Catalina Mimendi, 2019). Recorrió el flanco sur de la Sierra de las Nieves, la cuenca del río Verde (Tolox, Istán y Benahavís), entre 250 y 1.500 m de altitud, y quemó pinares y matorral. REDIAM lo delimitó con Landsat 5 TM en 8.156,7 ha; Catalina Mimendi (2019) da unas 9.000 ha. Es la mayor perturbación registrada en el parque desde 1975 y ocurrió antes de la declaración del Parque Nacional (2021): del antiguo Parque Natural solo afectó a 2.667 ha. Dentro de la cicatriz casi no ha habido reincendios (≈2 ha)."
+   "title": "The fire",
+   "text": "The Río Verde fire broke out on 7 August 1991 (REDIAM; on the 8th according to Martínez-Murillo et al., 2015) in Benahavís and grew with a second ignition point when a firefighting helicopter crashed (Catalina Mimendi, 2019). It swept the southern flank of the Sierra de las Nieves, the basin of the Verde river (Tolox, Istán and Benahavís), between 250 and 1,500 m of elevation, and burned pine forests and scrub. REDIAM delineated it with Landsat 5 TM at 8,156.7 ha; Catalina Mimendi (2019) gives about 9,000 ha. It is the largest disturbance recorded in the park since 1975 and happened before the declaration of the National Park (2021): of the former Natural Park it affected only 2,667 ha. Inside the scar there have been almost no reburns (≈2 ha)."
   },
   {
-   "title": "Validación",
-   "text": "Fecha: el NDVI de la zona afectada pasa de 0,42 (julio de 1991) a 0,16 (agosto de 1991); el punto de inflexión del NDVI está en diciembre de 1991 y el de la diferencia con el control en noviembre, dentro de ±3 meses de la fecha oficial, y el control no cae (z mínimo −1,5 en NDVI y −0,2 en LSWI el primer año).\n\nSuperficie: el perímetro de satélite del dNBR mide 8.386,3 ha, un 2,8 % más que el oficial de REDIAM (8.156,7 ha), y comparten 7.654 ha (IoU 0,86): 502 ha de REDIAM no se detectan (islas sin quemar o sin dato) y 732 ha de satélite quedan fuera (bordes de baja severidad y cambios fenológicos de fin de verano). Dentro del PN, 8.100,6 frente a 7.901,9 ha (+2,5 %). Con el RdNBR, 8.560 ha (+4,9 %; IoU 0,90).\n\nContraste independiente: el European Forest Disturbance Atlas v2.1.1 (Viana-Soto y Senf, 2025) da 1.821 ha de bosque perturbado en 1992 dentro de la cicatriz (de 3.868 ha de máscara forestal), el 98,3 % con agente fuego. En esos píxeles el dNBR de MonitorEO tiene mediana 0,634 y el 87,9 % cae en las clases moderada-alta o alta, frente a 0,480 en el resto de la cicatriz; la severidad del EFDA y el dNBR se correlacionan (Spearman ρ = −0,52, n = 19.512; el EFDA da la severidad como un cambio negativo). MCD64A1 y FireCCI51 no cubren 1991."
+   "title": "Validation",
+   "text": "Date: the NDVI of the affected area goes from 0.42 (July 1991) to 0.16 (August 1991); the inflection point of the NDVI is in December 1991 and that of the difference with the control in November, within ±3 months of the official date, and the control does not drop (minimum z of −1.5 in NDVI and −0.2 in LSWI in the first year).\n\nArea: the satellite perimeter of the dNBR measures 8,386.3 ha, 2.8 % more than the official REDIAM one (8,156.7 ha), and they share 7,654 ha (IoU 0.86): 502 ha of REDIAM are not detected (unburned islands or no data) and 732 ha of the satellite perimeter fall outside (low-severity edges and late-summer phenological changes). Inside the NP, 8,100.6 against 7,901.9 ha (+2.5 %). With the RdNBR, 8,560 ha (+4.9 %; IoU 0.90).\n\nIndependent cross-check: the European Forest Disturbance Atlas v2.1.1 (Viana-Soto and Senf, 2025) gives 1,821 ha of forest disturbed in 1992 inside the scar (out of 3,868 ha of forest mask), 98.3 % with fire as the agent. In those pixels the dNBR of MonitorEO has a median of 0.634 and 87.9 % falls in the moderate-high or high classes, against 0.480 in the rest of the scar; the severity of the EFDA and the dNBR correlate (Spearman ρ = −0.52, n = 19,512; the EFDA gives severity as a negative change). MCD64A1 and FireCCI51 do not cover 1991."
   },
   {
-   "title": "Qué dice la literatura",
-   "text": "Martínez-Murillo et al. (2016) encontraron que a los 22 años la mitad del área quemada había recuperado la cubierta previa y un tercio tenía una cubierta más desarrollada. Es coherente con un NDVI absoluto que supera el previo desde 2002; el resumen de los mismos autores (2015) decía que el NDVI de 2013 seguía por debajo del previo, lo que aquí solo se ve respecto al control (la diferencia sigue 0,04–0,05 por debajo de la referencia).\n\nAbdul Malak y Pausas (2006) vieron que los primeros 7 años tras un incendio el NDVI depende sobre todo del tiempo desde el fuego y después de la precipitación: aquí la diferencia con el control sube deprisa hasta 1996–1998 y después oscila con el clima hasta estabilizarse en 2004. La trayectoria es la «continua estabilizada» de Viana-Soto et al. (2020), y el 66 % de severidad moderada-alta o alta ayuda a explicar la caída de 0,21 del NDVI y los 11 años hasta la referencia absoluta (Viana-Soto et al., 2017).\n\nLa subida de la LST y del albedo tras el fuego, más intensa y persistente en bosques que en matorral (Vlassova et al., 2014; Veraverbeke et al., 2012), es coherente con la persistencia del exceso de LST y del albedo relativo durante una o dos décadas. Martín-Ortiz et al. (2026) mostraron que el NDVI solo sobreestima la resiliencia y que la elección del control y de la referencia condiciona las métricas: aquí el control cambia la conclusión (RRT absoluto de 11 años, sin RRT respecto al control).\n\nReferencias: Martínez-Murillo, J. F. et al. (2016), Pirineos 171, e024, https://doi.org/10.3989/pirineos.2016.171008. Martínez-Murillo, J. F. et al. (2015), EGU2015-1442. Abdul Malak, D. y Pausas, J. G. (2006), Int. J. Wildland Fire 15, 407–413, https://doi.org/10.1071/wf05052. Viana-Soto, A. et al. (2020), Remote Sensing 12, 1499, https://doi.org/10.3390/rs12091499. Viana-Soto, A. et al. (2017), Environments 4, 90, https://doi.org/10.3390/environments4040090. Vlassova, L. et al. (2014), Remote Sensing 6, 6136–6162, https://doi.org/10.3390/rs6076136. Veraverbeke, S. et al. (2012), Int. J. Wildland Fire 21, 243–256, https://doi.org/10.1071/wf10075. Martín-Ortiz, P. et al. (2026), Remote Sensing 18, 1352, https://doi.org/10.3390/rs18091352. Marcos, B. et al. (2023), Remote Sensing of Environment 286, 113441, https://doi.org/10.1016/j.rse.2022.113441. Viana-Soto, A. y Senf, C. (2025), Earth Syst. Sci. Data 17, 2373, https://doi.org/10.5194/essd-17-2373-2025."
+   "title": "What the literature says",
+   "text": "Martínez-Murillo et al. (2016) found that after 22 years half of the burned area had recovered its previous cover and a third had a more developed cover. This is consistent with an absolute NDVI above the pre-fire value since 2002; the abstract by the same authors (2015) said that the NDVI of 2013 was still below the pre-fire value, which here is seen only relative to the control (the difference is still 0.04–0.05 below the reference).\n\nAbdul Malak and Pausas (2006) saw that in the first 7 years after a fire the NDVI depends mainly on the time since the fire and afterwards on precipitation: here the difference with the control rises quickly until 1996–1998 and then oscillates with the climate until it stabilises in 2004. The trajectory is the «continuous stabilised» one of Viana-Soto et al. (2020), and the 66 % of moderate-high or high severity helps explain the NDVI drop of 0.21 and the 11 years to the absolute reference (Viana-Soto et al., 2017).\n\nThe rise of LST and albedo after fire, stronger and more persistent in forests than in scrub (Vlassova et al., 2014; Veraverbeke et al., 2012), is consistent with the persistence of the LST excess and the relative albedo for one or two decades. Martín-Ortiz et al. (2026) showed that the NDVI alone overestimates resilience and that the choice of the control and the reference conditions the metrics: here the control changes the conclusion (absolute RRT of 11 years, no RRT relative to the control).\n\nReferences: Martínez-Murillo, J. F. et al. (2016), Pirineos 171, e024, https://doi.org/10.3989/pirineos.2016.171008. Martínez-Murillo, J. F. et al. (2015), EGU2015-1442. Abdul Malak, D. and Pausas, J. G. (2006), Int. J. Wildland Fire 15, 407–413, https://doi.org/10.1071/wf05052. Viana-Soto, A. et al. (2020), Remote Sensing 12, 1499, https://doi.org/10.3390/rs12091499. Viana-Soto, A. et al. (2017), Environments 4, 90, https://doi.org/10.3390/environments4040090. Vlassova, L. et al. (2014), Remote Sensing 6, 6136–6162, https://doi.org/10.3390/rs6076136. Veraverbeke, S. et al. (2012), Int. J. Wildland Fire 21, 243–256, https://doi.org/10.1071/wf10075. Martín-Ortiz, P. et al. (2026), Remote Sensing 18, 1352, https://doi.org/10.3390/rs18091352. Marcos, B. et al. (2023), Remote Sensing of Environment 286, 113441, https://doi.org/10.1016/j.rse.2022.113441. Viana-Soto, A. and Senf, C. (2025), Earth Syst. Sci. Data 17, 2373, https://doi.org/10.5194/essd-17-2373-2025."
   },
   {
-   "title": "Artículos relacionados con el método",
-   "text": "- Fernández-García et al. (2018, https://doi.org/10.1016/j.rse.2017.12.029) comparan 13 índices de Landsat 8, entre ellos el dNBR, con parcelas de campo (CBI) en cuatro grandes incendios de pinares ibéricos: los índices reflejan mejor la severidad en la vegetación que en el suelo y funcionan mejor en la región mediterránea que en la oceánica, lo que respalda el dNBR para el pinar mediterráneo de río Verde.\n- Cansler y McKenzie (2012, https://doi.org/10.3390/rs4020456): con 251 parcelas CBI en cuatro incendios, el RdNBR clasifica algo mejor y el dNBR explica algo más, sin diferencias fuertes; el RdNBR es más adecuado para comparar regiones, por eso aquí se dan los dos.\n- Díaz-Delgado et al. (2002, https://doi.org/10.1890/0012-9658(2002)083[2293:SEODRI]2.0.CO;2) siguen con el NDVI de Landsat (1975–1993) la recuperación de pinares y encinares de Cataluña tras incendios: la base de las series largas de NDVI de Landsat para medir la resiliencia al fuego en el Mediterráneo.\n- Fernández-Manso et al. (2016, https://doi.org/10.1016/j.rse.2016.06.015) refieren la vegetación de un pinar de Pinus pinaster quemado en 1998 a parcelas de control sin quemar durante 13 años de Landsat 5 y 7, y estiman 7, 13 y 20 años de recuperación para severidad baja, moderada y alta: respalda medir la recuperación frente a un control y esperar décadas donde la severidad fue alta.\n- Yang et al. (2017, https://doi.org/10.1016/j.rse.2017.07.022) estiman el efecto del fuego en el NDVI comparando cada píxel quemado con los píxeles sin quemar de su entorno, el mismo principio que el anillo de control de este caso.\n- Yi et al. (2013, https://doi.org/10.3390/rs5126938) aplican Mann-Kendall por píxel a un índice de rebrote del NDVI de 1984–2006 tras un gran incendio de 1987 y lo encuentran robusto para detectar tendencias en series largas, como la tendencia por píxel del NDVI de 1992–2026."
+   "title": "Articles related to the method",
+   "text": "- Fernández-García et al. (2018, https://doi.org/10.1016/j.rse.2017.12.029) compare 13 Landsat 8 indices, among them the dNBR, with field plots (CBI) in four large fires of Iberian pine forests: the indices reflect severity better in the vegetation than in the soil and work better in the Mediterranean region than in the oceanic one, which supports the dNBR for the Mediterranean pine forest of the Verde river.\n- Cansler and McKenzie (2012, https://doi.org/10.3390/rs4020456): with 251 CBI plots in four fires, the RdNBR classifies slightly better and the dNBR explains slightly more, with no strong differences; the RdNBR is more suitable for comparing regions, which is why both are given here.\n- Díaz-Delgado et al. (2002, https://doi.org/10.1890/0012-9658(2002)083[2293:SEODRI]2.0.CO;2) follow with the Landsat NDVI (1975–1993) the recovery of pine and holm oak forests of Catalonia after fires: the basis of long Landsat NDVI series for measuring resilience to fire in the Mediterranean.\n- Fernández-Manso et al. (2016, https://doi.org/10.1016/j.rse.2016.06.015) compare the vegetation of a Pinus pinaster forest burned in 1998 with unburned control plots over 13 years of Landsat 5 and 7, and estimate 7, 13 and 20 years of recovery for low, moderate and high severity: this supports measuring recovery against a control and expecting decades where severity was high.\n- Yang et al. (2017, https://doi.org/10.1016/j.rse.2017.07.022) estimate the effect of fire on the NDVI by comparing each burned pixel with the unburned pixels around it, the same principle as the control ring of this case.\n- Yi et al. (2013, https://doi.org/10.3390/rs5126938) apply a per-pixel Mann-Kendall test to an NDVI regrowth index of 1984–2006 after a large fire of 1987 and find it robust for detecting trends in long series, like the per-pixel NDVI trend of 1992–2026."
   },
   {
-   "title": "Limitaciones",
-   "text": "Solo Landsat ve el evento: ni MODIS ni Sentinel-2 cubren 1991, y la referencia previa tiene 7 años (1985–1991), menos de los 8 recomendados para una tendencia previa. El relieve es muy abrupto: las sombras dejan 444 ha (5,4 %) del perímetro sin dato de severidad. Las clases del RdNBR se calibraron en Sierra Nevada de California y son orientativas en el matorral mediterráneo.\n\nLa recuperación pudo estar dirigida por repoblaciones y cortafuegos posteriores (Catalina Mimendi, 2019): sin sus polígonos no se separa la recuperación natural de la gestión. Las zonas perturbadas después se excluyen de todo el periodo porque MonitorEO no permite enmascarar por año, y el control queda dentro del PN (958,5 ha tras el emparejamiento), porque el EFDA y Hansen solo se recortaron al PN.\n\nParte de la subida del NDVI de las dos zonas puede deberse al cambio de Landsat 5 a Landsat 8 y 9 y al abandono del uso del monte; la diferencia afectada − control lo elimina. El pico de 2011–2013 de la diferencia de LST es un artefacto de la interpolación en el hueco de Landsat. La sequía de 2022–2023 no cambia los tiempos de recuperación y cambia el % recuperado como mucho 2 puntos (salvo el albedo). Los píxeles de 500 m de MODIS mezclan bordes. La recuperación medida es espectral (verdor, agua, temperatura), no la estructura del bosque ni las especies.\n\nPendiente: series por clase de severidad, polígonos de repoblaciones y cortafuegos, un control fuera del PN sobre peridotitas, revisar las 230 ha con descenso del NDVI en 2013–2026 y comparar con los mapas de cubierta de 1991 y 2013 de Martínez-Murillo et al. y con las ortofotos."
+   "title": "Limitations",
+   "text": "Only Landsat sees the event: neither MODIS nor Sentinel-2 covers 1991, and the pre-fire reference is 7 years long (1985–1991), shorter than the 8 years usually needed to estimate a pre-event trend. The terrain is very rugged: shadows leave 444 ha (5.4 %) of the perimeter without severity data. The RdNBR classes were calibrated in the Sierra Nevada of California and are only indicative in Mediterranean scrub.\n\nRecovery may have been driven by later replanting and firebreaks (Catalina Mimendi, 2019): without their polygons, natural recovery cannot be separated from that due to those works. The areas disturbed later are excluded from the whole period because MonitorEO cannot mask by year, and the control stays inside the NP (958.5 ha after the matching), because the EFDA and Hansen were only clipped to the NP.\n\nPart of the NDVI rise of both areas may be due to the change from Landsat 5 to Landsat 8 and 9 and to the abandonment of traditional land use; the affected − control difference removes it. The 2011–2013 peak of the LST difference is an artefact of the interpolation in the Landsat gap. The 2022–2023 drought does not change the recovery times and changes the % recovered by at most 2 points (except for the albedo). The 500 m MODIS pixels mix edges. The recovery measured is spectral (greenness, water, temperature), not that of forest structure or species.\n\nPending: series per severity class, polygons of replanting and firebreaks, a control outside the NP on peridotites, a review of the 230 ha with an NDVI decrease in 2013–2026, and a comparison with the 1991 and 2013 cover maps of Martínez-Murillo et al. and with the orthophotos."
   },
   {
-   "title": "Fuentes del evento",
-   "text": "REDIAM, Junta de Andalucía. Áreas recorridas por el fuego en Andalucía (1975-actualidad), capa Area_afectada_historico (WFS REDIAM_WFS_area_recorrida_fuego, consultado el 2026-11-27).\n\nCatalina Mimendi, M. A. (2019). Creación y gestión inicial del Parque Natural de la Sierra de las Nieves. Boletín de la Academia Malagueña de Ciencias 21: 124–126. https://dialnet.unirioja.es/descarga/articulo/7235486.pdf\n\nLey 9/2021, de 1 de julio, de declaración del Parque Nacional de la Sierra de las Nieves (BOE-A-2021-10958). https://www.boe.es/eli/es/l/2021/07/01/9/con"
+   "title": "Sources of the event",
+   "text": "REDIAM, Junta de Andalucía. Áreas recorridas por el fuego en Andalucía (1975-actualidad), layer Area_afectada_historico (WFS REDIAM_WFS_area_recorrida_fuego, accessed on 2026-11-27).\n\nCatalina Mimendi, M. A. (2019). Creación y gestión inicial del Parque Natural de la Sierra de las Nieves. Boletín de la Academia Malagueña de Ciencias 21: 124–126. https://dialnet.unirioja.es/descarga/articulo/7235486.pdf\n\nLey 9/2021, de 1 de julio, de declaración del Parque Nacional de la Sierra de las Nieves (BOE-A-2021-10958). https://www.boe.es/eli/es/l/2021/07/01/9/con"
   }
  ],
  "region": {
   "name": "Sierra de las Nieves",
-  "full_name": "Parque Nacional de la Sierra de las Nieves (Málaga, España)",
-  "designation": "Parque Nacional",
+  "full_name": "Sierra de las Nieves National Park (Málaga, Spain)",
+  "designation": "National Park",
   "wdpa_id": 555700945,
   "area_km2": 229.8,
   "bounds": [
@@ -136,20 +137,20 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+ "collection": "EVEREST · disturbances in the mountain national parks (November 2026)",
  "keywords": [
-  "incendio",
-  "severidad",
+  "wildfire",
+  "burn severity",
   "dNBR",
   "RdNBR",
-  "recuperación tras el fuego",
-  "resiliencia",
+  "post-fire recovery",
+  "resilience",
   "Landsat",
   "Sierra de las Nieves",
   "Málaga"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -163,8 +164,8 @@
   {
    "id": "r1",
    "kind": "map",
-   "title": "Severidad del incendio de agosto de 1991 (dNBR de Landsat 5 y escala del USGS)",
-   "caption": "Clase de severidad de cada píxel de 30 m dentro del perímetro oficial de REDIAM según el dNBR de Landsat 5 TM (NBR del 7 de mayo al 6 de agosto de 1991 menos NBR del 20 de agosto al 31 de octubre de 1991): 7.458 ha quemadas, el 65,6 % con severidad moderada-alta o alta. Los huecos son sombras y nubes. El GeoTIFF tiene también el dNBR y el NBR antes y después.",
+   "title": "Severity of the August 1991 fire (Landsat 5 dNBR and USGS scale)",
+   "caption": "Severity class of each 30 m pixel inside the official REDIAM perimeter according to the Landsat 5 TM dNBR (NBR of 7 May to 6 August 1991 minus NBR of 20 August to 31 October 1991): 7,458 ha burned, 65.6 % with moderate-high or high severity. The gaps are shadows and clouds. The GeoTIFF also has the dNBR and the NBR before and after.",
    "tool": "burn_severity",
    "cog": "maps/burn_severity_Landsat_1991-05-07_1991-08-06_1991-08-20_1991-10-31.tif",
    "nodata": -9999,
@@ -336,7 +337,7 @@
     "tool": "burn_severity",
     "args": {
      "region": {
-      "file": "perimetros/rediam_1991_rioverde.gpkg",
+      "file": "rediam_1991_rioverde.gpkg",
       "name_field": "region"
      },
      "sensor": "Landsat",
@@ -345,7 +346,7 @@
      "other_start": "1991-08-20",
      "other_end": "1991-10-31"
     },
-    "python": "mo.burn_severity(region={\"file\": \"perimetros/rediam_1991_rioverde.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"1991-05-07\", end=\"1991-08-06\", other_start=\"1991-08-20\", other_end=\"1991-10-31\")"
+    "python": "mo.burn_severity(region={\"file\": \"rediam_1991_rioverde.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"1991-05-07\", end=\"1991-08-06\", other_start=\"1991-08-20\", other_end=\"1991-10-31\")"
    },
    "crs": "EPSG:32630",
    "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
@@ -388,8 +389,8 @@
    "id": "r2",
    "kind": "chart",
    "chart": "burn_severity",
-   "title": "Hectáreas de cada clase de severidad",
-   "caption": "Hectáreas de cada clase dentro del perímetro de REDIAM; no se dibuja el área sin quemar.",
+   "title": "Hectares of each severity class",
+   "caption": "Hectares of each class inside the REDIAM perimeter; the unburned area is not drawn.",
    "tool": "burn_severity",
    "csv": "data/burn_severity_Landsat_1991-05-07_1991-08-06_1991-08-20_1991-10-31.csv",
    "png": null,
@@ -399,7 +400,7 @@
     "tool": "burn_severity",
     "args": {
      "region": {
-      "file": "perimetros/rediam_1991_rioverde.gpkg",
+      "file": "rediam_1991_rioverde.gpkg",
       "name_field": "region"
      },
      "sensor": "Landsat",
@@ -408,7 +409,7 @@
      "other_start": "1991-08-20",
      "other_end": "1991-10-31"
     },
-    "python": "mo.burn_severity(region={\"file\": \"perimetros/rediam_1991_rioverde.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"1991-05-07\", end=\"1991-08-06\", other_start=\"1991-08-20\", other_end=\"1991-10-31\")"
+    "python": "mo.burn_severity(region={\"file\": \"rediam_1991_rioverde.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"1991-05-07\", end=\"1991-08-06\", other_start=\"1991-08-20\", other_end=\"1991-10-31\")"
    },
    "classes": [
     {
@@ -474,6 +475,10 @@
     12,
     14
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "dNBR",
@@ -487,8 +492,8 @@
    "id": "r3",
    "kind": "chart",
    "chart": "series",
-   "title": "NDVI de cada mes de 1984 a 2026 en la zona quemada y en el control",
-   "caption": "Landsat 5, 7, 8 y 9, media de los píxeles de cada zona con la misma altitud (476–1.276 m) y cubierta de 1990 (árboles y matorral). El NDVI de la zona afectada cae de 0,42 a 0,16 en agosto de 1991, supera su valor previo desde 2002 y hoy sigue por debajo del control, que ha reverdecido más. Sin datos entre mayo de 2012 y marzo de 2013.",
+   "title": "NDVI of each month from 1984 to 2026 in the burned area and in the control",
+   "caption": "Landsat 5, 7, 8 and 9, mean of the pixels of each area with the same elevation (476–1,276 m) and 1990 cover (trees and scrub). The NDVI of the affected area falls from 0.42 to 0.16 in August 1991, exceeds its pre-fire value from 2002 and is still below the control, which has greened more. No data between May 2012 and March 2013.",
    "tool": "time_series",
    "csv": "data/NDVI_Landsat_monthly_mean_1984-03-16_2026-10-31.csv",
    "png": "files/NDVI_Landsat_monthly_mean_1984-03-16_2026-10-31.png",
@@ -548,6 +553,10 @@
     17,
     18
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -567,8 +576,8 @@
    "id": "r4",
    "kind": "chart",
    "chart": "series",
-   "title": "LSWI (agua de la vegetación) de cada mes de 1984 a 2026 en la zona quemada y en el control",
-   "caption": "Landsat 5, 7, 8 y 9, mismas zonas que el NDVI. El LSWI es la variable que antes se estabiliza respecto al control (5,3 años) y recupera el 87 % de la pérdida.",
+   "title": "LSWI (vegetation water) of each month from 1984 to 2026 in the burned area and in the control",
+   "caption": "Landsat 5, 7, 8 and 9, same areas as the NDVI. The LSWI is the variable that stabilises first relative to the control (5.3 years) and recovers 87 % of the loss.",
    "tool": "time_series",
    "csv": "data/LSWI_Landsat_monthly_mean_1984-03-16_2026-10-31.csv",
    "png": "files/LSWI_Landsat_monthly_mean_1984-03-16_2026-10-31.png",
@@ -628,6 +637,10 @@
     18,
     20
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -647,8 +660,8 @@
    "id": "r5",
    "kind": "chart",
    "chart": "series",
-   "title": "Temperatura de la superficie (LST) de cada mes de 1984 a 2026 en la zona quemada y en el control",
-   "caption": "Landsat 5, 7, 8 y 9, mismas zonas. Tras el incendio la zona quemada, antes 1,4 °C más fresca que el control, se calienta; la diferencia se estabiliza en 2004 y recupera el 92 % del cambio.",
+   "title": "Land surface temperature (LST) of each month from 1984 to 2026 in the burned area and in the control",
+   "caption": "Landsat 5, 7, 8 and 9, same areas. After the fire the burned area, previously 1.4 °C cooler than the control, warms up; the difference stabilises in 2004 and recovers 92 % of the change.",
    "tool": "time_series",
    "csv": "data/LST_Landsat_monthly_mean_1984-03-16_2026-10-31.csv",
    "png": "files/LST_Landsat_monthly_mean_1984-03-16_2026-10-31.png",
@@ -708,6 +721,10 @@
     15,
     18
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "LST",
@@ -727,8 +744,8 @@
    "id": "r6",
    "kind": "chart",
    "chart": "comparison",
-   "title": "NDVI de cada mes antes del incendio (1985–1991) y en los cinco años siguientes (1992–1996)",
-   "caption": "Media de cada mes en enero de 1985–julio de 1991 y en 1992–1996, y su diferencia (elija la zona): el NDVI baja 0,145 de media en la zona afectada (de −0,09 a −0,20 según el mes) y solo 0,009 en el control.",
+   "title": "NDVI of each month before the fire (1985–1991) and in the five following years (1992–1996)",
+   "caption": "Mean of each month in January 1985–July 1991 and in 1992–1996, and their difference (choose the area): the NDVI falls 0.145 on average in the affected area (from −0.09 to −0.20 depending on the month) and only 0.009 in the control.",
    "tool": "compare_series",
    "csv": "data/comparison_NDVI_Landsat_1985-01-01_1991-07-31_1992-01-01_1996-12-31.csv",
    "png": "files/comparison_NDVI_Landsat_1985-01-01_1991-07-31_1992-01-01_1996-12-31.png",
@@ -792,6 +809,10 @@
     17,
     18
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -811,8 +832,8 @@
    "id": "r7",
    "kind": "chart",
    "chart": "comparison",
-   "title": "NDVI de cada mes antes del incendio (1985–1991) y treinta años después (2016–2026)",
-   "caption": "Media de cada mes en enero de 1985–julio de 1991 y en 2016–octubre de 2026, y su diferencia (elija la zona): la zona afectada está 0,098 por encima de su referencia, pero el control ha subido 0,136.",
+   "title": "NDVI of each month before the fire (1985–1991) and thirty years later (2016–2026)",
+   "caption": "Mean of each month in January 1985–July 1991 and in 2016–October 2026, and their difference (choose the area): the affected area is 0.098 above its reference, but the control has risen 0.136.",
    "tool": "compare_series",
    "csv": "data/comparison_NDVI_Landsat_1985-01-01_1991-07-31_2016-01-01_2026-10-31.csv",
    "png": "files/comparison_NDVI_Landsat_1985-01-01_1991-07-31_2016-01-01_2026-10-31.png",
@@ -878,6 +899,10 @@
     17,
     18
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -897,8 +922,8 @@
    "id": "r8",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del NDVI anual después del incendio (1992–2026)",
-   "caption": "Mann-Kendall y pendiente de Sen de las medias anuales de cada zona: +0,0076 por año en la zona afectada y +0,0052 en el control (p < 0,001). Parte de la subida de ambas puede deberse al cambio de sensor (Landsat 5 a 8 y 9).",
+   "title": "Trend of the annual NDVI after the fire (1992–2026)",
+   "caption": "Mann-Kendall and Sen slope of the annual means of each area: +0.0076 per year in the affected area and +0.0052 in the control (p < 0.001). Part of the rise of both may be due to the change of sensor (Landsat 5 to 8 and 9).",
    "tool": "trend_table",
    "csv": "data/trend_NDVI_Landsat_annual_1992-01-01_2026-10-31.csv",
    "png": "files/trend_NDVI_Landsat_annual_1992-01-01_2026-10-31.png",
@@ -964,6 +989,10 @@
     17,
     18
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -983,8 +1012,8 @@
    "id": "r9",
    "kind": "chart",
    "chart": "areas",
-   "title": "Superficie con tendencia del NDVI en 2013–2026, por píxel",
-   "caption": "Mann-Kendall de las medias anuales de cada píxel (p < 0,05) con Landsat 8 y 9: en la zona afectada solo aumenta el 17,2 % (1.177 ha), el 79,5 % no tiene tendencia y el 3,4 % (230 ha) disminuye, frente al 22,1 %, 77,7 % y 0,2 % del control. En 1992–2011 aumentaba el 97 %: la cicatriz está casi estabilizada.",
+   "title": "Area with an NDVI trend in 2013–2026, per pixel",
+   "caption": "Mann-Kendall of the annual means of each pixel (p < 0.05) with Landsat 8 and 9: in the affected area only 17.2 % (1,177 ha) increases, 79.5 % has no trend and 3.4 % (230 ha) decreases, against 22.1 %, 77.7 % and 0.2 % in the control. In 1992–2011, 97 % was increasing: the scar has almost stabilised.",
    "tool": "area_by_class",
    "csv": "data/areas_NDVI_Landsat_trend_2013-04-01_2026-10-31.csv",
    "png": "files/areas_NDVI_Landsat_trend_2013-04-01_2026-10-31.png",
@@ -1063,6 +1092,10 @@
     18,
     19
    ],
+   "region_labels": {
+    "afectada": "Burned area",
+    "control": "Control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -1082,121 +1115,121 @@
  "files": [
   {
    "path": "maps/burn_severity_Landsat_1991-05-07_1991-08-06_1991-08-20_1991-10-31.tif",
-   "title": "Map (GeoTIFF): Severidad del incendio de agosto de 1991 (dNBR de Landsat 5 y escala del USGS)",
+   "title": "Map (GeoTIFF): Severity of the August 1991 fire (Landsat 5 dNBR and USGS scale)",
    "type": "GeoTIFF",
    "bytes": 1413714
   },
   {
    "path": "data/burn_severity_Landsat_1991-05-07_1991-08-06_1991-08-20_1991-10-31.csv",
-   "title": "Table (CSV): Severidad del incendio de agosto de 1991 (dNBR de Landsat 5 y escala del USGS)",
+   "title": "Table (CSV): Severity of the August 1991 fire (Landsat 5 dNBR and USGS scale)",
    "type": "CSV",
    "bytes": 923
   },
   {
    "path": "data/NDVI_Landsat_monthly_mean_1984-03-16_2026-10-31.csv",
-   "title": "Table (CSV): NDVI de cada mes de 1984 a 2026 en la zona quemada y en el control",
+   "title": "Table (CSV): NDVI of each month from 1984 to 2026 in the burned area and in the control",
    "type": "CSV",
    "bytes": 83752
   },
   {
    "path": "files/NDVI_Landsat_monthly_mean_1984-03-16_2026-10-31.png",
-   "title": "Chart (PNG): NDVI de cada mes de 1984 a 2026 en la zona quemada y en el control",
+   "title": "Chart (PNG): NDVI of each month from 1984 to 2026 in the burned area and in the control",
    "type": "PNG",
    "bytes": 190348
   },
   {
    "path": "data/LSWI_Landsat_monthly_mean_1984-03-16_2026-10-31.csv",
-   "title": "Table (CSV): LSWI (agua de la vegetación) de cada mes de 1984 a 2026 en la zona quemada y en el control",
+   "title": "Table (CSV): LSWI (vegetation water) of each month from 1984 to 2026 in the burned area and in the control",
    "type": "CSV",
    "bytes": 84405
   },
   {
    "path": "files/LSWI_Landsat_monthly_mean_1984-03-16_2026-10-31.png",
-   "title": "Chart (PNG): LSWI (agua de la vegetación) de cada mes de 1984 a 2026 en la zona quemada y en el control",
+   "title": "Chart (PNG): LSWI (vegetation water) of each month from 1984 to 2026 in the burned area and in the control",
    "type": "PNG",
    "bytes": 169910
   },
   {
    "path": "data/LST_Landsat_monthly_mean_1984-03-16_2026-10-31.csv",
-   "title": "Table (CSV): Temperatura de la superficie (LST) de cada mes de 1984 a 2026 en la zona quemada y en el control",
+   "title": "Table (CSV): Land surface temperature (LST) of each month from 1984 to 2026 in the burned area and in the control",
    "type": "CSV",
    "bytes": 85238
   },
   {
    "path": "files/LST_Landsat_monthly_mean_1984-03-16_2026-10-31.png",
-   "title": "Chart (PNG): Temperatura de la superficie (LST) de cada mes de 1984 a 2026 en la zona quemada y en el control",
+   "title": "Chart (PNG): Land surface temperature (LST) of each month from 1984 to 2026 in the burned area and in the control",
    "type": "PNG",
    "bytes": 219056
   },
   {
    "path": "data/comparison_NDVI_Landsat_1985-01-01_1991-07-31_1992-01-01_1996-12-31.csv",
-   "title": "Table (CSV): NDVI de cada mes antes del incendio (1985–1991) y en los cinco años siguientes (1992–1996)",
+   "title": "Table (CSV): NDVI of each month before the fire (1985–1991) and in the five following years (1992–1996)",
    "type": "CSV",
    "bytes": 4137
   },
   {
    "path": "files/comparison_NDVI_Landsat_1985-01-01_1991-07-31_1992-01-01_1996-12-31.png",
-   "title": "Chart (PNG): NDVI de cada mes antes del incendio (1985–1991) y en los cinco años siguientes (1992–1996)",
+   "title": "Chart (PNG): NDVI of each month before the fire (1985–1991) and in the five following years (1992–1996)",
    "type": "PNG",
    "bytes": 116728
   },
   {
    "path": "data/comparison_NDVI_Landsat_1985-01-01_1991-07-31_2016-01-01_2026-10-31.csv",
-   "title": "Table (CSV): NDVI de cada mes antes del incendio (1985–1991) y treinta años después (2016–2026)",
+   "title": "Table (CSV): NDVI of each month before the fire (1985–1991) and thirty years later (2016–2026)",
    "type": "CSV",
    "bytes": 4119
   },
   {
    "path": "files/comparison_NDVI_Landsat_1985-01-01_1991-07-31_2016-01-01_2026-10-31.png",
-   "title": "Chart (PNG): NDVI de cada mes antes del incendio (1985–1991) y treinta años después (2016–2026)",
+   "title": "Chart (PNG): NDVI of each month before the fire (1985–1991) and thirty years later (2016–2026)",
    "type": "PNG",
    "bytes": 117367
   },
   {
    "path": "data/trend_NDVI_Landsat_annual_1992-01-01_2026-10-31.csv",
-   "title": "Table (CSV): Tendencia del NDVI anual después del incendio (1992–2026)",
+   "title": "Table (CSV): Trend of the annual NDVI after the fire (1992–2026)",
    "type": "CSV",
    "bytes": 529
   },
   {
    "path": "files/trend_NDVI_Landsat_annual_1992-01-01_2026-10-31.png",
-   "title": "Chart (PNG): Tendencia del NDVI anual después del incendio (1992–2026)",
+   "title": "Chart (PNG): Trend of the annual NDVI after the fire (1992–2026)",
    "type": "PNG",
    "bytes": 49280
   },
   {
    "path": "data/areas_NDVI_Landsat_trend_2013-04-01_2026-10-31.csv",
-   "title": "Table (CSV): Superficie con tendencia del NDVI en 2013–2026, por píxel",
+   "title": "Table (CSV): Area with an NDVI trend in 2013–2026, per pixel",
    "type": "CSV",
    "bytes": 720
   },
   {
    "path": "files/areas_NDVI_Landsat_trend_2013-04-01_2026-10-31.png",
-   "title": "Chart (PNG): Superficie con tendencia del NDVI en 2013–2026, por píxel",
+   "title": "Chart (PNG): Area with an NDVI trend in 2013–2026, per pixel",
    "type": "PNG",
    "bytes": 41697
   },
   {
    "path": "files/metricas_NDVI_Landsat.png",
-   "title": "Métricas de recuperación del NDVI (S95, DIT, RRT, RET; Marcos et al. 2023) en la zona afectada, el control y su diferencia (PNG)",
+   "title": "Recovery metrics of the NDVI (S95, DIT, RRT, RET; Marcos et al. 2023) in the affected area, the control and their difference (PNG)",
    "type": "PNG",
-   "bytes": 311612
+   "bytes": 310884
   },
   {
    "path": "files/metricas_LSWI_Landsat.png",
-   "title": "Métricas de recuperación del LSWI en la zona afectada, el control y su diferencia (PNG)",
+   "title": "Recovery metrics of the LSWI in the affected area, the control and their difference (PNG)",
    "type": "PNG",
-   "bytes": 280229
+   "bytes": 279796
   },
   {
    "path": "files/metricas_LST_Landsat.png",
-   "title": "Métricas de recuperación de la LST en la zona afectada, el control y su diferencia; el pico de 2011–2013 es un artefacto del hueco de Landsat (PNG)",
+   "title": "Recovery metrics of the LST in the affected area, the control and their difference; the 2011–2013 peak is an artefact of the Landsat gap (PNG)",
    "type": "PNG",
-   "bytes": 359138
+   "bytes": 358970
   }
  ],
  "software": {
-  "monitoreo": "0.3.90"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

@@ -1,29 +1,30 @@
 {
  "schema": 1,
  "id": "2026-11-everest-c05-retamar-teide",
- "title": "¿Pesa más la sequía o los herbívoros en la pérdida de verdor del retamar de cumbre del Teide, y dónde convendría vallar?",
+ "lang": "en",
+ "title": "Does drought or herbivory weigh more in the loss of greenness of the summit broom scrub of Teide, and where is it lost?",
  "question": null,
- "summary": "Resultados principales (caso parcial). No se ha podido comparar el retamar dentro y fuera de los vallados ni antes y después de las campañas de caza de conejo y muflón: no hay polígonos ni fechas públicos de los vallados, y los grandes son de 2023 a 2026. Sí se ha medido la sequía. En el matorral de Las Cañadas (2.000 a 2.700 m, sin lo quemado en 2023), el verdor de primavera (MSAVI2 de Landsat 8/9) baja 0,0012 al año de 2013 a 2025 (p = 0,005): de 0,083 de media en 2013-2016 a 0,067 en 2024-2025. Baja de forma significativa en 4.064 ha (47 %), sube en 120 ha (1,4 %) y no cambia de forma significativa en 4.463 ha. La sequía de 2024-2025 es la mayor caída de la serie de Sentinel-2 (2024 fue el año de mayor déficit hídrico desde 1990), y en 2026 el verdor ha vuelto a sus valores de referencia. El clima explica parte de los altibajos entre años, pero no se sabe cuánto de la tendencia: el SPEI12 de mayo también baja, y sin los dos últimos años secos la bajada deja de ser significativa. Medidas propuestas para los gestores (deducidas de estos resultados y de la literatura, sin evaluar su coste): (1) pedir al parque o al Cabildo los polígonos de los vallados con su fecha de cierre y las zonas y fechas de caza de control, para hacer la comparación dentro y fuera (el cálculo está preparado y tendrá sentido hacia 2028); (2) mientras tanto, usar el mapa de la tendencia para elegir candidatos a vallado o a refuerzo en las zonas que más pierden (borde norte, arco de las paredes de Las Cañadas y sector sur); (3) considerar las cotas bajas (2.000-2.400 m), con el verdor más estable entre años, como posibles refugios para los reforzamientos; y (4) sustituir el «Matorral» del Mapa Forestal por una cartografía de retamares.",
- "answer": "1. Lo que no se ha podido hacer: vallados y caza. La pregunta del caso era si las zonas valladas o con control de conejo y muflón tienen más verdor, cobertura y estabilidad que el retamar abierto. No hay polígonos ni fechas públicos de los vallados ni de las zonas de caza. Los vallados grandes (El Cerrillar, Majúa, Cañada del Cedro; La Fortaleza, Los Tomillos, Chiqueros) son de 2023 a 2026, con pocos años de datos después del cierre y plantas jóvenes que el satélite apenas ve, y las parcelas de exclusión de 400 m² de Cubas et al. (2018) ocupan unos 4 píxeles de Sentinel-2. No se trazaron vallados aproximados desde topónimos: un error de unos cientos de metros invalida la comparación en parcelas de pocas hectáreas. El cálculo (un anillo de control emparejado por altitud alrededor de cada vallado y la comparación antes y después del cierre, con las métricas de Marcos et al. 2023) está preparado para cuando lleguen esas capas.\n\n2. El retamar pierde verdor desde 2013. En el matorral de Las Cañadas entre 2.000 y 2.700 m (unas 9.160 ha), el MSAVI2 medio de primavera (15 de abril a 30 de junio) de Landsat 8/9 pasa de 0,0826 en 2013-2016 a 0,0669 en 2024-2025. Su tendencia de 2013 a 2025 es de −0,00119 al año (pendiente de Sen; τ = −0,59, p = 0,005 con Mann-Kendall corregido por la autocorrelación de Hamed y Rao). Píxel a píxel, baja de forma significativa en 4.063,8 ha (47,0 %), no tiene tendencia significativa en 4.462,7 ha (51,6 %) y sube en 120,2 ha (1,4 %). La pérdida es mayor en el borde norte (Llano de Ucanca, Cañada de los Guancheros), en el arco de las paredes de Las Cañadas y en el sector sur, y hay un pequeño foco de aumento al oeste (lectura visual del mapa, sin cifras por sector). Pero la tendencia depende de los dos últimos años: con 2013-2023, sin la sequía final, la pendiente es de −0,00092 al año y deja de ser significativa (τ = −0,42, p = 0,087, Mann-Kendall simple), y el 47 % de superficie con descenso también está influido por ese final seco.\n\n3. La sequía de 2024-2025, la mayor caída de la serie. Las anomalías mensuales del MSAVI2 de Sentinel-2 (frente a abril de 2017-julio de 2023) son negativas en tres episodios seguidos: de mayo a agosto de 2024 (z de −3,4 a −5,1, con el mínimo en julio), de octubre de 2024 a enero de 2025 y de marzo de 2025 a enero de 2026 (de −2,1 a −4,2 de mayo a agosto de 2025). La media anual baja de 0,059-0,062 en 2017-2022 y 0,0635 en 2023 a 0,0544 en 2024 y 0,0520 en 2025, y en 2026 (hasta octubre) vuelve a 0,0592, en los valores de referencia; el NDVI da lo mismo (de 0,124-0,133 en 2017-2022 a 0,115, 0,110 y 0,117). Con Landsat, el verdor de primavera tiene z = −1,84 en 2024 y −1,91 en 2025, un episodio de dos años. En el parque, 2024 fue el año de mayor déficit hídrico desde 1990 (CWD de TerraClimate: 1.488 mm, frente a 1.259 ± 98 mm en 1991-2020) y el tercero más seco de ERA5-Land desde 1990 (188 mm, frente a 302 ± 90 mm; solo 1994, con 132 mm, y 1992, con 175 mm, fueron más secos); el SPEI12 de diciembre de 2024 es de −2,62.\n\n4. El clima explica parte de los altibajos; no se sabe cuánto de la tendencia. El verdor de primavera de cada año va con el SPEI12 de mayo (r = 0,69, p = 0,013, n = 12), con la precipitación del año anterior (r = 0,65) y en sentido contrario al déficit hídrico del año (r = −0,66, p = 0,021). La anomalía mensual de Sentinel-2 va con el SPEI3 de tres meses antes (r = 0,42, p < 0,001, n = 96). Al quitar la tendencia de las dos series, la relación se debilita: con el SPEI12, r = 0,27 (no significativa); con la precipitación del año anterior, r = 0,56 (p = 0,046); con el déficit hídrico, r = −0,43 (p = 0,16), aunque con Spearman ρ = −0,62 (p = 0,033). Como el SPEI12 de mayo también baja (negativo todos los años de 2017 a 2024), una tendencia compartida es compatible tanto con un secado progresivo como con otras causas (herbivoría, mortalidad acumulada): con estos datos no se puede repartir entre ellas.\n\n5. Estabilidad por altitud. La variación entre años del MSAVI2 de Sentinel-2 (coeficiente de variación de 2017-04 a 2023-03, antes de la sequía) es menor por debajo de 2.400 m (7,0 % entre 2.000 y 2.200 m y 7,4 % entre 2.200 y 2.400 m) que por encima (10,2 % entre 2.400 y 2.600 m y 10,3 % por encima de 2.600 m); con el NDVI, 7,5 %, 7,6 %, 9,5 % y 9,2 %.\n\n6. Qué implica para la gestión. El retamar responde a la sequía de forma inmediata y bastante general, y se recupera cuando vuelve la lluvia. La pérdida acumulada desde 2013 está repartida por todo el matorral, con más peso en unas zonas que en otras: esas zonas son candidatas a vallado o refuerzo cuando se pueda separar el efecto de los herbívoros con los vallados reales.",
- "method": "Zona: los polígonos «Matorral» del Mapa Forestal de España 1:50.000 de Santa Cruz de Tenerife (MITECO; no distingue las especies del matorral) en una caja de Las Cañadas y las cumbres (UTM 28N, 330-352 km E y 3.115-3.133 km N; 15.557 ha), sin la envolvente del incendio de agosto de 2023 con un margen de 60 m (quedan 14.938 ha), dentro del límite de la WDPA del parque (389013) y solo con los píxeles entre 2.000 y 2.700 m del Copernicus DEM (unos 101.800 píxeles de Landsat, unas 9.160 ha). image_count y la mediana del NDVI por cotas no usan el filtro de altitud.\n\nÍndices: MSAVI2 (Qi et al. 1994), porque el retamar es ralo y el suelo volcánico oscuro (el NDVI de Sentinel-2 del retamar tiene una mediana de 0,12-0,14 según la cota); el NDVI de Sentinel-2, como comprobación.\n\nImágenes: Landsat no tiene imágenes de primavera en 21 de los 41 años de 1985 a 2025 (faltan 1985-1993, 1996-1999, 2004-2006 y 2008-2012), y tampoco el año completo da una serie continua antes de 2013; por eso las tendencias solo usan Landsat 8/9 (2013-2025). Sentinel-2 tiene datos todos los meses de 2017-04 a 2026-10 (cobertura mínima de 0,81, en febrero de 2018, por la nieve).\n\nHerramientas de MonitorEO (0.3.96): time_series y anomalies del MSAVI2 (Landsat anual de primavera con harmonize y referencia 2013-2022; Sentinel-2 mensual con referencia 2017-04/2023-07 y umbral |z| ≥ 1,5); trend_table (Mann-Kendall con la corrección de Hamed y Rao y pendiente de Sen), trend_map (pendiente de Sen) y area_by_class con trend (p < 0,05) del MSAVI2 de primavera de Landsat de 2013 a 2025; region_stats con temporal annual e interannual cv por franjas de altitud; time_series del SPEI3 y SPEI12 de SPEIbase (píxel de 55 km), del déficit hídrico (CWD) y la precipitación de TerraClimate (4,6 km) y de la precipitación de ERA5-Land (11 km). Las 20 llamadas terminaron sin error y sin avisos (warnings).\n\nRelación verdor-sequía (fuera de MonitorEO, con scipy): correlaciones de Pearson y Spearman del MSAVI2 de primavera de 2013-2025 con el clima del mismo año y del anterior, también tras quitar la tendencia lineal de las dos series, y de la z mensual de Sentinel-2 con el SPEI con desfases de 0 a 6 meses; la tendencia de 2013-2023 se recalculó con Mann-Kendall simple sobre las medias anuales del CSV de Landsat (revisión del 2026-11-28).",
+ "summary": "Main results (partial case). In the shrubland of Las Cañadas del Teide (2,000 to 2,700 m, without the area burnt in 2023), spring greenness (MSAVI2 of Landsat 8/9) goes down by 0.0012 per year from 2013 to 2025 (p = 0.005): from a mean of 0.0826 in 2013-2016 to 0.0669 in 2024-2025. It goes down significantly in 4,064 ha (47 %), goes up in 120 ha (1.4 %) and does not change significantly in 4,463 ha; the loss is greatest on the northern edge, along the arc of the walls of Las Cañadas and in the southern sector. The drought of 2024-2025 is the largest drop of the Sentinel-2 series (2024 was the year with the largest water deficit since 1990), and in 2026 greenness is back to its reference values. Climate explains part of the ups and downs between years, but it is not known how much of the trend: the May SPEI12 also goes down, and without the last two dry years the decline is no longer significant (p = 0.087). The variation of greenness between years is smaller below 2,400 m (7.0-7.4 %) than above (10.2-10.3 %). What could not be done: compare the broom scrub inside and outside the exclosures, or before and after the culling campaigns of rabbit and mouflon, because there are no public polygons or dates of the exclosures and the large ones are from 2023 to 2026; so the effect of drought cannot be separated from that of herbivores. Moreover, the area is the «Matorral» (shrubland) class of the Spanish Forest Map, which mixes broom with other species, and the sectors of the trend map are a visual reading.",
+ "answer": "1. What could not be done: exclosures and culling. The question of the case was whether the fenced areas, or those with control of rabbit and mouflon, have more greenness, cover and stability than the open broom scrub. There are no public polygons or dates of the exclosures or of the culling areas. The large exclosures (El Cerrillar, Majúa, Cañada del Cedro; La Fortaleza, Los Tomillos, Chiqueros) are from 2023 to 2026, with few years of data after fencing and young plants that the satellite barely sees, and the 400 m² exclusion plots of Cubas et al. (2018) cover about 4 Sentinel-2 pixels. No approximate exclosures were drawn from place names: an error of a few hundred metres invalidates the comparison in plots of a few hectares. The calculation (a control ring matched by elevation around each exclosure and the comparison before and after fencing, with the metrics of Marcos et al. 2023) is ready for when those layers are available.\n\n2. The broom scrub has been losing greenness since 2013. In the shrubland of Las Cañadas between 2,000 and 2,700 m (about 9,160 ha), the mean spring MSAVI2 (15 April to 30 June) of Landsat 8/9 goes from 0.0826 in 2013-2016 to 0.0669 in 2024-2025. Its trend from 2013 to 2025 is −0.00119 per year (Sen's slope; τ = −0.59, p = 0.005 with Mann-Kendall corrected for autocorrelation by Hamed and Rao). Pixel by pixel, it goes down significantly in 4,063.8 ha (47.0 %), has no significant trend in 4,462.7 ha (51.6 %) and goes up in 120.2 ha (1.4 %). The loss is greatest on the northern edge (Llano de Ucanca, Cañada de los Guancheros), along the arc of the walls of Las Cañadas and in the southern sector, and there is a small patch of increase to the west (visual reading of the map, without figures by sector). But the trend depends on the last two years: with 2013-2023, without the final drought, the slope is −0.00092 per year and is no longer significant (τ = −0.42, p = 0.087, plain Mann-Kendall), and the 47 % of the area with a decline is also influenced by that dry end.\n\n3. The drought of 2024-2025, the largest drop of the series. The monthly anomalies of the Sentinel-2 MSAVI2 (against April 2017-July 2023) are negative in three consecutive episodes: from May to August 2024 (z from −3.4 to −5.1, with the minimum in July), from October 2024 to January 2025 and from March 2025 to January 2026 (from −2.1 to −4.2 from May to August 2025). The annual mean drops from 0.059-0.062 in 2017-2022 and 0.0635 in 2023 to 0.0544 in 2024 and 0.0520 in 2025, and in 2026 (up to October) it returns to 0.0592, within the reference values; NDVI gives the same (from 0.124-0.133 in 2017-2022 to 0.115, 0.110 and 0.117). With Landsat, spring greenness has z = −1.84 in 2024 and −1.91 in 2025, a two-year episode. In the park, 2024 was the year with the largest water deficit since 1990 (CWD of TerraClimate: 1,488 mm, against 1,259 ± 98 mm in 1991-2020) and the third driest of ERA5-Land since 1990 (188 mm, against 302 ± 90 mm; only 1994, with 132 mm, and 1992, with 175 mm, were drier); the SPEI12 of December 2024 is −2.62.\n\n4. Climate explains part of the ups and downs; it is not known how much of the trend. The spring greenness of each year goes with the May SPEI12 (r = 0.69, p = 0.013, n = 12), with the precipitation of the previous year (r = 0.65) and against the water deficit of the year (r = −0.66, p = 0.021). The monthly Sentinel-2 anomaly goes with the SPEI3 of three months before (r = 0.42, p < 0.001, n = 96). When the trend is removed from both series, the relationship weakens: with the SPEI12, r = 0.27 (not significant); with the precipitation of the previous year, r = 0.56 (p = 0.046); with the water deficit, r = −0.43 (p = 0.16), although with Spearman ρ = −0.62 (p = 0.033). As the May SPEI12 also goes down (negative every year from 2017 to 2024), a shared trend is compatible both with progressive drying and with other causes (herbivory, accumulated mortality): with these data it cannot be apportioned between them.\n\n5. Stability by elevation. The variation between years of the Sentinel-2 MSAVI2 (coefficient of variation from 2017-04 to 2023-03, before the drought) is smaller below 2,400 m (7.0 % between 2,000 and 2,200 m and 7.4 % between 2,200 and 2,400 m) than above (10.2 % between 2,400 and 2,600 m and 10.3 % above 2,600 m); with NDVI, 7.5 %, 7.6 %, 9.5 % and 9.2 %.\n\n6. In short. The broom scrub responds to drought immediately and fairly generally, and recovers when the rain returns. The loss accumulated since 2013 is spread over the whole shrubland, weighing more in some areas than in others, and with these data it cannot be attributed to drought, to herbivores or to both.",
+ "method": "Area: the «Matorral» (shrubland) polygons of the Spanish Forest Map 1:50,000 (Mapa Forestal de España, MFE50) of Santa Cruz de Tenerife (MITECO; it does not distinguish the species of the shrubland) in a box over Las Cañadas and the summits (UTM 28N, 330-352 km E and 3,115-3,133 km N; 15,557 ha), without the envelope of the fire of August 2023 with a margin of 60 m (14,938 ha remain), within the WDPA boundary of the park (389013) and only with the pixels between 2,000 and 2,700 m of the Copernicus DEM (about 101,800 Landsat pixels, about 9,160 ha). image_count and the median NDVI by elevation band do not use the elevation filter.\n\nIndices: MSAVI2 (Qi et al. 1994), because the broom scrub is sparse and the volcanic soil dark (the Sentinel-2 NDVI of the broom scrub has a median of 0.12-0.14 depending on elevation); the Sentinel-2 NDVI, as a check.\n\nImages: Landsat has no spring images in 21 of the 41 years from 1985 to 2025 (1985-1993, 1996-1999, 2004-2006 and 2008-2012 are missing), and the whole year does not give a continuous series before 2013 either; so the trends use only Landsat 8/9 (2013-2025). Sentinel-2 has data every month from 2017-04 to 2026-10 (minimum coverage of 0.81, in February 2018, because of snow).\n\nTools of MonitorEO: time_series and anomalies of MSAVI2 (annual spring Landsat with harmonize and reference 2013-2022; monthly Sentinel-2 with reference 2017-04/2023-07 and threshold |z| ≥ 1.5); trend_table (Mann-Kendall with the Hamed and Rao correction and Sen's slope), trend_map (Sen's slope) and area_by_class with trend (p < 0.05) of the spring MSAVI2 of Landsat from 2013 to 2025; region_stats with temporal annual and interannual cv by elevation band; time_series of the SPEI3 and SPEI12 of SPEIbase (55 km pixel), of the water deficit (CWD) and precipitation of TerraClimate (4.6 km) and of the precipitation of ERA5-Land (11 km). The 20 calls finished without errors and without warnings.\n\nGreenness-drought relationship (outside MonitorEO, with scipy): Pearson and Spearman correlations of the spring MSAVI2 of 2013-2025 with the climate of the same year and of the previous one, also after removing the linear trend from both series, and of the monthly Sentinel-2 z with the SPEI with lags of 0 to 6 months; the trend of 2013-2023 was computed with plain Mann-Kendall on the annual means of the Landsat CSV.",
  "sections": [
   {
-   "title": "Lo que no se ha comprobado y las limitaciones",
-   "text": "Estado: parcial. La parte de sequía está hecha; la de vallados y caza de control (comparación dentro y fuera, antes y después) no se ha hecho por falta de polígonos, fechas de cierre y zonas de caza. Además, los vallados grandes son de 2023-2026 y sus plantaciones son plantas jóvenes que el satélite apenas ve: esa comparación tendrá sentido hacia 2028.\n\nEl retamar es una aproximación: la zona es el «Matorral» del Mapa Forestal, que incluye codesar (Adenocarpus), rosalillo (Pterocephalus) y otras especies además de retama. Ibarrola-Ulzurrun et al. (2019) vieron que Pterocephalus gana cobertura mientras la retama la pierde, así que el MSAVI2 del matorral puede mezclar las dos tendencias. No se ha comprobado qué parte del «Matorral» es retama.\n\nSin serie larga continua: antes de 2013, Landsat 5/7 no tiene imágenes de primavera en muchos años sobre Tenerife. Los valores de 1994-2007 (0,089-0,104) son más altos que los de 2013-2025, pero no se interpretan como tendencia por la falta de continuidad y el cambio de sensor, así que aquí no se puede ver el decaimiento por las sequías de 2012 y antes (Olano et al. 2017).\n\nCorrelación no es causa, y hay pocos años (12-13), con las tendencias del clima y del verdor en el mismo sentido. Sin tendencia, solo la precipitación del año anterior (Pearson, p = 0,046) y el déficit hídrico del año (solo con Spearman, p = 0,033) siguen siendo significativos, y por poco. La tendencia de 2013-2025 depende de la sequía de 2024-2025 al final de la serie (sin esos dos años, p = 0,087).\n\nAlgunas z mensuales están infladas: noviembre tiene una desviación típica de referencia muy pequeña (0,00096), y por eso salen z de −10,4 (2024-11) y −11,6 (2025-11); la anomalía es real, pero su tamaño está exagerado (sin los meses con |z| > 6 las correlaciones apenas cambian). El clima es de resolución gruesa (SPEIbase de 55 km, con 2 píxeles en el parque; ERA5-Land de 11 km; TerraClimate de 4,6 km): es contexto regional, no el de cada ladera, y SPEIbase y TerraClimate acaban en 2024. Los percentiles 25, 50 y 75 del coeficiente de variación por cota salen iguales en casi todas las franjas (parece un efecto del reductor de percentiles; sin comprobar) y solo se usa la media. En los meses con nieve (febrero-marzo de 2018) hay menos píxeles válidos, y puede quedar algún residuo de nieve. Los sectores del mapa de la tendencia son una lectura visual.\n\nLo que haría falta: los polígonos de los vallados con su fecha de cierre (Parque Nacional del Teide o Cabildo de Tenerife), las zonas y fechas de caza de control de conejo y muflón, la cartografía de retamares (GRAFCAN o el parque), y en MonitorEO la comparación por lotes de vallados, un índice de floración y la superficie por clase de tendencia por zonas de altitud."
+   "title": "What has not been checked, and the limitations",
+   "text": "Status: partial. The drought part is done; that of the exclosures and the culling (comparison inside and outside, before and after) has not been done for lack of polygons, fencing dates and culling areas. Moreover, the large exclosures are from 2023-2026 and their plantings are young plants that the satellite barely sees: that comparison will make sense around 2028.\n\nThe broom scrub is an approximation: the area is the «Matorral» (shrubland) of the Forest Map, which includes Adenocarpus, Pterocephalus and other species besides broom. Ibarrola-Ulzurrun et al. (2019) found that Pterocephalus gains cover while broom loses it, so the MSAVI2 of the shrubland may mix both trends. It has not been checked which part of the «Matorral» is broom.\n\nNo long continuous series: before 2013, Landsat 5/7 has no spring images over Tenerife in many years. The values of 1994-2007 (0.089-0.104) are higher than those of 2013-2025, but they are not interpreted as a trend because of the lack of continuity and the change of sensor, so the decline caused by the droughts of 2012 and earlier (Olano et al. 2017) cannot be seen here.\n\nCorrelation is not causation, and there are few years (12-13), with the trends of climate and greenness in the same direction. Without the trend, only the precipitation of the previous year (Pearson, p = 0.046) and the water deficit of the year (only with Spearman, p = 0.033) remain significant, and only just. The trend of 2013-2025 depends on the drought of 2024-2025 at the end of the series (without those two years, p = 0.087).\n\nSome monthly z values are inflated: November has a very small reference standard deviation (0.00096), which gives z of −10.4 (2024-11) and −11.6 (2025-11); the anomaly is real, but its size is exaggerated (without the months with |z| > 6 the correlations barely change). The climate data are coarse (SPEIbase of 55 km, with 2 pixels in the park; ERA5-Land of 11 km; TerraClimate of 4.6 km): they are a regional context, not the climate of each slope, and SPEIbase and TerraClimate end in 2024. The percentiles 25, 50 and 75 of the coefficient of variation by elevation band come out equal in almost all the bands (it looks like an effect of the percentile reducer; not checked) and only the mean is used. In the months with snow (February-March 2018) there are fewer valid pixels, and some residual snow may remain. The sectors of the trend map are a visual reading.\n\nData that would be needed to complete the case: the polygons of the exclosures with their fencing dates (Teide National Park or Cabildo de Tenerife), the areas and dates of the culling of rabbit and mouflon and a map of the broom scrub (GRAFCAN or the park); and, in MonitorEO, the comparison of batches of exclosures, a flowering index and the area by trend class within elevation zones."
   },
   {
-   "title": "Qué dice la literatura",
-   "text": "Las sequías llevan al decaimiento de la retama del Teide (Spartocytisus supranubius), la especie clave del matorral de cumbre (Olano et al. 2017). El conejo introducido tiene efectos distintos sobre cada planta endémica y cambia la vegetación de la alta montaña de Tenerife (Cubas et al. 2018), y un experimento de exclusión de 11 años en un ecosistema insular de alta montaña estudió el efecto de los herbívoros introducidos sobre la riqueza de arbustos, el reclutamiento de plántulas y la dinámica de sus poblaciones (Irl et al. 2012), como los vallados que se querían evaluar aquí. Con imágenes de satélite de varias fuentes, Ibarrola-Ulzurrun et al. (2019) vieron en el parque que la retama pierde cobertura mientras Pterocephalus la gana. Aquí la caída del verdor del matorral es coherente con ese decaimiento, pero no permite separar la sequía de los herbívoros.\n\nCubas, J., et al. (2018; en línea en 2017). Contrasting effects of invasive rabbits on endemic plants driving vegetation change in a subtropical alpine insular environment. Biological Invasions. https://doi.org/10.1007/s10530-017-1576-0\n\nIbarrola-Ulzurrun, E., Marcello, J., Gonzalo-Martín, C., & Martín-Esquivel, J. L. (2019). Temporal dynamic analysis of a mountain ecosystem based on multi-source and multi-scale remote sensing data. Ecosphere, 10(6). https://doi.org/10.1002/ecs2.2708\n\nIrl, S. D. H., et al. (2012). An 11-yr exclosure experiment in a high-elevation island ecosystem: introduced herbivore impact on shrub species richness, seedling recruitment and population dynamics. Journal of Vegetation Science. https://doi.org/10.1111/j.1654-1103.2012.01425.x\n\nMarcos, B., et al. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment. https://doi.org/10.1016/j.rse.2022.113441 (método de la comparación de los vallados, pendiente)\n\nOlano, J. M., et al. (2017). Thirsty peaks: drought events drive keystone shrub decline in an oceanic island mountain. Biological Conservation. https://doi.org/10.1016/j.biocon.2017.09.008"
+   "title": "What the literature says",
+   "text": "Droughts lead to the decline of the Teide broom (Spartocytisus supranubius), the keystone species of the summit shrubland (Olano et al. 2017). The introduced rabbit has different effects on each endemic plant and changes the high-mountain vegetation of Tenerife (Cubas et al. 2018), and an 11-year exclosure experiment in a high-elevation island ecosystem studied the effect of introduced herbivores on shrub richness, seedling recruitment and population dynamics (Irl et al. 2012), like the exclosures that were to be assessed here. With multi-source satellite imagery, Ibarrola-Ulzurrun et al. (2019) found in the park that broom loses cover while Pterocephalus gains it. Here the drop of the greenness of the shrubland is consistent with that decline, but it does not allow drought to be separated from herbivory.\n\nCubas, J., et al. (2018; online in 2017). Contrasting effects of invasive rabbits on endemic plants driving vegetation change in a subtropical alpine insular environment. Biological Invasions. https://doi.org/10.1007/s10530-017-1576-0\n\nIbarrola-Ulzurrun, E., Marcello, J., Gonzalo-Martín, C., & Martín-Esquivel, J. L. (2019). Temporal dynamic analysis of a mountain ecosystem based on multi-source and multi-scale remote sensing data. Ecosphere, 10(6). https://doi.org/10.1002/ecs2.2708\n\nIrl, S. D. H., et al. (2012). An 11-yr exclosure experiment in a high-elevation island ecosystem: introduced herbivore impact on shrub species richness, seedling recruitment and population dynamics. Journal of Vegetation Science. https://doi.org/10.1111/j.1654-1103.2012.01425.x\n\nMarcos, B., et al. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment. https://doi.org/10.1016/j.rse.2022.113441 (method of the comparison of the exclosures, pending)\n\nOlano, J. M., et al. (2017). Thirsty peaks: drought events drive keystone shrub decline in an oceanic island mountain. Biological Conservation. https://doi.org/10.1016/j.biocon.2017.09.008"
   },
   {
-   "title": "Fuentes y referencias del texto",
-   "text": "Mapa Forestal de España 1:50.000, provincia 38 (MITECO): https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/servicios/banco-datos-naturaleza/MFE50_38_tcm30-200077.zip (10,1 MB, descargado el 2026-11-28). Envolvente del incendio de agosto de 2023 del caso del Teide de EVEREST (Sentinel-2).\n\nNoticias sobre los vallados, que no dan su geometría: Diario de Avisos, 18/01/2023, https://diariodeavisos.elespanol.com/2023/01/retamas-del-teide/ ; Gobierno de Canarias, 26/06/2026, https://www3.gobiernodecanarias.org/noticias/transicion-impulsa-la-recuperacion-del-retamar-de-cumbre-del-teide-con-una-inversion-superior-a-12-millones/\n\nDatos y cálculo: Landsat Collection 2 Level-2 (cortesía del U.S. Geological Survey), Copernicus Sentinel-2 (2017-2026), Copernicus DEM GLO-30, SPEIbase v2.10 (DIGITAL.CSIC, CC BY 4.0), TerraClimate y ERA5-Land (Copernicus Climate Change Service), con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). Las referencias de los datos y los métodos que devuelve cada herramienta, con sus créditos, están al final de la página."
+   "title": "Sources and references of the text",
+   "text": "Spanish Forest Map 1:50,000 (Mapa Forestal de España), province 38 (MITECO): https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/servicios/banco-datos-naturaleza/MFE50_38_tcm30-200077.zip (10.1 MB, downloaded on 2026-11-28). Envelope of the fire of August 2023 from the Teide case of EVEREST (Sentinel-2).\n\nNews on the exclosures, which do not give their geometry (in Spanish): Diario de Avisos, 18/01/2023, https://diariodeavisos.elespanol.com/2023/01/retamas-del-teide/ ; Government of the Canary Islands, 26/06/2026, https://www3.gobiernodecanarias.org/noticias/transicion-impulsa-la-recuperacion-del-retamar-de-cumbre-del-teide-con-una-inversion-superior-a-12-millones/\n\nData and computation: Landsat Collection 2 Level-2 (courtesy of the U.S. Geological Survey), Copernicus Sentinel-2 (2017-2026), Copernicus DEM GLO-30, SPEIbase v2.10 (DIGITAL.CSIC, CC BY 4.0), TerraClimate and ERA5-Land (Copernicus Climate Change Service), with MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) and Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). The references of the data and methods returned by each tool, with their credits, are at the end of the page."
   }
  ],
  "region": {
   "name": "Teide",
-  "full_name": "Parque Nacional del Teide (Tenerife, Canarias, España); matorral de Las Cañadas y las cumbres entre 2.000 y 2.700 m",
-  "designation": "Parque Nacional",
+  "full_name": "Teide National Park (Tenerife, Canary Islands, Spain); shrubland of Las Cañadas and the summits between 2,000 and 2,700 m",
+  "designation": "National Park",
   "wdpa_id": 389013,
   "area_km2": 188.2
  },
@@ -120,24 +121,23 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "collection": "EVEREST · case studies applied to management (November 2026)",
  "keywords": [
-  "retamar",
+  "summit broom scrub",
   "Spartocytisus supranubius",
-  "sequía",
-  "herbívoros",
-  "conejo",
-  "muflón",
-  "vallados",
+  "drought",
+  "herbivores",
+  "rabbit",
+  "mouflon",
+  "exclosures",
   "MSAVI2",
   "SPEI",
-  "déficit hídrico",
+  "water deficit",
   "Teide",
-  "Tenerife",
-  "gestión"
+  "Tenerife"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -152,8 +152,8 @@
    "id": "r1",
    "kind": "chart",
    "chart": "series",
-   "title": "Verdor de primavera del retamar cada año (MSAVI2 de Landsat, 1994-2025)",
-   "caption": "MSAVI2 medio del 15 de abril al 30 de junio en el matorral de Las Cañadas entre 2.000 y 2.700 m, sin lo quemado en 2023. Antes de 2013 faltan muchos años sin imágenes de primavera y cambia el sensor: los valores de 1994-2007 (0,089-0,104) no se interpretan como tendencia. De 2013 a 2025 baja de 0,0826 (media de 2013-2016) a 0,0669 (media de 2024-2025).",
+   "title": "Spring greenness of the broom scrub each year (MSAVI2 of Landsat, 1994-2025)",
+   "caption": "Mean MSAVI2 from 15 April to 30 June in the shrubland of Las Cañadas between 2,000 and 2,700 m, without the area burnt in 2023. Before 2013 many years have no spring images and the sensor changes: the values of 1994-2007 (0.089-0.104) are not interpreted as a trend. From 2013 to 2025 it goes down from 0.0826 (mean of 2013-2016) to 0.0669 (mean of 2024-2025).",
    "tool": "time_series",
    "csv": "data/MSAVI2_Landsat_annual_mean_1994-01-01_2025-12-31.csv",
    "png": "files/MSAVI2_Landsat_annual_mean_1994-01-01_2025-12-31.png",
@@ -206,6 +206,9 @@
     22,
     24
    ],
+   "region_labels": {
+    "retamar": "Summit broom scrub"
+   },
    "manual": [
     {
      "variable": "MSAVI2",
@@ -225,8 +228,8 @@
    "id": "r2",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del verdor de primavera de 2013 a 2025 (MSAVI2 de Landsat 8/9)",
-   "caption": "Mann-Kendall con la corrección de Hamed y Rao y pendiente de Sen de las medias de primavera: −0,00119 al año (τ = −0,59, p = 0,005). Sin 2024 y 2025 (2013-2023) la pendiente es de −0,00092 al año y no es significativa (p = 0,087, Mann-Kendall simple): la tendencia depende de la sequía final.",
+   "title": "Trend of spring greenness from 2013 to 2025 (MSAVI2 of Landsat 8/9)",
+   "caption": "Mann-Kendall with the Hamed and Rao correction and Sen's slope of the spring means: −0.00119 per year (τ = −0.59, p = 0.005). Without 2024 and 2025 (2013-2023) the slope is −0.00092 per year and is not significant (p = 0.087, plain Mann-Kendall): the trend depends on the final drought.",
    "tool": "trend_table",
    "csv": "data/trend_MSAVI2_Landsat_annual_2013-01-01_2025-12-31_hamed-rao.csv",
    "png": "files/trend_MSAVI2_Landsat_annual_2013-01-01_2025-12-31_hamed-rao.png",
@@ -281,6 +284,9 @@
     23,
     24
    ],
+   "region_labels": {
+    "retamar": "Summit broom scrub"
+   },
    "manual": [
     {
      "variable": "MSAVI2",
@@ -299,8 +305,8 @@
   {
    "id": "r3",
    "kind": "figure",
-   "title": "Dónde pierde verdor el retamar (pendiente de Sen del MSAVI2 de primavera, 2013-2025)",
-   "caption": "Pendiente de Sen de cada píxel de 30 m de Landsat 8/9: en rojo, lo que más pierde; en verde, lo que gana. La pérdida es mayor en el borde norte (Llano de Ucanca, Cañada de los Guancheros), en el arco de las paredes de Las Cañadas y en el sector sur; hay un pequeño foco de aumento al oeste (lectura visual, sin cifras por sector). Estas zonas son candidatas a vallado o refuerzo cuando se pueda separar el efecto de los herbívoros.",
+   "title": "Where the broom scrub loses greenness (Sen's slope of the spring MSAVI2, 2013-2025)",
+   "caption": "Sen's slope of each 30 m Landsat 8/9 pixel: in red, what loses most; in green, what gains. The loss is greatest on the northern edge (Llano de Ucanca, Cañada de los Guancheros), along the arc of the walls of Las Cañadas and in the southern sector; there is a small patch of increase to the west (visual reading, without figures by sector). The map does not say whether that loss is due to drought or to herbivores.",
    "tool": null,
    "image": "files/trend_MSAVI2_Landsat_annual_slope.png",
    "file": "files/trend_MSAVI2_Landsat_annual_slope.png",
@@ -313,8 +319,8 @@
    "id": "r4",
    "kind": "chart",
    "chart": "areas",
-   "title": "Superficie del retamar que pierde, gana o no cambia de verdor (2013-2025)",
-   "caption": "Hectáreas con tendencia significativa del MSAVI2 de primavera (Mann-Kendall, p < 0,05): baja en 4.063,8 ha (47,0 %), no cambia de forma significativa en 4.462,7 ha (51,6 %) y sube en 120,2 ha (1,4 %). La sequía de 2024-2025, al final de la serie, influye en ese 47 %.",
+   "title": "Area of the broom scrub that loses, gains or does not change in greenness (2013-2025)",
+   "caption": "Hectares with a significant trend of the spring MSAVI2 (Mann-Kendall, p < 0.05): it goes down in 4,063.8 ha (47.0 %), does not change significantly in 4,462.7 ha (51.6 %) and goes up in 120.2 ha (1.4 %). The drought of 2024-2025, at the end of the series, influences that 47 %.",
    "tool": "area_by_class",
    "csv": "data/areas_MSAVI2_Landsat_trend_2013-01-01_2025-12-31.csv",
    "png": "files/areas_MSAVI2_Landsat_trend_2013-01-01_2025-12-31.png",
@@ -354,17 +360,17 @@
    "classes": [
     {
      "class": -1,
-     "label": "Disminuye",
+     "label": "Decrease",
      "colour": "d7191c"
     },
     {
      "class": 0,
-     "label": "Sin tendencia significativa",
+     "label": "No significant trend",
      "colour": "bdbdbd"
     },
     {
      "class": 1,
-     "label": "Aumenta",
+     "label": "Increase",
      "colour": "1a9641"
     }
    ],
@@ -382,6 +388,9 @@
     24,
     26
    ],
+   "region_labels": {
+    "retamar": "Summit broom scrub"
+   },
    "manual": [
     {
      "variable": "MSAVI2",
@@ -401,8 +410,8 @@
    "id": "r5",
    "kind": "chart",
    "chart": "series",
-   "title": "Verdor de cada mes y sus anomalías (MSAVI2 de Sentinel-2, 2017-2026)",
-   "caption": "MSAVI2 medio de cada mes a 20 m; la tabla da también su z frente al mismo mes de abril de 2017-julio de 2023, y el gráfico PNG de la herramienta marca las anomalías. La media anual pasa de 0,059-0,062 en 2017-2022 a 0,0544 en 2024 y 0,0520 en 2025, y vuelve a 0,0592 en 2026 (hasta octubre). La sequía da tres episodios negativos seguidos: mayo-agosto de 2024 (z de −3,4 a −5,1), octubre de 2024-enero de 2025 y marzo de 2025-enero de 2026. Las z de noviembre (−10,4 y −11,6) están infladas porque su desviación de referencia es muy pequeña.",
+   "title": "Greenness of each month and its anomalies (MSAVI2 of Sentinel-2, 2017-2026)",
+   "caption": "Mean MSAVI2 of each month at 20 m and its z against the same month of April 2017-July 2023. The annual mean goes from 0.059-0.062 in 2017-2022 to 0.0544 in 2024 and 0.0520 in 2025, and returns to 0.0592 in 2026 (up to October). The drought gives three consecutive negative episodes: May-August 2024 (z from −3.4 to −5.1), October 2024-January 2025 and March 2025-January 2026. The November z values (−10.4 and −11.6) are inflated because their reference deviation is very small.",
    "tool": "anomalies",
    "csv": "data/anomalies_MSAVI2_Sentinel-2_monthly_2017-04-01_2026-10-31.csv",
    "png": "files/anomalies_MSAVI2_Sentinel-2_monthly_2017-04-01_2026-10-31.png",
@@ -451,6 +460,9 @@
     21,
     24
    ],
+   "region_labels": {
+    "retamar": "Summit broom scrub"
+   },
    "manual": [
     {
      "variable": "MSAVI2",
@@ -470,8 +482,8 @@
    "id": "r6",
    "kind": "chart",
    "chart": "series",
-   "title": "Anomalías del verdor de primavera de cada año (MSAVI2 de Landsat 8/9, 2013-2025)",
-   "caption": "MSAVI2 de cada primavera; la tabla da su z frente a 2013-2022: −1,84 en 2024 y −1,91 en 2025 (un episodio de dos años) y −1,44 en 2019.",
+   "title": "Anomalies of the spring greenness of each year (MSAVI2 of Landsat 8/9, 2013-2025)",
+   "caption": "MSAVI2 of each spring and its z against 2013-2022: −1.84 in 2024 and −1.91 in 2025 (a two-year episode) and −1.44 in 2019.",
    "tool": "anomalies",
    "csv": "data/anomalies_MSAVI2_Landsat_annual_2013-01-01_2025-12-31.csv",
    "png": "files/anomalies_MSAVI2_Landsat_annual_2013-01-01_2025-12-31.png",
@@ -523,6 +535,9 @@
     21,
     24
    ],
+   "region_labels": {
+    "retamar": "Summit broom scrub"
+   },
    "manual": [
     {
      "variable": "MSAVI2",
@@ -558,8 +573,8 @@
    "id": "r7",
    "kind": "chart",
    "chart": "series",
-   "title": "Sequía de 12 meses en el parque (SPEI12 de SPEIbase, 1990-2024)",
-   "caption": "SPEI de 12 meses de cada mes (píxel de 55 km: el clima regional). El SPEI12 de mayo es negativo todos los años de 2017 a 2024, y el de diciembre de 2024 llega a −2,62.",
+   "title": "12-month drought in the park (SPEI12 of SPEIbase, 1990-2024)",
+   "caption": "12-month SPEI of each month (55 km pixel: the regional climate). The May SPEI12 is negative every year from 2017 to 2024, and that of December 2024 reaches −2.62.",
    "tool": "time_series",
    "csv": "data/SPEI12_SPEIbase_monthly_mean_1990-01-01_2024-12-31.csv",
    "png": "files/SPEI12_SPEIbase_monthly_mean_1990-01-01_2024-12-31.png",
@@ -587,6 +602,9 @@
     24,
     25
    ],
+   "region_labels": {
+    "retamar": "Summit broom scrub"
+   },
    "manual": [
     {
      "variable": "SPEI12",
@@ -600,8 +618,8 @@
    "id": "r8",
    "kind": "chart",
    "chart": "series",
-   "title": "Déficit hídrico de cada año en el retamar (CWD de TerraClimate, 1990-2024)",
-   "caption": "Suma anual del déficit hídrico climático (4,6 km). 2024 es el máximo desde 1990: 1.488 mm, frente a una media de 1.259 ± 98 mm en 1991-2020. El verdor de primavera va en sentido contrario (r = −0,66; sin tendencia, ρ = −0,62, p = 0,033).",
+   "title": "Water deficit of each year in the broom scrub (CWD of TerraClimate, 1990-2024)",
+   "caption": "Annual sum of the climatic water deficit (4.6 km). 2024 is the maximum since 1990: 1,488 mm, against a mean of 1,259 ± 98 mm in 1991-2020. Spring greenness goes in the opposite direction (r = −0.66; without the trend, ρ = −0.62, p = 0.033).",
    "tool": "time_series",
    "csv": "data/CWD_TerraClimate_annual_sum_1990-01-01_2024-12-31.csv",
    "png": "files/CWD_TerraClimate_annual_sum_1990-01-01_2024-12-31.png",
@@ -632,6 +650,9 @@
     17,
     24
    ],
+   "region_labels": {
+    "retamar": "Summit broom scrub"
+   },
    "manual": [
     {
      "variable": "CWD",
@@ -645,8 +666,8 @@
    "id": "r9",
    "kind": "chart",
    "chart": "series",
-   "title": "Precipitación de cada año en el retamar (ERA5-Land, 1990-2025)",
-   "caption": "Suma anual de la precipitación (11 km). 2024 recibió 188 mm, frente a 302 ± 90 mm en 1991-2020: solo 1994 (132 mm) y 1992 (175 mm) fueron más secos. La precipitación del año anterior es la relación con el verdor que mejor resiste al quitar la tendencia (r = 0,56, p = 0,046).",
+   "title": "Precipitation of each year in the broom scrub (ERA5-Land, 1990-2025)",
+   "caption": "Annual sum of precipitation (11 km). 2024 received 188 mm, against 302 ± 90 mm in 1991-2020: only 1994 (132 mm) and 1992 (175 mm) were drier. The precipitation of the previous year is the relationship with greenness that best withstands the removal of the trend (r = 0.56, p = 0.046).",
    "tool": "time_series",
    "csv": "data/PRECIP_ERA5-Land_annual_sum_1990-01-01_2025-12-31.csv",
    "png": "files/PRECIP_ERA5-Land_annual_sum_1990-01-01_2025-12-31.png",
@@ -678,6 +699,9 @@
     17,
     24
    ],
+   "region_labels": {
+    "retamar": "Summit broom scrub"
+   },
    "manual": [
     {
      "variable": "PRECIP",
@@ -691,8 +715,8 @@
    "id": "r10",
    "kind": "chart",
    "chart": "zones",
-   "title": "Variación del verdor entre años por franjas de altitud (MSAVI2 de Sentinel-2, 2017-2023)",
-   "caption": "Coeficiente de variación entre años de cada píxel, medio en cada franja (antes de la sequía de 2024): 7,0 % entre 2.000 y 2.200 m, 7,4 % entre 2.200 y 2.400 m, 10,2 % entre 2.400 y 2.600 m y 10,3 % por encima de 2.600 m. Sus percentiles salen iguales en casi todas las franjas y no se usan.",
+   "title": "Variation of greenness between years by elevation band (MSAVI2 of Sentinel-2, 2017-2023)",
+   "caption": "Coefficient of variation between years of each pixel, averaged in each band (before the drought of 2024): 7.0 % between 2,000 and 2,200 m, 7.4 % between 2,200 and 2,400 m, 10.2 % between 2,400 and 2,600 m and 10.3 % above 2,600 m. Its percentiles come out equal in almost all the bands and are not used.",
    "tool": "region_stats",
    "csv": "data/zones_MSAVI2_Sentinel-2_mean_2017-04-01_2023-03-31.csv",
    "png": "files/zones_MSAVI2_Sentinel-2_mean_2017-04-01_2023-03-31.png",
@@ -763,6 +787,9 @@
     24,
     26
    ],
+   "region_labels": {
+    "retamar": "Summit broom scrub"
+   },
    "manual": [
     {
      "variable": "MSAVI2",
@@ -782,8 +809,8 @@
    "id": "r11",
    "kind": "chart",
    "chart": "table",
-   "title": "Imágenes de Landsat válidas en cada primavera (1985-2025)",
-   "caption": "Imágenes y observaciones válidas del 15 de abril al 30 de junio de cada año (sin el filtro de altitud): no hay ninguna en 21 de los 41 años (1985-1993, 1996-1999, 2004-2006 y 2008-2012). Por eso las tendencias solo usan Landsat 8/9 desde 2013.",
+   "title": "Valid Landsat images in each spring (1985-2025)",
+   "caption": "Valid images and observations from 15 April to 30 June of each year (without the elevation filter): there are none in 21 of the 41 years (1985-1993, 1996-1999, 2004-2006 and 2008-2012). So the trends use only Landsat 8/9 from 2013.",
    "tool": "image_count",
    "csv": "data/image_count_MSAVI2_Landsat_annual_1985-01-01_2025-12-31.csv",
    "png": "files/image_count_MSAVI2_Landsat_annual_1985-01-01_2025-12-31.png",
@@ -831,6 +858,9 @@
     21,
     24
    ],
+   "region_labels": {
+    "retamar": "Summit broom scrub"
+   },
    "manual": [
     {
      "variable": "MSAVI2",
@@ -850,133 +880,133 @@
  "files": [
   {
    "path": "data/MSAVI2_Landsat_annual_mean_1994-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Verdor de primavera del retamar cada año (MSAVI2 de Landsat, 1994-2025)",
+   "title": "Table (CSV): Spring greenness of the broom scrub each year (MSAVI2 of Landsat, 1994-2025)",
    "type": "CSV",
    "bytes": 2619
   },
   {
    "path": "files/MSAVI2_Landsat_annual_mean_1994-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Verdor de primavera del retamar cada año (MSAVI2 de Landsat, 1994-2025)",
+   "title": "Chart (PNG): Spring greenness of the broom scrub each year (MSAVI2 of Landsat, 1994-2025)",
    "type": "PNG",
    "bytes": 65167
   },
   {
    "path": "data/trend_MSAVI2_Landsat_annual_2013-01-01_2025-12-31_hamed-rao.csv",
-   "title": "Table (CSV): Tendencia del verdor de primavera de 2013 a 2025 (MSAVI2 de Landsat 8/9)",
+   "title": "Table (CSV): Trend of spring greenness from 2013 to 2025 (MSAVI2 of Landsat 8/9)",
    "type": "CSV",
    "bytes": 357
   },
   {
    "path": "files/trend_MSAVI2_Landsat_annual_2013-01-01_2025-12-31_hamed-rao.png",
-   "title": "Chart (PNG): Tendencia del verdor de primavera de 2013 a 2025 (MSAVI2 de Landsat 8/9)",
+   "title": "Chart (PNG): Trend of spring greenness from 2013 to 2025 (MSAVI2 of Landsat 8/9)",
    "type": "PNG",
    "bytes": 41757
   },
   {
    "path": "files/trend_MSAVI2_Landsat_annual_slope.png",
-   "title": "Figure (PNG): Dónde pierde verdor el retamar (pendiente de Sen del MSAVI2 de primavera, 2013-2025)",
+   "title": "Figure (PNG): Where the broom scrub loses greenness (Sen's slope of the spring MSAVI2, 2013-2025)",
    "type": "PNG",
    "bytes": 216800
   },
   {
    "path": "data/areas_MSAVI2_Landsat_trend_2013-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Superficie del retamar que pierde, gana o no cambia de verdor (2013-2025)",
+   "title": "Table (CSV): Area of the broom scrub that loses, gains or does not change in greenness (2013-2025)",
    "type": "CSV",
    "bytes": 396
   },
   {
    "path": "files/areas_MSAVI2_Landsat_trend_2013-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Superficie del retamar que pierde, gana o no cambia de verdor (2013-2025)",
+   "title": "Chart (PNG): Area of the broom scrub that loses, gains or does not change in greenness (2013-2025)",
    "type": "PNG",
    "bytes": 27846
   },
   {
    "path": "data/anomalies_MSAVI2_Sentinel-2_monthly_2017-04-01_2026-10-31.csv",
-   "title": "Table (CSV): Verdor de cada mes y sus anomalías (MSAVI2 de Sentinel-2, 2017-2026)",
+   "title": "Table (CSV): Greenness of each month and its anomalies (MSAVI2 of Sentinel-2, 2017-2026)",
    "type": "CSV",
    "bytes": 20202
   },
   {
    "path": "files/anomalies_MSAVI2_Sentinel-2_monthly_2017-04-01_2026-10-31.png",
-   "title": "Chart (PNG): Verdor de cada mes y sus anomalías (MSAVI2 de Sentinel-2, 2017-2026)",
+   "title": "Chart (PNG): Greenness of each month and its anomalies (MSAVI2 of Sentinel-2, 2017-2026)",
    "type": "PNG",
    "bytes": 41780
   },
   {
    "path": "data/anomalies_MSAVI2_Landsat_annual_2013-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Anomalías del verdor de primavera de cada año (MSAVI2 de Landsat 8/9, 2013-2025)",
+   "title": "Table (CSV): Anomalies of the spring greenness of each year (MSAVI2 of Landsat 8/9, 2013-2025)",
    "type": "CSV",
    "bytes": 2353
   },
   {
    "path": "files/anomalies_MSAVI2_Landsat_annual_2013-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Anomalías del verdor de primavera de cada año (MSAVI2 de Landsat 8/9, 2013-2025)",
+   "title": "Chart (PNG): Anomalies of the spring greenness of each year (MSAVI2 of Landsat 8/9, 2013-2025)",
    "type": "PNG",
    "bytes": 35414
   },
   {
    "path": "data/SPEI12_SPEIbase_monthly_mean_1990-01-01_2024-12-31.csv",
-   "title": "Table (CSV): Sequía de 12 meses en el parque (SPEI12 de SPEIbase, 1990-2024)",
+   "title": "Table (CSV): 12-month drought in the park (SPEI12 of SPEIbase, 1990-2024)",
    "type": "CSV",
    "bytes": 37337
   },
   {
    "path": "files/SPEI12_SPEIbase_monthly_mean_1990-01-01_2024-12-31.png",
-   "title": "Chart (PNG): Sequía de 12 meses en el parque (SPEI12 de SPEIbase, 1990-2024)",
+   "title": "Chart (PNG): 12-month drought in the park (SPEI12 of SPEIbase, 1990-2024)",
    "type": "PNG",
    "bytes": 108081
   },
   {
    "path": "data/CWD_TerraClimate_annual_sum_1990-01-01_2024-12-31.csv",
-   "title": "Table (CSV): Déficit hídrico de cada año en el retamar (CWD de TerraClimate, 1990-2024)",
+   "title": "Table (CSV): Water deficit of each year in the broom scrub (CWD of TerraClimate, 1990-2024)",
    "type": "CSV",
    "bytes": 3153
   },
   {
    "path": "files/CWD_TerraClimate_annual_sum_1990-01-01_2024-12-31.png",
-   "title": "Chart (PNG): Déficit hídrico de cada año en el retamar (CWD de TerraClimate, 1990-2024)",
+   "title": "Chart (PNG): Water deficit of each year in the broom scrub (CWD of TerraClimate, 1990-2024)",
    "type": "PNG",
    "bytes": 95365
   },
   {
    "path": "data/PRECIP_ERA5-Land_annual_sum_1990-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Precipitación de cada año en el retamar (ERA5-Land, 1990-2025)",
+   "title": "Table (CSV): Precipitation of each year in the broom scrub (ERA5-Land, 1990-2025)",
    "type": "CSV",
    "bytes": 3236
   },
   {
    "path": "files/PRECIP_ERA5-Land_annual_sum_1990-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Precipitación de cada año en el retamar (ERA5-Land, 1990-2025)",
+   "title": "Chart (PNG): Precipitation of each year in the broom scrub (ERA5-Land, 1990-2025)",
    "type": "PNG",
    "bytes": 83462
   },
   {
    "path": "data/zones_MSAVI2_Sentinel-2_mean_2017-04-01_2023-03-31.csv",
-   "title": "Table (CSV): Variación del verdor entre años por franjas de altitud (MSAVI2 de Sentinel-2, 2017-2023)",
+   "title": "Table (CSV): Variation of greenness between years by elevation band (MSAVI2 of Sentinel-2, 2017-2023)",
    "type": "CSV",
    "bytes": 731
   },
   {
    "path": "files/zones_MSAVI2_Sentinel-2_mean_2017-04-01_2023-03-31.png",
-   "title": "Chart (PNG): Variación del verdor entre años por franjas de altitud (MSAVI2 de Sentinel-2, 2017-2023)",
+   "title": "Chart (PNG): Variation of greenness between years by elevation band (MSAVI2 of Sentinel-2, 2017-2023)",
    "type": "PNG",
    "bytes": 66723
   },
   {
    "path": "data/image_count_MSAVI2_Landsat_annual_1985-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Imágenes de Landsat válidas en cada primavera (1985-2025)",
+   "title": "Table (CSV): Valid Landsat images in each spring (1985-2025)",
    "type": "CSV",
    "bytes": 3069
   },
   {
    "path": "files/image_count_MSAVI2_Landsat_annual_1985-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Imágenes de Landsat válidas en cada primavera (1985-2025)",
+   "title": "Chart (PNG): Valid Landsat images in each spring (1985-2025)",
    "type": "PNG",
    "bytes": 62731
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

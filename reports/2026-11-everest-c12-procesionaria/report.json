@@ -1,29 +1,30 @@
 {
  "schema": 1,
  "id": "2026-11-everest-c12-procesionaria",
- "title": "¿Se puede cartografiar cada invierno la defoliación de los pinares por la procesionaria con satélite, separándola de la sequía, para decidir qué rodales tratar?",
+ "lang": "en",
+ "title": "Can the defoliation of pine forests by the pine processionary moth be mapped each winter from the satellite, separating it from drought?",
  "question": null,
- "summary": "Resultados principales (caso parcial). El satélite sí ve la defoliación por procesionaria, pero la señal es débil para decidir rodal a rodal. En los 195 rodales de pinar del seguimiento de la Junta de Andalucía (COPLAS) de los dos parques, la caída del verdor de otoño a final de invierno (NDVI de MODIS, comparada con la historia de cada rodal) es mayor cuanto mayor es el grado de infestación de 2001-2015: de una anomalía mediana de +0,01 en los rodales sin daño a −0,71 en el grado 4 y −1,44 en el grado 5. Pero solo separa los rodales con daño (grado 3 o más) de los sanos en el 66 % de los pares (AUC 0,665; 0,714 para el grado 4 o más). Funciona en los brotes grandes: en el de 2011-2012 de Sierra Nevada, con la mitad de los rodales en grado 3 o más, el mapa de caída invernal coincide con el de daños y la zona más dañada bajó 6,2 desviaciones (MAD) respecto a un pinar sano y volvió a su referencia en 1,4 años; en otros años con daños (2004, 2005) el satélite no los separa. Con el umbral práctico (anomalía de −1,5 o menos), 1 de cada 4-5 avisos acierta (22 %, frente al 12 % de rodales dañados de base) y se marca como sospechoso al 10 % de los rodales sanos. La sequía de verano se separa (la caída de verano no crece con el grado y la de invierno se recupera en primavera igual en todos los grados), pero los inviernos fríos bajan todo el pinar de Sierra Nevada a la vez. Landsat no mejora a MODIS y Sentinel-2, que da mapas a 10-20 m, no se ha podido calibrar: no hay datos de campo COPLAS abiertos posteriores a 2015. Medidas propuestas para los gestores (deducidas de estos resultados, sin evaluar su coste): (1) pedir a la Consejería los grados COPLAS de 2016-2026 y los rodales tratados (Btk, trampas) y con cajas nido, para calibrar Sentinel-2 y medir si los tratamientos funcionan (comparación tratado frente a no tratado antes y después); (2) mientras tanto, usar la tabla anual de anomalías por rodal de MODIS como lista de rodales a revisar en campo cada marzo; y (3) no usar el mapa de Sentinel-2 como único criterio para tratar.",
- "answer": "1. Qué se ha medido. Los rodales son los del Plan de Lucha Integrada contra la Procesionaria del Pino de la Junta de Andalucía (COPLAS; Ros-Candeira et al. 2019), con su polígono y su grado de infestación de 0 a 5 de cada campaña, evaluado de final de invierno a principio de primavera. Se usaron los que tienen al menos la mitad dentro del parque: 171 en Sierra Nevada (22.888 ha) y 24 en la Sierra de las Nieves (9.566 ha). Para cada rodal e invierno se calculó la caída del verdor (NDVI medio de febrero-marzo menos el de octubre-noviembre) y se comparó con la propia historia del rodal (anomalía z robusta), como en el diseño de «defoliación de invierno» de Otsu et al. (2018) y Pérez-Romero et al. (2019), en serie. Las cifras de MODIS son las del recálculo con MonitorEO 0.3.100, que reduce MODIS en su malla nativa (antes, en una malla UTM de 250 m que mezclaba píxeles vecinos): las anomalías de las dos versiones tienen ρ = 0,96 y las conclusiones no cambian.\n\n2. La caída invernal crece con el grado de infestación (MODIS, 2001-2015, 2.392 rodal-invierno). La anomalía mediana es +0,013 en el grado 0, −0,048 en el 1, −0,353 en el 2, −0,624 en el 3, −0,707 en el 4 y −1,436 en el 5 (Spearman ρ = −0,181). La separación de los rodales con grado 3 o más frente a los de 0 o 1 es AUC 0,665 (0,714 para el grado 4 o más): 0,675 en Sierra Nevada (267 casos con grado 3 o más) y 0,593 en la Sierra de las Nieves (p = 0,09, solo 19 casos), donde no se puede afirmar que funcione. El grado del año Y casa mejor con el invierno que acaba en Y (ρ = −0,181) que con el anterior (−0,116) o el siguiente (−0,084): la fecha es coherente con la evaluación de final de invierno. Restar a cada rodal la media del parque en ese invierno empeora la separación (AUC 0,611).\n\n3. La señal está en los brotes y en los rodales grandes. Entre rodales de Sierra Nevada de un mismo invierno, la correlación con el grado es clara en los años de brote (2012: ρ = −0,40; 2011: −0,31) y nula en otros con daños (2004: −0,03, con un tercio de los rodales en grado 3 o más). Sin 2012, el AUC baja a 0,647, y sin 2011 y 2012 a 0,606. Por tamaño del rodal: 0,697 en los de 35 píxeles de MODIS o más, 0,620 en los de menos de 35 y 0,610 en los de menos de 20 (unas 125 ha; p bilateral 0,03 con 35 casos): siguen siendo los de menos señal, pero con la malla nativa ya no se puede decir que el método no sirva en ellos (lo decía la revisión con la versión anterior, AUC 0,551). Los p-valores tratan los rodal-invierno como independientes, aunque son los mismos rodales año tras año: están inflados y solo orientan.\n\n4. Un umbral para priorizar visitas, no para tratar. Con una anomalía de −1,5 o menos, la sensibilidad es 0,22 y la especificidad 0,90: se marca como sospechoso al 10 % de los rodales sanos y acierta en el 21,6 % de los avisos (1 de cada 4-5), frente al 12 % de rodales con grado 3 o más de base. Con −1, acierta en el 20,2 %.\n\n5. El brote de 2011-2012 en Sierra Nevada. Zona afectada: 34 rodales con grado 4 o más en 2012 (5.531 ha); control: 22 rodales con grado 0 en 2012 y 0 o 1 en 2011 (2.243 ha). Con las métricas de Marcos et al. (2023) sobre el NDVI mensual de MODIS de 2002-2016 (referencia de 5 años), la diferencia afectada − control cae 6,16 MAD, con una z mínima de −2,46 el primer año; su inflexión es en febrero de 2012 y vuelve a la referencia en 1,42 años (mayo de 2013), con el 90,4 % recuperado. Pero la mitad de esa diferencia viene del control: la zona afectada cae un 8,7 % mientras el control sube un 9,6 % ese invierno, y el control es un pinar más ralo (NDVI de referencia 0,43 frente a 0,61) y más bajo (altitudes medias de sus rodales de 1.499 a 1.897 m, frente a 1.659 a 2.063 m). En la diferencia de MODIS hay caídas parecidas, más cortas, en los inviernos de 2009 y 2010 (causa no comprobada): la señal no es exclusiva de la procesionaria. Landsat ve el brote más débil (−3,45 MAD, vuelta a la referencia en 1,0 años), porque entre mayo de 2012 y marzo de 2013 no hay Landsat y en el invierno de 2012 solo hay Landsat 7 con bandeado.\n\n6. Frío, nieve y sequía. La recuperación de primavera no depende del grado (ρ = −0,014, p = 0,49) y la caída de verano casi tampoco: la señal de la procesionaria es invernal y transitoria, y la sequía de verano va por otro lado. Pero en Sierra Nevada, cuanto más frío el invierno (temperatura mínima de diciembre-febrero de ERA5-Land), mayor la caída del NDVI de todo el pinar (ρ = 0,47, p = 0,016, 26 inviernos), sin relación con el grado medio de COPLAS (ρ = 0,01): por eso cada rodal se compara con su propia historia y no con el resto del parque. En la Sierra de las Nieves, tras veranos más secos (déficit hídrico de TerraClimate alto) el grado medio del invierno siguiente fue menor (ρ = −0,77, p = 0,0007, 15 años) y la caída invernal también (ρ = 0,57, p = 0,0028): una asociación, no una causa comprobada.\n\n7. Landsat no mejora a MODIS. Landsat 5/7 a 60 m (2004-2015, 1.977 rodal-invierno) da con el NDVI un AUC de 0,626 y con el umbral −1,5 solo detecta el 7,6 % de los rodales dañados; con el LSWI no hay señal (AUC 0,544, anomalía casi nula en todos los grados), aunque en otros pinares los índices de onda corta de Landsat sí estimaron la defoliación (Otsu et al. 2018; Pérez-Romero et al. 2019), sin compararlos con MODIS. En montaña con nieve, la diferencia otoño-final de invierno de esos índices parece dominada por la humedad y la nieve (hipótesis no comprobada).\n\n8. Sentinel-2 da mapas, sin calibrar. En el invierno 2025-2026, de 23.720 ha de pinar de Sierra Nevada con dato, el NDVI de 20 m cayó 0,15 o más en 1.232,7 ha (5,2 %) y entre 0,10 y 0,15 en 1.451,8 ha (6,1 %), con una mediana de −0,026; por rodal, la mediana de los rodales tiene un 7,4 % de su superficie con una caída de 0,10 o más y el máximo, un 83,1 %. Pero sus caídas concuerdan poco con MODIS (ρ entre 0,14 y 0,24 por rodal e invierno) y entre índices (NDVI con LSWI −0,05; NDVI con NBR 0,18; sí NDVI con CLre, 0,89, y NBR con LSWI, 0,87), y los inviernos con más rodales en alerta no coinciden: con Sentinel-2, 2022 (47 de 171), 2024 (46) y 2018 (38); con MODIS, 2025 (16), 2019 (14) y 2018 (9). Probablemente influyen los restos de nieve, las sombras de umbría y el sol bajo de invierno. Sin datos de campo de ese invierno no se puede decir cuánto es procesionaria.",
- "method": "Rodales y verdad de campo: conjunto de datos COPLAS (Junta de Andalucía) del IPT de GBIF España (DOI 10.15470/s1mxjb, CC BY 4.0, 35,3 MB, descargado el 2026-11-28), con el polígono y el grado 0-5 de cada rodal y campaña; se guardaron los rodales con al menos la mitad dentro del polígono de la WDPA de cada parque (171 en Sierra Nevada y 24 en la Sierra de las Nieves). Estos rodales son la máscara de pinar (CORINE «trees» incluye encinares y robledales). La campaña del año Y se interpreta como el invierno que acaba en Y (lo apoya el desfase).\n\nHerramientas de MonitorEO (0.3.98 y, para la serie de MODIS por rodal y su BACI, 0.3.100): image_count del NDVI de Sentinel-2 mensual de 2017-10 a 2026-06 sobre el arbolado de CORINE 2018 de cada parque, con el filtro de nieve por NDSI 0,4 (en Sierra Nevada, de octubre a marzo, entre 4,6 y 6,3 observaciones válidas por píxel y mes; en la Sierra de las Nieves, entre 5,6 y 7,7); time_series mensual (mediana) por rodal del NDVI de MODIS (MOD13Q1, 2000-03 a 2026-06; quita los píxeles con la marca de nieve de su QA, pero no admite el umbral por NDSI), del NDVI, CLre, NBR y LSWI de Sentinel-2 (2017-04 a 2026-06, a 30 m, NDSI 0,4) y del NDVI y LSWI de Landsat 5/7 (2003-2016, a 60 m, armonizado, con Landsat 7 y NDSI 0,4); recovery_metrics (Marcos et al. 2023) con el NDVI mensual de MODIS y de Landsat de 2002-2016, evento el 2011-12-01, referencia de 5 años y BACI afectada − control; compare_map y download_comparison del NDVI (mediana de febrero-marzo menos la de octubre-noviembre) sobre el pinar COPLAS (Sentinel-2 2025-2026 de Sierra Nevada a 20 m, EPSG:25830); time_series de la temperatura mínima de ERA5-Land y del déficit hídrico (CWD) de TerraClimate de cada parque. TerraClimate no tiene datos de 2025 en la copia de Earth Engine, y se dejaron fuera. Ninguna llamada devolvió avisos (warnings).\n\nCálculos fuera de MonitorEO (Python): caída invernal = media de febrero-marzo (Y) − media de octubre-noviembre (Y−1); recuperación de primavera = mayo-junio (Y) − octubre-noviembre (Y−1); caída estival = julio-agosto (Y) − mayo-junio (Y); anomalía = (caída − mediana del rodal) / (1,4826 · MAD del rodal). Validación de 2001 a 2015 con el grado del mismo invierno: Spearman, AUC (Mann-Whitney) del grado 3 o más frente a 0 o 1 y sensibilidad, especificidad y aciertos entre los avisos de varios umbrales. Superficie por clases y por rodal del mapa de Sentinel-2 de 2025-2026; correlaciones del clima de cada parque con la caída y el grado medio.",
+ "summary": "Main results (partial case). The satellite does see the defoliation by the processionary moth, but the signal is weak stand by stand. In the 195 pine stands of the monitoring of the Junta de Andalucía (the regional government; COPLAS) in the two parks, the drop of greenness from autumn to late winter (MODIS NDVI, compared with the history of each stand) is larger the higher the infestation degree of 2001-2015: from a median anomaly of +0.013 in the stands without damage to −0.707 in degree 4 and −1.436 in degree 5. But it separates the damaged stands (degree 3 or more) from the healthy ones in only 66 % of the pairs (AUC 0.665; 0.714 for degree 4 or more). It works in large outbreaks: in that of 2011-2012 in Sierra Nevada, with half of the stands in degree 3 or more, the map of the winter drop matches that of the damage, and the most damaged zone fell 6.16 deviations (MAD) against a healthy pine forest and returned to its reference in 1.42 years, although half of that difference comes from a rise of the control; in other years with damage (2004, 2005) the satellite does not separate them. With an anomaly threshold of −1.5 or less, 1 in every 4-5 alerts is right (21.6 %, against a base rate of 12 % of damaged stands) and 10 % of the healthy stands are flagged as suspicious. Summer drought is separated (the summer drop barely changes with the degree, and the winter drop recovers in spring equally in all degrees), but cold winters lower the whole pine forest of Sierra Nevada at once. Landsat does not improve on MODIS, and Sentinel-2, which gives maps at 10-20 m, could not be calibrated: there are no open COPLAS field data after 2015 and its drops agree poorly with those of MODIS. Neither could the effect of the treatments be measured (there are no open records of treated stands) nor the relict Scots pine forests be separated.",
+ "answer": "1. What was measured. The stands are those of the Integrated Pest Management Plan against the Pine Processionary Moth of the Junta de Andalucía (COPLAS; Ros-Candeira et al. 2019), with their polygon and their infestation degree from 0 to 5 in each campaign, assessed from late winter to early spring. Those with at least half of their area inside the park were used: 171 in Sierra Nevada (22,888 ha) and 24 in the Sierra de las Nieves (9,566 ha). For each stand and winter, the drop of greenness (mean NDVI of February-March minus that of October-November) was computed and compared with the stand's own history (robust z anomaly), as in the «winter defoliation» design of Otsu et al. (2018) and Pérez-Romero et al. (2019), as a series. The MODIS NDVI is reduced on its native sinusoidal grid, one value per MODIS pixel.\n\n2. The winter drop grows with the infestation degree (MODIS, 2001-2015, 2,392 stand-winters). The median anomaly is +0.013 in degree 0, −0.048 in 1, −0.353 in 2, −0.624 in 3, −0.707 in 4 and −1.436 in 5 (Spearman ρ = −0.181). The separation of the stands with degree 3 or more from those with 0 or 1 is AUC 0.665 (0.714 for degree 4 or more): 0.675 in Sierra Nevada (267 cases with degree 3 or more) and 0.593 in the Sierra de las Nieves (p = 0.09, only 19 cases), where it cannot be stated that it works. The degree of year Y matches the winter ending in Y (ρ = −0.181) better than the previous one (−0.116) or the next one (−0.084): the date is consistent with the late-winter assessment. Subtracting from each stand the mean of the park in that winter worsens the separation (AUC 0.611).\n\n3. The signal is in the outbreaks and in the large stands. Among the stands of Sierra Nevada in the same winter, the correlation with the degree is clear in the outbreak years (2012: ρ = −0.40; 2011: −0.31) and nil in other years with damage (2004: −0.03, with a third of the stands in degree 3 or more). Without 2012, the AUC drops to 0.647, and without 2011 and 2012 to 0.606. By stand size: 0.697 in those of 35 MODIS pixels or more, 0.620 in those of fewer than 35 and 0.610 in those of fewer than 20 (about 125 ha; two-sided p 0.03 with 35 cases): the small stands are those with the least signal. The p-values treat the stand-winters as independent, although they are the same stands year after year: they are inflated and only indicative.\n\n4. A threshold only ranks the stands. With an anomaly of −1.5 or less, the sensitivity is 0.22 and the specificity 0.90: 10 % of the healthy stands are flagged as suspicious and 21.6 % of the alerts are right (1 in every 4-5), against a base rate of 12 % of stands with degree 3 or more. With −1, 20.2 % are right. Most alerts are stands without damage.\n\n5. The outbreak of 2011-2012 in Sierra Nevada. Affected zone: 34 stands with degree 4 or more in 2012 (5,531 ha); control: 22 stands with degree 0 in 2012 and 0 or 1 in 2011 (2,243 ha). With the metrics of Marcos et al. (2023) on the monthly MODIS NDVI of 2002-2016 (5-year reference), the affected − control difference falls 6.16 MAD, with a minimum z of −2.46 in the first year; its inflection is in February 2012 and it returns to the reference in 1.42 years (May 2013), with 90.4 % recovered. But half of that difference comes from the control: the affected zone falls by 8.7 % while the control rises by 9.6 % that winter, and the control is a sparser pine forest (reference NDVI 0.429 against 0.611) and lower (mean elevations of its stands from 1,499 to 1,897 m, against 1,659 to 2,063 m). In the MODIS difference there are similar, shorter drops in the winters of 2009 and 2010 (cause not checked): the signal is not exclusive to the processionary moth. Landsat sees the outbreak more weakly (−3.45 MAD, return to the reference in 1.0 years), because between May 2012 and March 2013 there is no Landsat and in the winter of 2012 there is only Landsat 7 with striping.\n\n6. Cold, snow and drought. The spring recovery does not depend on the degree (ρ = −0.014, p = 0.49) and the summer drop hardly does either: the signal of the processionary moth is wintry and transient, and summer drought goes its own way. But in Sierra Nevada, the colder the winter (minimum temperature of December-February of ERA5-Land), the larger the NDVI drop of the whole pine forest (ρ = 0.47, p = 0.016, 26 winters), with no relationship with the mean COPLAS degree (ρ = 0.01): that is why each stand is compared with its own history and not with the rest of the park. In the Sierra de las Nieves, after drier summers (high water deficit of TerraClimate) the mean degree of the following winter was lower (ρ = −0.77, p = 0.0007, 15 years) and so was the winter drop (ρ = 0.57, p = 0.0028): an association, not a proven cause.\n\n7. Landsat does not improve on MODIS. Landsat 5/7 at 60 m (2004-2015, 1,977 stand-winters) gives with NDVI an AUC of 0.626 and with the threshold −1.5 it detects only 7.6 % of the damaged stands; with LSWI there is no signal (AUC 0.544, anomaly almost nil in all degrees), although in other pine forests the shortwave infrared indices of Landsat did estimate defoliation (Otsu et al. 2018; Pérez-Romero et al. 2019), without comparing them with MODIS. In mountains with snow, the autumn-late winter difference of those indices seems dominated by moisture and snow (hypothesis not checked).\n\n8. Sentinel-2 gives maps, not calibrated. In the winter 2025-2026, of 23,720 ha of pine forest of Sierra Nevada with data, the 20 m NDVI fell by 0.15 or more in 1,232.7 ha (5.2 %) and by between 0.10 and 0.15 in 1,451.8 ha (6.1 %), with a median of −0.026; by stand, the median stand has 7.4 % of its area with a drop of 0.10 or more and the maximum, 83.1 %. But its drops agree poorly with MODIS (ρ between 0.14 and 0.24 by stand and winter) and between indices (NDVI with LSWI −0.05; NDVI with NBR 0.18; but NDVI with CLre, 0.89, and NBR with LSWI, 0.87), and the winters with most stands on alert do not coincide: with Sentinel-2, 2022 (47 of 171), 2024 (46) and 2018 (38); with MODIS, 2025 (16), 2019 (14) and 2018 (9). Remains of snow, the shadows of north-facing slopes and the low winter sun probably play a part. Without field data of that winter it cannot be said how much of it is the processionary moth.",
+ "method": "Stands and ground truth: the COPLAS dataset (Junta de Andalucía) from the IPT of GBIF Spain (DOI 10.15470/s1mxjb, CC BY 4.0, 35.3 MB, downloaded on 2026-11-28), with the polygon and the degree 0-5 of each stand and campaign; the stands with at least half of their area inside the WDPA polygon of each park were kept (171 in Sierra Nevada and 24 in the Sierra de las Nieves). These stands are the pine forest mask (CORINE «trees» includes holm oak and oak forests). The campaign of year Y is interpreted as the winter ending in Y (the lag supports it).\n\nTools of MonitorEO: image_count of the monthly Sentinel-2 NDVI from 2017-10 to 2026-06 over the CORINE 2018 woodland of each park, with the snow filter by NDSI 0.4 (in Sierra Nevada, from October to March, between 4.6 and 6.3 valid observations per pixel and month; in the Sierra de las Nieves, between 5.6 and 7.7); monthly time_series (median) by stand of the MODIS NDVI (MOD13Q1, 2000-03 to 2026-06, reduced on its native sinusoidal grid; it removes the pixels with the snow flag of its QA, but does not accept the NDSI threshold), of the NDVI, CLre, NBR and LSWI of Sentinel-2 (2017-04 to 2026-06, at 30 m, NDSI 0.4) and of the NDVI and LSWI of Landsat 5/7 (2003-2016, at 60 m, harmonized, with Landsat 7 and NDSI 0.4); recovery_metrics (Marcos et al. 2023) with the monthly NDVI of MODIS and of Landsat of 2002-2016, event on 2011-12-01, 5-year reference and BACI affected − control; compare_map and download_comparison of NDVI (median of February-March minus that of October-November) over the COPLAS pine forest (Sentinel-2 2025-2026 of Sierra Nevada at 20 m, EPSG:25830); time_series of the minimum temperature of ERA5-Land and of the water deficit (CWD) of TerraClimate of each park. TerraClimate has no data for 2025 in the copy of Earth Engine, and they were left out. No call returned warnings.\n\nComputations outside MonitorEO (Python): winter drop = mean of February-March (Y) − mean of October-November (Y−1); spring recovery = May-June (Y) − October-November (Y−1); summer drop = July-August (Y) − May-June (Y); anomaly = (drop − median of the stand) / (1.4826 · MAD of the stand). Validation from 2001 to 2015 with the degree of the same winter: Spearman, AUC (Mann-Whitney) of degree 3 or more against 0 or 1, and sensitivity, specificity and share of correct alerts of several thresholds. Area by classes and by stand of the Sentinel-2 map of 2025-2026; correlations of the climate of each park with the drop and the mean degree.",
  "sections": [
   {
-   "title": "Lo que no se ha comprobado y las limitaciones",
-   "text": "Estado: parcial. No se pudo medir el efecto de los tratamientos ni de las cajas nido (no hay registros abiertos de rodales tratados), ni separar los pinares relictos de Pinus sylvestris nevadensis (COPLAS solo dice «Pinus spp.»), y Sentinel-2 no está calibrado con datos de campo (no hay COPLAS abierto después de 2015).\n\nComprobado: la fuente de campo es oficial y abierta (COPLAS; su artículo de datos verificado con scite), la fecha es coherente (el grado casa con el invierno de la campaña), el lugar también (rodales recortados con el polígono de la WDPA) y cada cifra sale de una tabla o de una respuesta de MonitorEO guardada.\n\nSeñal débil fuera de los brotes (AUC 0,665; 1 de cada 4-5 avisos acierta con el umbral −1,5). Los p-valores de las correlaciones de rodal-invierno no tienen en cuenta que se repiten los rodales y los inviernos: están inflados. MODIS (250 m) mezcla los rodales pequeños y sus bordes. La nieve, el frío y el sol bajo dominan la variación del invierno de un año a otro; la anomalía de cada rodal frente a su historia lo mitiga, pero no lo quita, y las heladas o la sequía de invierno darían la misma señal. El control del brote de 2012 es más bajo y más ralo que la zona afectada.\n\nLandsat: no hay imágenes entre el 2012-05-05 y el 2013-03-18, el invierno 2011-2012 solo tiene Landsat 7 con bandeado y las series se hicieron a 60 m para ahorrar cuota; no se contaron sus imágenes válidas. COPLAS es una estimación visual por rodal (0-5), revisada por un técnico solo en los grados 3 o más. La Sierra de las Nieves tiene pocos rodales (24) y pocos casos de daño (19 rodal-año con grado 3 o más).\n\nLo que haría falta: los grados COPLAS de 2016-2026, los rodales tratados (Btk, trampas) y las cajas nido de los dos parques (Junta de Andalucía, Plan de Lucha Integrada contra la Procesionaria; equipos de los parques), para calibrar Sentinel-2 y comparar tratados y no tratados antes y después (recovery_metrics con pares); el Mapa Forestal de España, para separar las especies de pino; ICP Forests (nivel I/II, con solicitud). En MonitorEO, una anomalía estacional por rodal y la detección de cambios por píxel harían este cálculo en una llamada."
+   "title": "What has not been checked, and the limitations",
+   "text": "Status: partial. The effect of the treatments and of the nest boxes could not be measured (there are no open records of treated stands), nor could the relict forests of Pinus sylvestris nevadensis be separated (COPLAS only says «Pinus spp.»), and Sentinel-2 has not been calibrated with field data (there is no open COPLAS after 2015).\n\nChecked: the field source is official and open (COPLAS; its data paper verified with scite), the date is consistent (the degree matches the winter of the campaign), so is the place (stands clipped with the WDPA polygon), and each figure comes from a table or from a saved response of MonitorEO.\n\nWeak signal outside the outbreaks (AUC 0.665; 1 in every 4-5 alerts is right with the threshold −1.5). The p-values of the stand-winter correlations do not take into account that stands and winters are repeated: they are inflated. MODIS (250 m) mixes small stands and their edges. Snow, cold and low sun dominate the winter variation from one year to the next; the anomaly of each stand against its history mitigates it but does not remove it, and frosts or winter drought would give the same signal. The control of the 2012 outbreak is lower and sparser than the affected zone.\n\nLandsat: there are no images between 2012-05-05 and 2013-03-18, the winter 2011-2012 only has Landsat 7 with striping, and the series were made at 60 m to save quota; its valid images were not counted. COPLAS is a visual estimate by stand (0-5), reviewed by a technician only in degrees 3 or more. The Sierra de las Nieves has few stands (24) and few cases of damage (19 stand-years with degree 3 or more).\n\nData that would be needed to check it: the COPLAS degrees of 2016-2026, the treated stands (Btk, traps) and the nest boxes of both parks (Junta de Andalucía, Integrated Pest Management Plan against the Pine Processionary Moth; park teams), to calibrate Sentinel-2 and to compare treated and untreated stands before and after (recovery_metrics with pairs); the Spanish Forest Map (Mapa Forestal de España), to separate the pine species; ICP Forests (level I/II, on request). In MonitorEO, a seasonal anomaly by stand and per-pixel change detection would do this computation in one call."
   },
   {
-   "title": "Qué dice la literatura",
-   "text": "La procesionaria es una amenaza creciente para los pinares relictos de pino silvestre de Sierra Nevada con el calentamiento (Hódar et al. 2003), y su defoliación sigue a las temperaturas mínimas del invierno en los bosques de montaña mediterráneos (Gazol et al. 2019). Otsu et al. (2018), en Cataluña, y Pérez-Romero et al. (2019), en Andalucía, estimaron la defoliación con la diferencia de índices de Landsat entre antes y después del invierno, y los de onda corta (MSI, NDII, parecido al LSWI) fueron los mejores; aquí, en montaña con nieve, el LSWI de Landsat no tiene señal y MODIS funciona mejor. Los datos de campo son los de Ros-Candeira et al. (2019), y las métricas del brote, las de Marcos et al. (2023).\n\nGazol, A., Hernández, R., Camarero, J. J., et al. (2019). Patterns and drivers of pine processionary moth defoliation in Mediterranean mountain forests. Frontiers in Ecology and Evolution, 7, 458. https://doi.org/10.3389/fevo.2019.00458\n\nHódar, J. A., Castro, J., & Zamora, R. (2003). Pine processionary caterpillar Thaumetopoea pityocampa as a new threat for relict Mediterranean Scots pine forests under climatic warming. Biological Conservation, 110, 123-129. https://doi.org/10.1016/S0006-3207(02)00183-0\n\nMarcos, B., Gonçalves, J., Alcaraz-Segura, D., Cunha, M., & Honrado, J. P. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment, 286, 113441. https://doi.org/10.1016/j.rse.2022.113441\n\nOtsu, K., Pla, M., Vayreda, J., et al. (2018). Calibrating the severity of forest defoliation by pine processionary moth with Landsat and UAV imagery. Sensors, 18, 3278. https://doi.org/10.3390/s18103278\n\nPérez-Romero, J., Navarro-Cerrillo, R. M., Palacios-Rodríguez, G., et al. (2019). Improvement of remote sensing-based assessment of defoliation of Pinus spp. caused by Thaumetopoea pityocampa Denis and Schiffermüller and related environmental drivers in southeastern Spain. Remote Sensing, 11, 1736. https://doi.org/10.3390/rs11141736\n\nRos-Candeira, A., Pérez-Luque, A. J., Suárez-Muñoz, M., et al. (2019). Dataset of occurrence and incidence of pine processionary moth in Andalusia, south Spain. ZooKeys, 852, 125-136. https://doi.org/10.3897/zookeys.852.28567"
+   "title": "What the literature says",
+   "text": "The processionary moth is a growing threat to the relict Scots pine forests of Sierra Nevada under warming (Hódar et al. 2003), and its defoliation follows the minimum winter temperatures in Mediterranean mountain forests (Gazol et al. 2019). Otsu et al. (2018), in Catalonia, and Pérez-Romero et al. (2019), in Andalusia, estimated defoliation with the difference of Landsat indices between before and after winter, and the shortwave infrared ones (MSI, NDII, similar to LSWI) were the best; here, in mountains with snow, the Landsat LSWI has no signal and MODIS works better. The field data are those of Ros-Candeira et al. (2019), and the metrics of the outbreak, those of Marcos et al. (2023).\n\nGazol, A., Hernández, R., Camarero, J. J., et al. (2019). Patterns and drivers of pine processionary moth defoliation in Mediterranean mountain forests. Frontiers in Ecology and Evolution, 7, 458. https://doi.org/10.3389/fevo.2019.00458\n\nHódar, J. A., Castro, J., & Zamora, R. (2003). Pine processionary caterpillar Thaumetopoea pityocampa as a new threat for relict Mediterranean Scots pine forests under climatic warming. Biological Conservation, 110, 123-129. https://doi.org/10.1016/S0006-3207(02)00183-0\n\nMarcos, B., Gonçalves, J., Alcaraz-Segura, D., Cunha, M., & Honrado, J. P. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment, 286, 113441. https://doi.org/10.1016/j.rse.2022.113441\n\nOtsu, K., Pla, M., Vayreda, J., et al. (2018). Calibrating the severity of forest defoliation by pine processionary moth with Landsat and UAV imagery. Sensors, 18, 3278. https://doi.org/10.3390/s18103278\n\nPérez-Romero, J., Navarro-Cerrillo, R. M., Palacios-Rodríguez, G., et al. (2019). Improvement of remote sensing-based assessment of defoliation of Pinus spp. caused by Thaumetopoea pityocampa Denis and Schiffermüller and related environmental drivers in southeastern Spain. Remote Sensing, 11, 1736. https://doi.org/10.3390/rs11141736\n\nRos-Candeira, A., Pérez-Luque, A. J., Suárez-Muñoz, M., et al. (2019). Dataset of occurrence and incidence of pine processionary moth in Andalusia, south Spain. ZooKeys, 852, 125-136. https://doi.org/10.3897/zookeys.852.28567"
   },
   {
-   "title": "Fuentes y referencias del texto",
-   "text": "COPLAS (Junta de Andalucía), «Dataset of occurrence and incidence of pine processionary moth in Andalusia (South Spain)», GBIF España, https://ipt.gbif.es/archive.do?r=coplas, DOI 10.15470/s1mxjb, CC BY 4.0 (descargado el 2026-11-28). Polígonos de la WDPA de los dos parques (UNEP-WCMC e IUCN, Protected Planet).\n\nDatos y cálculo: MODIS MOD13Q1 (NASA LP DAAC), Copernicus Sentinel-2 (2017-2026), Landsat Collection 2 Level-2 (cortesía del U.S. Geological Survey), CORINE Land Cover 2018 (Copernicus Land Monitoring Service), ERA5-Land (Copernicus Climate Change Service) y TerraClimate, con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). Los DOI de la literatura se verificaron con scite el 2026-11-28. Las referencias de los datos y los métodos que devuelve cada herramienta, con sus créditos, están al final de la página."
+   "title": "Sources and references of the text",
+   "text": "COPLAS (Junta de Andalucía), «Dataset of occurrence and incidence of pine processionary moth in Andalusia (South Spain)», GBIF Spain, https://ipt.gbif.es/archive.do?r=coplas, DOI 10.15470/s1mxjb, CC BY 4.0 (downloaded on 2026-11-28). WDPA polygons of the two parks (UNEP-WCMC and IUCN, Protected Planet).\n\nData and computation: MODIS MOD13Q1 (NASA LP DAAC), Copernicus Sentinel-2 (2017-2026), Landsat Collection 2 Level-2 (courtesy of the U.S. Geological Survey), CORINE Land Cover 2018 (Copernicus Land Monitoring Service), ERA5-Land (Copernicus Climate Change Service) and TerraClimate, with MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) and Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). The DOIs of the literature were verified with scite on 2026-11-28. The references of the data and methods returned by each tool, with their credits, are at the end of the page."
   }
  ],
  "region": {
-  "name": "Sierra Nevada y Sierra de las Nieves",
-  "full_name": "Parques Nacionales de Sierra Nevada (WDPA 389011) y de la Sierra de las Nieves (WDPA 555700945), España; sus 195 rodales de pinar del seguimiento COPLAS de la procesionaria",
-  "designation": "Parque Nacional",
+  "name": "Sierra Nevada and Sierra de las Nieves",
+  "full_name": "Sierra Nevada (WDPA 389011) and Sierra de las Nieves (WDPA 555700945) National Parks, Spain; their 195 pine stands of the COPLAS monitoring of the processionary moth",
+  "designation": "National Park",
   "wdpa_id": 389011,
   "area_km2": 1088.6,
   "bounds": [
@@ -114,26 +115,25 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "collection": "EVEREST · case studies applied to management (November 2026)",
  "keywords": [
-  "procesionaria del pino",
+  "pine processionary moth",
   "Thaumetopoea pityocampa",
-  "defoliación",
-  "pinar",
+  "defoliation",
+  "pine forest",
   "COPLAS",
   "NDVI",
   "MODIS",
   "Sentinel-2",
   "Landsat",
   "BACI",
-  "sequía",
-  "frío invernal",
+  "drought",
+  "winter cold",
   "Sierra Nevada",
-  "Sierra de las Nieves",
-  "gestión"
+  "Sierra de las Nieves"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -147,8 +147,8 @@
   {
    "id": "r1",
    "kind": "figure",
-   "title": "Caída del verdor de cada invierno según el grado de infestación de cada rodal (MODIS, 2001-2015)",
-   "caption": "Anomalía de la caída invernal del NDVI de MODIS (febrero-marzo menos octubre-noviembre, z robusta frente a la historia del propio rodal) de cada rodal e invierno, por grado COPLAS de la misma campaña, en los 195 rodales de los dos parques (recálculo con MonitorEO 0.3.100). La mediana baja de +0,01 en el grado 0 a −0,62 en el 3, −0,71 en el 4 y −1,44 en el 5, pero las cajas se solapan mucho: separa los rodales con daño (grado 3 o más) de los sanos solo en el 66 % de los pares (AUC 0,665).",
+   "title": "Drop of greenness of each winter by the infestation degree of each stand (MODIS, 2001-2015)",
+   "caption": "Anomaly of the winter drop of the MODIS NDVI (February-March minus October-November, robust z against the stand's own history) of each stand and winter, by COPLAS degree of the same campaign, in the 195 stands of the two parks. The median goes down from +0.013 in degree 0 to −0.624 in 3, −0.707 in 4 and −1.436 in 5, but the boxes overlap a lot: it separates the damaged stands (degree 3 or more) from the healthy ones in only 66 % of the pairs (AUC 0.665).",
    "tool": null,
    "image": "files/anomalia_por_grado_modis.png",
    "file": "files/anomalia_por_grado_modis.png",
@@ -161,23 +161,28 @@
    "id": "r2",
    "kind": "chart",
    "chart": "table",
-   "title": "Cuántos avisos aciertan con cada umbral de la anomalía (MODIS, 2001-2015)",
-   "caption": "Para cada umbral de la anomalía de la caída invernal: sensibilidad (rodales con grado 3 o más avisados), especificidad (rodales sanos no avisados), parte de los avisos con grado 3 o más (valor predictivo), número de avisos, prevalencia del grado 3 o más (12 %) y rodal-inviernos (2.392). Con −1,5 acierta el 21,6 % de los 292 avisos: sirve para elegir qué rodales visitar, no para tratar sin verlos.",
+   "title": "How many alerts are right with each threshold of the anomaly (MODIS, 2001-2015)",
+   "caption": "For each threshold of the anomaly of the winter drop: sensitivity (stands with degree 3 or more that are flagged), specificity (healthy stands not flagged), share of the alerts with degree 3 or more, number of alerts, prevalence of degree 3 or more (12 %) and stand-winters (2,392). With −1.5, 21.6 % of the 292 alerts are right: most alerts are stands without damage.",
    "tool": null,
-   "csv": "data/modis_ndvi_umbrales.csv",
+   "csv": "data/modis_ndvi_thresholds.csv",
    "png": null,
    "unit": "",
    "step": null,
    "call": null,
    "references": [
     20
-   ]
+   ],
+   "region_labels": {
+    "afectada": "Affected zone",
+    "control": "Control",
+    "afectada - control": "Affected − control"
+   }
   },
   {
    "id": "r3",
    "kind": "figure",
-   "title": "El brote de 2011-2012 en Sierra Nevada, en el campo y desde el satélite",
-   "caption": "Arriba, el grado de infestación COPLAS de cada rodal en la campaña de 2012; abajo, la anomalía de la caída del NDVI de MODIS de octubre-noviembre de 2011 a febrero-marzo de 2012 (rojo: más caída que la habitual del rodal). En el año de brote los dos mapas coinciden en buena parte (correlación entre rodales de Sierra Nevada ρ = −0,40), sobre todo en la franja norte más dañada.",
+   "title": "The 2011-2012 outbreak in Sierra Nevada, in the field and from the satellite",
+   "caption": "Top, the COPLAS infestation degree of each stand in the 2012 campaign; bottom, the anomaly of the drop of the MODIS NDVI from October-November 2011 to February-March 2012 (red: a larger drop than usual for the stand). In the outbreak year the two maps largely coincide (correlation among the stands of Sierra Nevada ρ = −0.40), above all in the most damaged northern strip.",
    "tool": null,
    "image": "files/mapa_2012_coplas_vs_modis.png",
    "file": "files/mapa_2012_coplas_vs_modis.png",
@@ -189,8 +194,8 @@
   {
    "id": "r4",
    "kind": "figure",
-   "title": "Rodales dañados cada año y caída del verdor de cada invierno en cada parque (2001-2026)",
-   "caption": "Arriba, el % de rodales con grado 3 o más de cada campaña COPLAS (2001-2015); abajo, la caída invernal relativa media del NDVI de MODIS de cada parque. En Sierra Nevada destacan los brotes de 2004 (un tercio de los rodales) y 2012 (la mitad); la caída de todo el pinar también depende del frío de cada invierno, por eso cada rodal se compara con su propia historia.",
+   "title": "Damaged stands each year and drop of greenness of each winter in each park (2001-2026)",
+   "caption": "Top, the % of stands with degree 3 or more in each COPLAS campaign (2001-2015); bottom, the mean relative winter drop of the MODIS NDVI of each park. In Sierra Nevada the outbreaks of 2004 (a third of the stands) and 2012 (half) stand out; the drop of the whole pine forest also depends on the cold of each winter, which is why each stand is compared with its own history.",
    "tool": null,
    "image": "files/serie_parques_coplas_modis.png",
    "file": "files/serie_parques_coplas_modis.png",
@@ -203,8 +208,8 @@
    "id": "r5",
    "kind": "chart",
    "chart": "table",
-   "title": "El brote de 2011-2012 frente a un pinar sano (BACI del NDVI de MODIS, 2002-2016)",
-   "caption": "NDVI mensual de MODIS de la zona afectada (34 rodales con grado 4 o más en 2012; 5.531 ha), del control (22 rodales sanos; 2.243 ha) y de su diferencia, con las métricas de Marcos et al. (2023) y una referencia de 5 años (recálculo con MonitorEO 0.3.100). La diferencia cae 6,16 MAD, su inflexión es en febrero de 2012 y vuelve a la referencia en 1,42 años (mayo de 2013), con el 90,4 % recuperado. La mitad de la diferencia viene del control, que sube un 9,6 % mientras la zona afectada cae un 8,7 %.",
+   "title": "The 2011-2012 outbreak against a healthy pine forest (BACI of the MODIS NDVI, 2002-2016)",
+   "caption": "Monthly MODIS NDVI of the affected zone (34 stands with degree 4 or more in 2012; 5,531 ha), of the control (22 healthy stands; 2,243 ha) and of their difference, with the metrics of Marcos et al. (2023) and a 5-year reference. The difference falls 6.16 MAD, its inflection is in February 2012 and it returns to the reference in 1.42 years (May 2013), with 90.4 % recovered. Half of the difference comes from the control, which rises by 9.6 % while the affected zone falls by 8.7 %.",
    "tool": "recovery_metrics",
    "csv": "data/recovery_NDVI_Modis_2011-12-01_monthly_2002-01-01_2016-12-31.csv",
    "png": "files/recovery_NDVI_Modis_2011-12-01_monthly_2002-01-01_2016-12-31.png",
@@ -241,6 +246,11 @@
     23,
     24
    ],
+   "region_labels": {
+    "afectada": "Affected zone",
+    "control": "Control",
+    "afectada - control": "Affected − control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -254,8 +264,8 @@
    "id": "r6",
    "kind": "chart",
    "chart": "table",
-   "title": "El mismo brote con Landsat (BACI del NDVI de Landsat 5/7, 2002-2016)",
-   "caption": "Landsat ve el brote más débil: la diferencia afectada − control cae 3,45 MAD y vuelve a la referencia en 1,0 años. Entre mayo de 2012 y marzo de 2013 no hay Landsat y en el invierno de 2012 solo hay Landsat 7 con bandeado.",
+   "title": "The same outbreak with Landsat (BACI of the Landsat 5/7 NDVI, 2002-2016)",
+   "caption": "Landsat sees the outbreak more weakly: the affected − control difference falls 3.45 MAD and returns to the reference in 1.0 years. Between May 2012 and March 2013 there is no Landsat, and in the winter of 2012 there is only Landsat 7 with striping.",
    "tool": "recovery_metrics",
    "csv": "data/recovery_NDVI_Landsat_2011-12-01_monthly_2002-01-01_2016-12-31.csv",
    "png": "files/recovery_NDVI_Landsat_2011-12-01_monthly_2002-01-01_2016-12-31.png",
@@ -301,6 +311,11 @@
     23,
     24
    ],
+   "region_labels": {
+    "afectada": "Affected zone",
+    "control": "Control",
+    "afectada - control": "Affected − control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -313,8 +328,8 @@
   {
    "id": "r7",
    "kind": "map",
-   "title": "Caída del verdor del pinar de Sierra Nevada en el invierno 2025-2026 (NDVI de Sentinel-2, 20 m)",
-   "caption": "Mediana del NDVI de febrero-marzo de 2026 menos la de octubre-noviembre de 2025 en los rodales COPLAS de Sierra Nevada (el GeoTIFF tiene también los dos periodos). De 23.720 ha con dato, cayó 0,15 o más en 1.232,7 ha (5,2 %) y entre 0,10 y 0,15 en 1.451,8 ha (6,1 %). Sin calibrar: no hay datos de campo de ese invierno, y la nieve, las sombras y el sol bajo también bajan el NDVI. No debe ser el único criterio para tratar.",
+   "title": "Drop of greenness of the pine forest of Sierra Nevada in the winter 2025-2026 (Sentinel-2 NDVI, 20 m)",
+   "caption": "Median NDVI of February-March 2026 minus that of October-November 2025 in the COPLAS stands of Sierra Nevada (the GeoTIFF also has both periods). Of 23,720 ha with data, it fell by 0.15 or more in 1,232.7 ha (5.2 %) and by between 0.10 and 0.15 in 1,451.8 ha (6.1 %). Not calibrated: there are no field data of that winter, and snow, shadows and the low sun also lower the NDVI, so it is not known how much of that drop is defoliation.",
    "tool": "download_comparison",
    "cog": "maps/comparison_NDVI_Sentinel-2_median_2025-10-01_2025-11-30_2026-02-01_2026-03-31.tif",
    "nodata": -9999,
@@ -494,8 +509,8 @@
   {
    "id": "r8",
    "kind": "figure",
-   "title": "Rodales de Sierra Nevada en el invierno 2025-2026, según Sentinel-2 y según MODIS",
-   "caption": "Arriba, el % de cada rodal con una caída del NDVI de Sentinel-2 de 0,10 o más (mediana de los rodales 7,4 %; máximo 83,1 %); abajo, la anomalía de la caída de MODIS frente a la historia de cada rodal. Los dos sensores concuerdan poco (ρ entre 0,14 y 0,24 por rodal e invierno en 2018-2026).",
+   "title": "Stands of Sierra Nevada in the winter 2025-2026, according to Sentinel-2 and to MODIS",
+   "caption": "Top, the % of each stand with a Sentinel-2 NDVI drop of 0.10 or more (median of the stands 7.4 %; maximum 83.1 %); bottom, the anomaly of the MODIS drop against the history of each stand. The two sensors agree poorly (ρ between 0.14 and 0.24 by stand and winter in 2018-2026).",
    "tool": null,
    "image": "files/mapa_invierno2026_sierra_nevada.png",
    "file": "files/mapa_invierno2026_sierra_nevada.png",
@@ -508,24 +523,29 @@
    "id": "r9",
    "kind": "chart",
    "chart": "table",
-   "title": "Rodales en alerta cada invierno de 2018 a 2026, con Sentinel-2 y con MODIS",
-   "caption": "Por índice, parque e invierno: caída y anomalía medias y rodales con una anomalía de −1,5 o menos. En Sierra Nevada, con Sentinel-2, 2022 (47 de 171), 2024 (46) y 2018 (38); con MODIS, 2025 (16), 2019 (14) y 2018 (9): los dos sensores no coinciden en los años.",
+   "title": "Stands on alert each winter from 2018 to 2026, with Sentinel-2 and with MODIS",
+   "caption": "By index, park and winter: mean drop and anomaly and stands with an anomaly of −1.5 or less (stands_on_alert, out of stands). In Sierra Nevada, with Sentinel-2, 2022 (47 of 171), 2024 (46) and 2018 (38); with MODIS, 2025 (16), 2019 (14) and 2018 (9): the two sensors do not coincide in the years.",
    "tool": null,
-   "csv": "data/alertas_por_invierno_2018_2026.csv",
+   "csv": "data/alerts_by_winter_2018_2026.csv",
    "png": null,
    "unit": "",
    "step": null,
    "call": null,
    "references": [
     20
-   ]
+   ],
+   "region_labels": {
+    "afectada": "Affected zone",
+    "control": "Control",
+    "afectada - control": "Affected − control"
+   }
   },
   {
    "id": "r10",
    "kind": "chart",
    "chart": "series",
-   "title": "Temperatura mínima de cada mes en Sierra Nevada (ERA5-Land, 2000-2026)",
-   "caption": "Media mensual de la temperatura mínima del aire del parque. Cuanto más frío el invierno (diciembre-febrero), mayor la caída del NDVI de todo el pinar (ρ = 0,47, p = 0,016, 26 inviernos), sin relación con el grado medio de COPLAS (ρ = 0,01).",
+   "title": "Minimum temperature of each month in Sierra Nevada (ERA5-Land, 2000-2026)",
+   "caption": "Monthly mean of the minimum air temperature of the park. The colder the winter (December-February), the larger the NDVI drop of the whole pine forest (ρ = 0.47, p = 0.016, 26 winters), with no relationship with the mean COPLAS degree (ρ = 0.01).",
    "tool": "time_series",
    "csv": "data/TMIN_ERA5-Land_monthly_mean_2000-01-01_2026-06-30.csv",
    "png": "files/TMIN_ERA5-Land_monthly_mean_2000-01-01_2026-06-30.png",
@@ -554,6 +574,11 @@
     20,
     25
    ],
+   "region_labels": {
+    "afectada": "Affected zone",
+    "control": "Control",
+    "afectada - control": "Affected − control"
+   },
    "manual": [
     {
      "variable": "TMIN",
@@ -567,8 +592,8 @@
    "id": "r11",
    "kind": "chart",
    "chart": "series",
-   "title": "Déficit hídrico de cada mes en la Sierra de las Nieves (TerraClimate, 2000-2025)",
-   "caption": "Déficit hídrico climático medio mensual del parque (TerraClimate no tiene datos de 2025 en Earth Engine). Tras veranos más secos (junio-septiembre), el grado medio de COPLAS del invierno siguiente fue menor (ρ = −0,77, p = 0,0007, 15 años): una asociación, no una causa comprobada.",
+   "title": "Water deficit of each month in the Sierra de las Nieves (TerraClimate, 2000-2025)",
+   "caption": "Monthly mean climatic water deficit of the park (TerraClimate has no data for 2025 in Earth Engine). After drier summers (June-September), the mean COPLAS degree of the following winter was lower (ρ = −0.77, p = 0.0007, 15 years): an association, not a proven cause.",
    "tool": "time_series",
    "csv": "data/CWD_TerraClimate_monthly_mean_2000-01-01_2025-12-31.csv",
    "png": "files/CWD_TerraClimate_monthly_mean_2000-01-01_2025-12-31.png",
@@ -596,6 +621,11 @@
     20,
     25
    ],
+   "region_labels": {
+    "afectada": "Affected zone",
+    "control": "Control",
+    "afectada - control": "Affected − control"
+   },
    "manual": [
     {
      "variable": "CWD",
@@ -609,8 +639,8 @@
    "id": "r12",
    "kind": "chart",
    "chart": "table",
-   "title": "Observaciones válidas de Sentinel-2 cada mes sobre el arbolado de Sierra Nevada (2017-2026)",
-   "caption": "Imágenes y observaciones válidas por píxel de cada mes, con el filtro de nieve por NDSI. De octubre a marzo hay de media entre 4,6 (marzo) y 6,3 observaciones válidas por píxel y mes: bastan para una mediana de cada estación.",
+   "title": "Valid Sentinel-2 observations each month over the woodland of Sierra Nevada (2017-2026)",
+   "caption": "Valid images and observations per pixel of each month, with the snow filter by NDSI. From October to March there are on average between 4.6 (March) and 6.3 valid observations per pixel and month: enough for a median of each season.",
    "tool": "image_count",
    "csv": "data/image_count_NDVI_Sentinel-2_monthly_2017-10-01_2026-06-30.csv",
    "png": "files/image_count_NDVI_Sentinel-2_monthly_2017-10-01_2026-06-30.png",
@@ -662,6 +692,11 @@
     24,
     25
    ],
+   "region_labels": {
+    "afectada": "Affected zone",
+    "control": "Control",
+    "afectada - control": "Affected − control"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -675,139 +710,133 @@
  "files": [
   {
    "path": "files/anomalia_por_grado_modis.png",
-   "title": "Figure (PNG): Caída del verdor de cada invierno según el grado de infestación de cada rodal (MODIS, 2001-2015)",
+   "title": "Figure (PNG): Drop of greenness of each winter by the infestation degree of each stand (MODIS, 2001-2015)",
    "type": "PNG",
-   "bytes": 47567
+   "bytes": 46598
   },
   {
-   "path": "data/modis_ndvi_umbrales.csv",
-   "title": "Table (CSV): Cuántos avisos aciertan con cada umbral de la anomalía (MODIS, 2001-2015)",
+   "path": "data/modis_ndvi_thresholds.csv",
+   "title": "Table (CSV): How many alerts are right with each threshold of the anomaly (MODIS, 2001-2015)",
    "type": "CSV",
-   "bytes": 280
+   "bytes": 312
   },
   {
    "path": "files/mapa_2012_coplas_vs_modis.png",
-   "title": "Figure (PNG): El brote de 2011-2012 en Sierra Nevada, en el campo y desde el satélite",
+   "title": "Figure (PNG): The 2011-2012 outbreak in Sierra Nevada, in the field and from the satellite",
    "type": "PNG",
-   "bytes": 246317
+   "bytes": 247840
   },
   {
    "path": "files/serie_parques_coplas_modis.png",
-   "title": "Figure (PNG): Rodales dañados cada año y caída del verdor de cada invierno en cada parque (2001-2026)",
+   "title": "Figure (PNG): Damaged stands each year and drop of greenness of each winter in each park (2001-2026)",
    "type": "PNG",
-   "bytes": 102273
+   "bytes": 102166
   },
   {
    "path": "data/recovery_NDVI_Modis_2011-12-01_monthly_2002-01-01_2016-12-31.csv",
-   "title": "Table (CSV): El brote de 2011-2012 frente a un pinar sano (BACI del NDVI de MODIS, 2002-2016)",
+   "title": "Table (CSV): The 2011-2012 outbreak against a healthy pine forest (BACI of the MODIS NDVI, 2002-2016)",
    "type": "CSV",
    "bytes": 1326
   },
   {
    "path": "files/recovery_NDVI_Modis_2011-12-01_monthly_2002-01-01_2016-12-31.png",
-   "title": "Chart (PNG): El brote de 2011-2012 frente a un pinar sano (BACI del NDVI de MODIS, 2002-2016)",
+   "title": "Chart (PNG): The 2011-2012 outbreak against a healthy pine forest (BACI of the MODIS NDVI, 2002-2016)",
    "type": "PNG",
    "bytes": 250481
   },
   {
    "path": "data/recovery_NDVI_Landsat_2011-12-01_monthly_2002-01-01_2016-12-31.csv",
-   "title": "Table (CSV): El mismo brote con Landsat (BACI del NDVI de Landsat 5/7, 2002-2016)",
+   "title": "Table (CSV): The same outbreak with Landsat (BACI of the Landsat 5/7 NDVI, 2002-2016)",
    "type": "CSV",
    "bytes": 1335
   },
   {
    "path": "files/recovery_NDVI_Landsat_2011-12-01_monthly_2002-01-01_2016-12-31.png",
-   "title": "Chart (PNG): El mismo brote con Landsat (BACI del NDVI de Landsat 5/7, 2002-2016)",
+   "title": "Chart (PNG): The same outbreak with Landsat (BACI of the Landsat 5/7 NDVI, 2002-2016)",
    "type": "PNG",
    "bytes": 263255
   },
   {
    "path": "maps/comparison_NDVI_Sentinel-2_median_2025-10-01_2025-11-30_2026-02-01_2026-03-31.tif",
-   "title": "Map (GeoTIFF): Caída del verdor del pinar de Sierra Nevada en el invierno 2025-2026 (NDVI de Sentinel-2, 20 m)",
+   "title": "Map (GeoTIFF): Drop of greenness of the pine forest of Sierra Nevada in the winter 2025-2026 (Sentinel-2 NDVI, 20 m)",
    "type": "GeoTIFF",
    "bytes": 8856492
   },
   {
    "path": "files/mapa_invierno2026_sierra_nevada.png",
-   "title": "Figure (PNG): Rodales de Sierra Nevada en el invierno 2025-2026, según Sentinel-2 y según MODIS",
+   "title": "Figure (PNG): Stands of Sierra Nevada in the winter 2025-2026, according to Sentinel-2 and to MODIS",
    "type": "PNG",
-   "bytes": 250145
+   "bytes": 252167
   },
   {
-   "path": "data/alertas_por_invierno_2018_2026.csv",
-   "title": "Table (CSV): Rodales en alerta cada invierno de 2018 a 2026, con Sentinel-2 y con MODIS",
+   "path": "data/alerts_by_winter_2018_2026.csv",
+   "title": "Table (CSV): Stands on alert each winter from 2018 to 2026, with Sentinel-2 and with MODIS",
    "type": "CSV",
-   "bytes": 1884
+   "bytes": 1883
   },
   {
    "path": "data/TMIN_ERA5-Land_monthly_mean_2000-01-01_2026-06-30.csv",
-   "title": "Table (CSV): Temperatura mínima de cada mes en Sierra Nevada (ERA5-Land, 2000-2026)",
+   "title": "Table (CSV): Minimum temperature of each month in Sierra Nevada (ERA5-Land, 2000-2026)",
    "type": "CSV",
    "bytes": 30589
   },
   {
    "path": "files/TMIN_ERA5-Land_monthly_mean_2000-01-01_2026-06-30.png",
-   "title": "Chart (PNG): Temperatura mínima de cada mes en Sierra Nevada (ERA5-Land, 2000-2026)",
+   "title": "Chart (PNG): Minimum temperature of each month in Sierra Nevada (ERA5-Land, 2000-2026)",
    "type": "PNG",
    "bytes": 147354
   },
   {
    "path": "data/CWD_TerraClimate_monthly_mean_2000-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Déficit hídrico de cada mes en la Sierra de las Nieves (TerraClimate, 2000-2025)",
+   "title": "Table (CSV): Water deficit of each month in the Sierra de las Nieves (TerraClimate, 2000-2025)",
    "type": "CSV",
    "bytes": 32685
   },
   {
    "path": "files/CWD_TerraClimate_monthly_mean_2000-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Déficit hídrico de cada mes en la Sierra de las Nieves (TerraClimate, 2000-2025)",
+   "title": "Chart (PNG): Water deficit of each month in the Sierra de las Nieves (TerraClimate, 2000-2025)",
    "type": "PNG",
    "bytes": 153943
   },
   {
    "path": "data/image_count_NDVI_Sentinel-2_monthly_2017-10-01_2026-06-30.csv",
-   "title": "Table (CSV): Observaciones válidas de Sentinel-2 cada mes sobre el arbolado de Sierra Nevada (2017-2026)",
+   "title": "Table (CSV): Valid Sentinel-2 observations each month over the woodland of Sierra Nevada (2017-2026)",
    "type": "CSV",
    "bytes": 9720
   },
   {
    "path": "files/image_count_NDVI_Sentinel-2_monthly_2017-10-01_2026-06-30.png",
-   "title": "Chart (PNG): Observaciones válidas de Sentinel-2 cada mes sobre el arbolado de Sierra Nevada (2017-2026)",
+   "title": "Chart (PNG): Valid Sentinel-2 observations each month over the woodland of Sierra Nevada (2017-2026)",
    "type": "PNG",
    "bytes": 65288
   },
   {
    "path": "files/modis_ndvi_rodal_anio.csv",
-   "title": "Caída invernal, recuperación de primavera, caída estival y anomalía de cada rodal y año, con su grado COPLAS (MODIS, recálculo 0.3.100; CSV)",
+   "title": "Winter drop, spring recovery, summer drop and anomaly of each stand and year, with its COPLAS degree (MODIS; CSV, columns in Spanish)",
    "type": "CSV",
    "bytes": 1195750
   },
   {
    "path": "files/s2_ndvi_sn_inv2026_rodales.csv",
-   "title": "Caída del NDVI de Sentinel-2 en cada rodal de Sierra Nevada en el invierno 2025-2026 (CSV)",
+   "title": "Drop of the Sentinel-2 NDVI in each stand of Sierra Nevada in the winter 2025-2026 (CSV, columns in Spanish)",
    "type": "CSV",
    "bytes": 4475
   },
   {
    "path": "files/s2_ndvi_sn_inv2026_clases.csv",
-   "title": "Hectáreas de pinar de Sierra Nevada por clase de caída del NDVI de Sentinel-2 en el invierno 2025-2026 (CSV)",
+   "title": "Hectares of pine forest of Sierra Nevada by class of drop of the Sentinel-2 NDVI in the winter 2025-2026 (CSV, columns in Spanish)",
    "type": "CSV",
    "bytes": 156
   },
   {
    "path": "files/rodales_coplas_grados.csv",
-   "title": "Grado de infestación COPLAS de cada rodal de los dos parques y cada campaña, hasta 2015 (CSV; COPLAS, Junta de Andalucía, CC BY 4.0)",
+   "title": "COPLAS infestation degree of each stand of the two parks and each campaign, up to 2015 (CSV; COPLAS, Junta de Andalucía, CC BY 4.0)",
    "type": "CSV",
    "bytes": 113969
-  },
-  {
-   "path": "files/comparacion_modis.json",
-   "title": "Cifras de MODIS antes y después del recálculo con MonitorEO 0.3.100 (JSON)",
-   "type": "JSON",
-   "bytes": 4088
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

@@ -1,9 +1,10 @@
 {
  "schema": 1,
  "id": "2026-10-ordesa-vegetacion",
+ "lang": "en",
  "title": "How has the vegetation changed in 40 years?",
  "question": null,
- "summary": "The summer NDVI rises in 83 % of the park. The trend is significant even with Landsat 5 and 7 only (1985-2011), which rules out that it is due to the change of satellite.",
+ "summary": "Main results. The summer greenness of the park (NDVI of July and August, Landsat) has risen from 0.45 to 0.58 between 1985 and 2024 according to the Sen line. The trend is positive and significant in 83 % of the park (about 12,600 ha); there are hardly any decreases (0.3 %).\n\nThe trend is still significant with Landsat 5 and 7 only (1985-2011: +0.023 per decade, p = 0.017), so the increase is not due to the change of satellite. With Landsat 8 and 9 (2013-2024) it is not significant.\n\nCaveats: part of the jump of 2013 is due to the change of sensor, whose NDVI is not harmonized with that of Landsat 5 and 7, so the slope of the whole series overestimates the increase; the slope of 1985-2011 is the cautious estimate. 2012 has no images. The NDVI measures greenness, not which plants grow, and the causes of the change were not analysed.",
  "answer": "The summer NDVI of the park has gone from 0.45 to 0.58 according to the Sen line, and the trend is positive and significant in 83 % of the park (about 12,600 ha); there are hardly any decreases (0.3 %).\n\nTo check that it is not due to the change of satellite, the trend was repeated by generations of Landsat. With Landsat 5 and 7 (1985-2011) it is still significant (+0.023 per decade, p = 0.017); with Landsat 8 and 9 (2013-2024) it is not. Part of the jump of 2013 is therefore due to the change of sensor, whose NDVI is not harmonized with that of Landsat 5 and 7. The slope of 1985-2011 is the cautious estimate of the increase.",
  "method": "Data: NDVI of Landsat 5, 7, 8 and 9 (30 m), July and August of 1985 to 2024 (2012 has no images). MCP tools: trend_table (three periods), download_trend and time_series; 2.6 minutes of computation in Google Earth Engine.\n\nTrend with the Mann-Kendall test (significant if p < 0.05) and Sen's slope of the mean NDVI of July and August of each year, for the park and in each pixel. Per-pixel filters of MonitorEO: clouds and shadows (quality band of Landsat), water, snow and aerosols.",
  "sections": [
@@ -71,7 +72,7 @@
   "Network of National Parks"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -634,7 +635,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.88"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

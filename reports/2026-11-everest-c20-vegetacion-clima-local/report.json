@@ -1,29 +1,30 @@
 {
  "schema": 1,
  "id": "2026-11-everest-c20-vegetacion-clima-local",
- "title": "¿Cuánto enfría o calienta cada tipo de vegetación de Sierra Nevada la superficie, por qué mecanismo (evapotranspiración o albedo) y cuánta agua mantiene, también en los años secos y tras un incendio?",
+ "lang": "en",
+ "title": "How much does each vegetation type of Sierra Nevada cool or warm the surface, by which mechanism (evapotranspiration or albedo), and how much water does it keep, also in dry years and after a fire?",
  "question": null,
- "summary": "Resumen para gestores. El pinar denso enfría la superficie de día y la templa de noche: frente al pastizal-matorral de su misma banda de 200 m de altitud y su misma orientación, su superficie está una mediana de 2,8 °C más fresca en las tardes de verano (14 de sus 15 estratos), 3,3 °C en primavera y 1,4 °C en los días de invierno sin nieve, y 1,2 °C más templada de noche en verano (MODIS, 2003-2025, recálculo con MonitorEO 0.3.100). Es temperatura de la superficie (LST), no del aire. El mecanismo no es el albedo: el pinar es más oscuro (albedo unos 0,02 menor), lo que lo calentaría, y aun así está más fresco porque evapotranspira más (unos 2 kg m⁻² más cada 8 días en verano) y su dosel rugoso pierde calor. El incendio de Lanjarón de 2005 lo confirma: al perder el pinar, la superficie quemada se aclaró y aun así se calentó (+2,0 °C de día el primer año; aún +0,8 °C en 2024 respecto a su control) y perdió agua en la vegetación. El pinar denso mantiene más agua en sus hojas (LSWI de Sentinel-2 0,19 mayor en verano). El enfriamiento no cae en los años secos, aunque la ventaja de evapotranspiración se reduce. El robledal enfría en verano (−2,6 °C) pero en invierno, sin hojas, está más caliente; el pinar claro enfría la mitad que el denso; para el encinar el dato fiable es el de Landsat (1,3 °C más fresco), no el de MODIS. Medidas propuestas (deducidas de estos resultados, sin evaluar su coste): (1) contar el frescor de la superficie como servicio del pinar denso y del robledal al planificar claras y naturalización, porque aclarar lo reduce en proporción a la pérdida de dosel; (2) priorizar la prevención de incendios en los pinares densos, porque un incendio elimina ese servicio durante décadas; y (3) vigilar cada año la ventaja de verdor (LAI) del pinar, que tiende a bajar. No se estudió la precipitación, y la humedad solo se midió con Sentinel-2 y Landsat, por decisión del responsable del caso.",
- "answer": "1. Qué se ha medido. Las cubiertas son las del caso C19 (Mapa Forestal de España 1:50.000, MITECO, en el espacio natural de Sierra Nevada): 105 estratos cubierta|banda de 200 m|orientación hechos de celdas MODIS de 1 km con 75 % o más de una cubierta, de los que 69 tienen pastizal-matorral de referencia en su misma banda y orientación, y un par de 1.600-2.000 m (pinar denso, 67 celdas y 5.751 ha; pastizal-matorral, 50 celdas y 4.291 ha). Se compararon la temperatura de la superficie (LST de MODIS Aqua, 13:30 y 01:30, con cielo despejado), la evapotranspiración (ET y calor latente LE de MOD16), el albedo (MCD43A3), el índice de área foliar (LAI) y el agua en la vegetación (LSWI y MSI de Sentinel-2, LSWI de Landsat). Por decisión del responsable del caso no se estudió la precipitación y la humedad se midió solo con Sentinel-2 y Landsat (no con reanálisis ni modelos). Las cifras de MODIS son las del recálculo con MonitorEO 0.3.100 (MODIS reducido en su propia rejilla, un valor por píxel; la LST con el filtro de nieve del mismo día y el albedo con valores sobre nieve) en las 15 llamadas que se repitieron; el resto sigue con 0.3.98.\n\n2. La temperatura de la superficie por cubierta (mediana de los estratos, diferencia con el pastizal-matorral). Pinar denso (15 estratos): −2,79 °C de día en verano, −3,29 en primavera, −1,45 en invierno (días sin nieve) y +1,24 °C de noche en verano. Pinar claro (10): −1,58, −0,99, −0,52 y +1,55. Robledal (5): −2,58 en verano pero +1,80 °C en invierno, sin hojas, y −1,27 de noche. Matorral y herbazal apenas difieren en verano (+0,13 y 0,00). El suelo desnudo «más fresco» y el herbazal están sobre todo en las bandas altas (2.000-2.600 m), con pocos estratos emparejados: no se interpretan como efecto de la cubierta. El encinar sale +0,56 °C con MODIS (+1,20 con 0.3.98), pero ese dato no es fiable: con Landsat, en las mismas celdas, está 1,30 °C más fresco (caso C19); la discrepancia se reduce con la rejilla nativa, pero no se resuelve. En el par de 1.600-2.000 m el pinar denso está de 1,4 °C (diciembre) a 3,8 °C (marzo) más fresco de día y de 1,1 a 1,7 °C más templado de noche todo el año.\n\n3. El mecanismo: calor latente y rugosidad, no albedo. El pinar denso tiene un albedo 0,022 menor en verano (más oscuro, lo que por sí solo lo calentaría) y aun así está más fresco: evapotranspira 2,11 kg m⁻² más cada 8 días en verano (robledal +7,43) y, en el par, su calor latente es de 4,5 a 12,3 W m⁻² mayor de marzo a octubre. Entre los 69 estratos, en verano ΔLST = −0,52 − 0,22·ΔET + 47,8·Δalbedo (R² 0,25; p de la ET 0,003 y del albedo 0,001); con las covariables del modelo WRF (HighResClimNevada), R² 0,34. El signo del albedo es el contrario al radiativo: aquí indica dosel denso, no es la causa. El resto del enfriamiento encaja con la mayor rugosidad del dosel, que pierde calor sensible (no hay producto que lo mida en este caso), como describen Bright et al. (2017) y Li et al. (2015). Con el albedo sobre nieve (0.3.100), en enero y febrero el pinar es 0,041 y 0,048 más oscuro que el pastizal-matorral nevado (antes, sin nieve, 0,025): la parte radiativa que calienta al pinar frente a un claro nevado ya se ve, pero su efecto en la temperatura sigue sin medirse.\n\n4. Más agua en la vegetación. El LSWI de Sentinel-2 en verano es 0,188 mayor en el pinar denso que en el pastizal-matorral (0,214 frente a 0,044 de media), 0,150 en el robledal, 0,088 en el encinar y 0,081 en el pinar claro, y el MSI, 0,296 menor; Landsat 8/9 da casi lo mismo (+0,195 en el pinar denso; r = 0,999 entre estratos). En el par la ventaja es mínima en mayo-junio (0,17), cuando el pasto verdea, y máxima en diciembre-enero (0,32-0,36). Donde hay más agua en la vegetación hay más ET (r = 0,71) y menos LST (r = −0,46). El LSWI y el MSI usan las mismas bandas: no son dos pruebas independientes.\n\n5. Años secos y tendencias. En los 8 años de mayor déficit hídrico (CWD de TerraClimate, 2003-2024) el pinar denso del par está 3,34 °C más fresco que el pastizal-matorral en verano, frente a 3,18 °C en los 8 más húmedos: el enfriamiento no cae, aunque su ventaja de ET se reduce (+2,46 frente a +2,83) y es menor en los veranos más calurosos y ventosos según WRF (r = −0,44, p = 0,054, y −0,48, p = 0,034). Tendencias de la diferencia pinar − pastizal en 2003-2025: la ventaja de LAI baja 0,0045 por año (p = 0,057; en verano, −0,0051, p = 0,034) y el enfriamiento de verano se debilita 0,028 °C por año (p = 0,057): una señal a vigilar, en el límite de la significación.\n\n6. El incendio de Lanjarón (22-24 de septiembre de 2005; 3.382,6 ha afectadas frente a un anillo de control de 7.089,8 ha a la misma altitud; métricas de Marcos et al. 2023, recálculo 0.3.100). La diferencia afectada − control de la LST de día pasó de +0,16 °C antes del incendio a +2,04 °C en 2006 y +0,80 °C en 2024 (84,6 % recuperado; baja 0,053 °C por año, p < 0,0001); la ET, de +0,88 a −0,73 (2006) y −0,64 kg m⁻² cada 8 días en 2024 (65,9 % recuperado); la LST de noche, de +0,57 a +0,13 °C (2006). El albedo de la zona quemada cayó primero (carbón) y después quedó por encima del control (+0,018 en enero de 2008, +0,011 en 2024): la superficie se aclaró y aun así se calentó de día y se templó menos de noche, el mismo patrón que entre cubiertas y el contraste más causal del caso. Con la nieve dentro, la serie del albedo es más ruidosa (impacto de 5,2 MAD, antes 16,4). El agua en la vegetación (LSWI de Landsat, 1995-2025) pasó de +0,050 a −0,069 en 2006 (−18,3 MAD) y −0,015 en 2024, sin volver a la referencia; con Sentinel-2 (2017-2025), la zona quemada sigue algo más seca en verano (LSWI −0,013) y otoño (−0,028).",
- "method": "Zonas: las del caso C19 (copiadas sin modificar): cubiertas del Mapa Forestal de España 1:50.000 de Granada y Almería (MITECO) en la ZEC/ZEPA Sierra Nevada (WDPA 555588878), 105 estratos de celdas MODIS homogéneas y el par de pinar denso y pastizal-matorral de 1.600-2.000 m. Perímetro oficial del incendio de Lanjarón de 2005, sin modificar.\n\nHerramientas de MonitorEO (0.3.98 y, para 15 llamadas de MODIS, 0.3.100): image_count (ET y LAI de MODIS, 34-50 observaciones válidas por píxel y año; albedo MCD43A3, 91 en verano y 37 en invierno de mediana; LSWI de Sentinel-2, 17-21 por verano y 9-13 por primavera; LSWI de Landsat 8/9, 3-5 por verano); region_stats por estrato (media, mediana y desviación) de verano (junio-agosto), invierno (diciembre-febrero) y primavera (marzo-mayo) de 2003-2025 de la ET (MOD16A2GF), el albedo (MCD43A3), la LST de día y de noche (MYD11A1, Aqua) y el LAI (MCD15A3H), y del LSWI y el MSI de Sentinel-2 (2017-2025, 20 m) y el LSWI de Landsat 8/9 (2013-2025, 30 m); time_series mensuales del par (las mismas variables y el calor latente LE de MOD16A2, 2003-2025); trend_table (Hamed y Rao) de la ET, el albedo y la LST de cada zona del par; time_series anual del déficit hídrico (CWD), la AET y la PET de TerraClimate en el Parque Nacional (2003-2024); recovery_metrics del incendio con un anillo de control (200 m de separación y 2.000 m de ancho), emparejado por altitud y sin agua, zonas urbanas, cultivos ni suelo desnudo de CORINE 2000, para la ET, el albedo, la LST y la LST nocturna de MODIS Terra (referencia de 5 años) y el LSWI de Landsat armonizado (referencia de 10 años); time_series del LSWI y el MSI de Sentinel-2 en la zona quemada y su control (2017-2025). Recalculadas con 0.3.100: los region_stats de LST de día (las tres estaciones), LST de noche en verano, ET en verano y albedo en verano e invierno; las series del par de ET, LST de día, albedo y LAI; y los cuatro recovery_metrics de MODIS. Lo demás sigue con 0.3.98, así que las regresiones de primavera e invierno mezclan versiones. Ninguna llamada devolvió avisos (warnings).\n\nCálculos fuera de MonitorEO (Python): diferencia cubierta − pastizal-matorral de la misma banda y orientación y su mediana por cubierta; regresión entre estratos ΔLST ~ ΔET + Δalbedo (y + Δtemperatura máxima y Δradiación neta de WRF), como aproximación a Li et al. (2015) y Duveiller et al. (2018); en el par, diferencia mensual, media de verano por año, relación con el CWD (terciles de años secos y húmedos) y tendencias de Mann-Kendall y Sen. Covariables de HighResClimNevada (WRF a 1 km, 2003-2022): radiación neta, viento a 10 m y temperaturas máxima y mínima del aire de la celda más cercana a cada celda MODIS, solo como covariables (su modelo de suelo simula su propia vegetación: usarlas como efecto sería circular). No se usaron su humedad relativa ni su precipitación.",
+ "summary": "Main results. Dense pine forest cools the surface by day and keeps it warmer at night: compared with the grassland-shrubland of the same 200 m elevation band and the same aspect, its surface is a median 2.8 °C cooler on summer afternoons (14 of its 15 strata), 3.3 °C in spring and 1.4 °C on snow-free winter days, and 1.2 °C warmer on summer nights (MODIS, 2003-2025). This is land surface temperature (LST), not air temperature. The mechanism is not albedo: the pine forest is darker (albedo about 0.02 lower), which would warm it, and still it is cooler because it evapotranspires more (about 2 kg m⁻² more every 8 days in summer) and its rough canopy loses heat. The Lanjarón fire of 2005 confirms it: when the pine forest was lost, the burnt surface became brighter and still warmed up (+2.0 °C by day the first year; still +0.8 °C in 2024 relative to its control) and lost water in the vegetation. Dense pine forest keeps more water in its needles (Sentinel-2 LSWI 0.19 higher in summer). The cooling does not drop in dry years, although the evapotranspiration advantage shrinks. Pyrenean oak forest cools in summer (−2.6 °C) but is warmer in winter, when leafless; open pine forest cools less than dense pine forest (−1.6 °C in summer); for holm oak forest the reliable figure is that of Landsat (1.3 °C cooler), not that of MODIS. The greenness (LAI) advantage of dense pine forest decreases by 0.0045 per year and its summer cooling weakens by 0.028 °C per year (p = 0.057 in both cases, at the limit of significance). Main limitations: it is a paired comparison, not an experiment; evapotranspiration comes from a model (MOD16) not validated with flux towers; the heat lost through the roughness of the canopy has not been measured; the effect of snow on temperature could not be measured; and precipitation was not studied, and moisture was measured only with Sentinel-2 and Landsat, by decision of the case lead.",
+ "answer": "1. What was measured. The land covers are those of case C19 (Spanish Forest Map 1:50,000, MFE50, MITECO, in the Sierra Nevada protected area): 105 strata cover|200 m band|aspect made of 1 km MODIS cells with 75 % or more of one cover, of which 69 have reference grassland-shrubland in the same band and aspect, and a pair at 1,600-2,000 m (dense pine forest, 67 cells and 5,751 ha; grassland-shrubland, 50 cells and 4,291 ha). The comparison covers land surface temperature (LST of MODIS Aqua, 13:30 and 01:30, clear sky), evapotranspiration (ET and latent heat LE of MOD16), albedo (MCD43A3), leaf area index (LAI) and water in the vegetation (LSWI and MSI of Sentinel-2, LSWI of Landsat). By decision of the case lead, precipitation was not studied and moisture was measured only with Sentinel-2 and Landsat (not with reanalyses or models). The MODIS variables were reduced on their own grid (one value per pixel), the LST with the same-day snow filter and the albedo with the values over snow, except for the calls listed in the method, sampled at 1,000 m (500 m for ET, albedo and LAI).\n\n2. Land surface temperature by cover (median of the strata, difference with the grassland-shrubland). Dense pine forest (15 strata): −2.79 °C by day in summer, −3.29 in spring, −1.45 in winter (snow-free days) and +1.24 °C at night in summer. Open pine forest (10): −1.58, −0.99, −0.52 and +1.55. Pyrenean oak forest (5): −2.58 in summer but +1.80 °C in winter, when leafless, and −1.27 at night. Shrubland and herbaceous grassland barely differ in summer (+0.13 and 0.00). The «cooler» bare soil and the herbaceous grassland lie mostly in the high bands (2,000-2,600 m), with few paired strata: they are not interpreted as an effect of the cover. Holm oak forest comes out +0.56 °C with MODIS, but that figure is not reliable: with Landsat, in the same cells, it is 1.30 °C cooler (case C19). In the 1,600-2,000 m pair, dense pine forest is 1.4 °C (December) to 3.8 °C (March) cooler by day and 1.1 to 1.7 °C warmer at night all year round.\n\n3. The mechanism: latent heat and roughness, not albedo. Dense pine forest has an albedo 0.022 lower in summer (darker, which by itself would warm it) and still it is cooler: it evapotranspires 2.11 kg m⁻² more every 8 days in summer (Pyrenean oak forest +7.43) and, in the pair, its latent heat is 4.5 to 12.3 W m⁻² higher from March to October. Across the 69 strata, in summer ΔLST = −0.52 − 0.22·ΔET + 47.8·Δalbedo (R² 0.25; p of ET 0.003 and of albedo 0.001); with the covariates of the WRF model (HighResClimNevada), R² 0.34. The sign of albedo is the opposite of the radiative one: here it indicates a dense canopy, it is not the cause. The rest of the cooling fits the greater roughness of the canopy, which loses sensible heat (no product in this case measures it), as described by Bright et al. (2017) and Li et al. (2015). With the albedo over snow, in January and February the pine forest is 0.041 and 0.048 darker than the snow-covered grassland-shrubland: the radiative part that warms the pine forest relative to a snowy clearing is visible, but its effect on temperature has not been measured.\n\n4. More water in the vegetation. The summer Sentinel-2 LSWI is 0.188 higher in dense pine forest than in grassland-shrubland (0.214 versus a mean of 0.044), 0.150 in Pyrenean oak forest, 0.088 in holm oak forest and 0.081 in open pine forest, and the MSI is 0.296 lower; Landsat 8/9 gives almost the same (+0.195 in dense pine forest; r = 0.999 across strata). In the pair the advantage is smallest in May-June (0.17), when the grass greens up, and largest in December-January (0.32-0.36). Where there is more water in the vegetation there is more ET (r = 0.71) and lower LST (r = −0.46). LSWI and MSI use the same bands: they are not two independent pieces of evidence.\n\n5. Dry years and trends. In the 8 years with the largest water deficit (TerraClimate CWD, 2003-2024) the dense pine forest of the pair is 3.34 °C cooler than the grassland-shrubland in summer, versus 3.18 °C in the 8 wettest years: the cooling does not drop, although its ET advantage shrinks (+2.46 versus +2.83) and is smaller in the hottest and windiest summers according to WRF (r = −0.44, p = 0.054, and −0.48, p = 0.034). Trends of the difference pine − grassland in 2003-2025: the LAI advantage decreases by 0.0045 per year (p = 0.057; in summer, −0.0051, p = 0.034) and the summer cooling weakens by 0.028 °C per year (p = 0.057), at the limit of significance.\n\n6. The Lanjarón fire (22-24 September 2005; 3,382.6 ha affected versus a control ring of 7,089.8 ha at the same elevation; metrics of Marcos et al. 2023). The affected − control difference of daytime LST went from +0.16 °C before the fire to +2.04 °C in 2006 and +0.80 °C in 2024 (84.6 % recovered; it decreases by 0.053 °C per year, p < 0.0001); that of ET, from +0.88 to −0.73 (2006) and −0.64 kg m⁻² every 8 days in 2024 (65.9 % recovered); that of night-time LST, from +0.57 to +0.13 °C (2006). The albedo of the burnt area dropped first (charcoal) and then stayed above the control (+0.018 in January 2008, +0.011 in 2024): the surface became brighter and still warmed up by day and stayed less warm at night, the same pattern as between covers and the most causal contrast of the case. With snow included, the albedo series is noisy (impact of 5.2 MAD). Water in the vegetation (Landsat LSWI, 1995-2025) went from +0.050 to −0.069 in 2006 (−18.3 MAD) and −0.015 in 2024, without returning to the reference; with Sentinel-2 (2017-2025), the burnt area is still somewhat drier in summer (LSWI −0.013) and autumn (−0.028).",
+ "method": "Areas: those of case C19 (copied unchanged): covers of the Spanish Forest Map 1:50,000 of Granada and Almería (MITECO) in the SAC/SPA Sierra Nevada (WDPA 555588878), 105 strata of homogeneous MODIS cells and the pair of dense pine forest and grassland-shrubland at 1,600-2,000 m. Official perimeter of the 2005 Lanjarón fire, unchanged.\n\nMonitorEO tools: image_count (MODIS ET and LAI, 34-50 valid observations per pixel and year; MCD43A3 albedo, median of 91 in summer and 37 in winter; Sentinel-2 LSWI, 17-21 per summer and 9-13 per spring; Landsat 8/9 LSWI, 3-5 per summer); region_stats per stratum (mean, median and standard deviation) of summer (June-August), winter (December-February) and spring (March-May) of 2003-2025 for ET (MOD16A2GF), albedo (MCD43A3), day and night LST (MYD11A1, Aqua) and LAI (MCD15A3H), and for Sentinel-2 LSWI and MSI (2017-2025, 20 m) and Landsat 8/9 LSWI (2013-2025, 30 m); monthly time_series of the pair (the same variables and the latent heat LE of MOD16A2, 2003-2025); trend_table (Hamed and Rao) of ET, albedo and LST of each area of the pair; annual time_series of the climatic water deficit (CWD), AET and PET of TerraClimate in the National Park (2003-2024); recovery_metrics of the fire with a control ring (200 m gap and 2,000 m width), matched by elevation and without water, urban areas, crops or bare soil of CORINE 2000, for ET, albedo, LST and night-time LST of MODIS Terra (5-year reference) and harmonized Landsat LSWI (10-year reference); time_series of Sentinel-2 LSWI and MSI in the burnt area and its control (2017-2025). MODIS sampling: on its own grid (one value per pixel) the region_stats of daytime LST (the three seasons), summer night-time LST, summer ET and summer and winter albedo, the series of the pair of ET, daytime LST, albedo and LAI, and the four MODIS recovery_metrics; at 1,000 m (500 m for ET, albedo and LAI), mixing neighbouring pixels, the region_stats of winter and spring ET, spring albedo, winter night-time LST and LAI, the series of LE and night-time LST, and the trend_table calls. For that reason the spring and winter regressions combine both samplings. No call returned warnings.\n\nComputations outside MonitorEO (Python): difference cover − grassland-shrubland of the same band and aspect and its median per cover; regression across strata ΔLST ~ ΔET + Δalbedo (and + Δmaximum temperature and Δnet radiation of WRF), as an approximation to Li et al. (2015) and Duveiller et al. (2018); in the pair, monthly difference, summer mean per year, relation with CWD (terciles of dry and wet years) and Mann-Kendall and Sen trends. Covariates of HighResClimNevada (WRF at 1 km, 2003-2022): net radiation, wind at 10 m and maximum and minimum air temperature of the cell nearest to each MODIS cell, only as covariates (its land surface model simulates its own vegetation: using them as an effect would be circular). Its relative humidity and precipitation were not used.",
  "sections": [
   {
-   "title": "Lo que no se ha comprobado y las limitaciones",
-   "text": "Comprobado: cada cifra sale de las respuestas de MonitorEO guardadas o de las tablas del caso (recalculadas desde los CSV de MonitorEO); ningún resultado tuvo avisos; el LSWI de Sentinel-2 y el de Landsat coinciden entre estratos (r = 0,999); el patrón entre cubiertas coincide en signo con el del incendio (un contraste independiente); los DOI de la literatura (scite). No comprobado: el valor absoluto de la ET y el LE (sin torres de flujo); la temperatura del aire; el efecto de la nieve en la temperatura; la representatividad de los estratos de herbazal, matorral y suelo desnudo (pocos y en cotas sin pastizal-matorral de referencia).\n\nLa LST no es la temperatura del aire: los efectos son de la superficie a las 13:30 y 01:30 con cielo despejado. El clima local del aire necesita estaciones (no se usaron). MOD16 es un modelo (Penman-Monteith con LAI, albedo y meteorología de reanálisis, 500 m, versión rellenada MOD16A2GF): sirve para comparar cubiertas, no como valor absoluto.\n\nHora de paso de MODIS. La de Terra se adelanta desde 2022 y la de Aqua se retrasa desde 2023 (comprobado con la banda Day_view_time en el caso C14 de EVEREST). Afecta a la LST de 2022-2025 de las métricas del incendio (Terra) y a la de 2023-2025 de las series y estratos de este caso (Aqua), y por tanto a la tendencia del enfriamiento del pinar; las diferencias entre cubiertas del mismo día son menos sensibles, pero no se ha cuantificado.\n\nMezcla de píxeles. Las llamadas de 0.3.98 muestreaban MODIS a 1.000 m (y a 500 m la ET, el albedo y el LAI) y mezclaban píxeles vecinos: por eso el encinar salía más cálido con MODIS. Seis region_stats (ET de invierno y primavera, albedo de primavera, LST de noche en invierno, LAI), la serie del LE, la de la LST de noche y los trend_table no se recalcularon (cuota) y siguen con el muestreo antiguo.\n\nAlbedo y nieve. Con 0.3.100 MCD43A3 tiene valores sobre nieve y la diferencia de albedo de invierno se duplica, pero la LST de MODIS lleva ahora filtro de nieve (solo días sin nieve) y no hay radiación incidente en el caso para pasar el albedo a W m⁻²: el efecto de la nieve en la temperatura sigue sin medirse. Con la nieve dentro, el contraste del albedo del incendio es más ruidoso que sin ella.\n\nLa comparación es emparejada, no causal: aunque se compara la misma banda y orientación, las cubiertas difieren en suelo, pendiente y posición (el encinar está en las laderas bajas y más soleadas); el incendio es el único contraste antes-después. La regresión del mecanismo explica poco (R² 0,25-0,34) y el albedo está confundido con la densidad del dosel; no se pudo separar el calor sensible. Las tendencias anuales de trend_table de la LST (media anual de las imágenes de cielo despejado, sesgada hacia el verano) no coinciden con las de las medias mensuales y no se interpretan. HighResClimNevada es una simulación sin asimilación ni corrección de sesgo, a 1 km y hasta 2022; TerraClimate (4,6 km) llega a 2024; Sentinel-2 da 8-9 años, pocos para separar años secos.\n\nLo que no se estudió: la precipitación y la humedad de reanálisis o modelos (decisión del responsable del caso), el albedo de Sentinel-2 a 20 m (cuota) y ECOSTRESS de noche (lo usa C19). Haría falta: torres de flujo o estaciones bajo dosel y en abierto para validar la ET y pasar de la superficie al aire, y el albedo con nieve junto a la radiación incidente para medir el efecto de la nieve."
+   "title": "What has not been checked, and the limitations",
+   "text": "Checked: every figure comes from the saved MonitorEO responses or from the tables of the case (recomputed from the MonitorEO CSVs); no result had warnings; Sentinel-2 and Landsat LSWI agree across strata (r = 0.999); the pattern between covers agrees in sign with that of the fire (an independent contrast); the DOIs of the literature (scite). Not checked: the absolute value of ET and LE (no flux towers); air temperature; the effect of snow on temperature; the representativeness of the strata of herbaceous grassland, shrubland and bare soil (few, and at elevations without reference grassland-shrubland).\n\nLST is not air temperature: the effects are those of the surface at 13:30 and 01:30 under clear sky. The local air climate needs weather stations (not used). MOD16 is a model (Penman-Monteith with LAI, albedo and reanalysis meteorology, 500 m, gap-filled version MOD16A2GF): it serves to compare covers, not as an absolute value.\n\nMODIS overpass time. That of Terra has been getting earlier since 2022 and that of Aqua later since 2023 (checked with the Day_view_time band in EVEREST case C14). It affects the 2022-2025 LST of the fire metrics (Terra) and the 2023-2025 LST of the series and strata of this case (Aqua), and therefore the trend of the pine forest cooling; differences between covers on the same day are less sensitive, but this has not been quantified.\n\nPixel mixing. Six region_stats (winter and spring ET, spring albedo, winter night-time LST, LAI), the LE series, the night-time LST series and the trend_table calls were sampled at 1,000 m (500 m for ET, albedo and LAI) and not on the MODIS grid, so they mix neighbouring pixels. That mixing partly explains why holm oak forest comes out warmer with MODIS than with Landsat; on the MODIS grid the difference with Landsat is smaller, but it does not disappear.\n\nAlbedo and snow. The MCD43A3 albedo includes the values over snow, but the MODIS LST carries a snow filter (snow-free days only) and the case has no incoming radiation to convert albedo into W m⁻²: the effect of snow on temperature has not been measured. With snow included, the albedo contrast of the fire is noisy, because snow does not fall in the same way on the burnt area and on the control ring.\n\nThe comparison is paired, not causal: although the same band and aspect are compared, the covers differ in soil, slope and position (holm oak forest lies on the lower, sunnier slopes); the fire is the only before-after contrast. The regression of the mechanism explains little (R² 0.25-0.34) and albedo is confounded with canopy density; sensible heat could not be separated. The annual LST trends of trend_table (annual mean of the clear-sky images, biased towards summer) do not agree with those of the monthly means and are not interpreted. HighResClimNevada is a simulation without data assimilation or bias correction, at 1 km and up to 2022; TerraClimate (4.6 km) reaches 2024; Sentinel-2 gives 8-9 years, too few to separate dry years.\n\nWhat was not studied: precipitation and moisture from reanalyses or models (decision of the case lead), Sentinel-2 albedo at 20 m (quota) and night-time ECOSTRESS (used by C19). What would be needed: flux towers or stations under the canopy and in the open to validate ET and to go from the surface to the air, and incoming radiation together with the albedo with snow to measure the effect of snow."
   },
   {
-   "title": "Qué dice la literatura",
-   "text": "De día la mayoría de los bosques enfrían la superficie frente al terreno abierto y de noche la mayoría están más templados (Li et al. 2015; comprobado con scite), como aquí. El enfriamiento por la pérdida de calor latente y sensible (procesos no radiativos) suele dominar sobre el calentamiento por el menor albedo en latitudes medias (Bright et al. 2017; Alkama y Cescatti 2016), y pasar de bosque a pasto sube el albedo y baja la ET, con un signo que depende de cuál domine (Duveiller et al. 2018). Los bosques y los árboles regulan el agua y la temperatura local (Ellison et al. 2017). La ET es la de MOD16 (Mu et al. 2011); el MSI y el LSWI, los de Hunt y Rock (1989) y Xiao et al. (2004); las métricas del incendio, las de Marcos et al. (2023).\n\nAlkama, R., & Cescatti, A. (2016). Biophysical climate impacts of recent changes in global forest cover. Science. https://doi.org/10.1126/science.aac8083\n\nBright, R. M., et al. (2017). Local temperature response to land cover and management change driven by non-radiative processes. Nature Climate Change. https://doi.org/10.1038/nclimate3250\n\nDuveiller, G., Hooker, J., & Cescatti, A. (2018). The mark of vegetation change on Earth's surface energy balance. Nature Communications. https://doi.org/10.1038/s41467-017-02810-8\n\nEllison, D., et al. (2017). Trees, forests and water: cool insights for a hot world. Global Environmental Change. https://doi.org/10.1016/j.gloenvcha.2017.01.002\n\nGarcía-Valdecasas Ojeda, M., et al. (2025). HighResClimNevada: a high-resolution climatological dataset for a high-altitude region in southern Spain (Sierra Nevada). Earth System Science Data, 17, 2809-2829. https://doi.org/10.5194/essd-17-2809-2025\n\nHunt, E. R., Jr., & Rock, B. N. (1989). Detection of changes in leaf water content using near- and middle-infrared reflectances. Remote Sensing of Environment, 30, 43-54. https://doi.org/10.1016/0034-4257(89)90046-1\n\nLi, Y., et al. (2015). Local cooling and warming effects of forests based on satellite observations. Nature Communications. https://doi.org/10.1038/ncomms7603\n\nMarcos, B., Gonçalves, J., Alcaraz-Segura, D., Cunha, M., & Honrado, J. P. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment, 286, 113441. https://doi.org/10.1016/j.rse.2022.113441\n\nMu, Q., Zhao, M., & Running, S. W. (2011). Improvements to a MODIS global terrestrial evapotranspiration algorithm. Remote Sensing of Environment, 115, 1781-1800. https://doi.org/10.1016/j.rse.2011.02.019\n\nXiao, X., et al. (2004). Modeling gross primary production of temperate deciduous broadleaf forest using satellite images and climate data. Remote Sensing of Environment, 91, 256-270. https://doi.org/10.1016/j.rse.2004.03.010"
+   "title": "What the literature says",
+   "text": "By day most forests cool the surface compared with open land and at night most are warmer (Li et al. 2015; checked with scite), as here. Cooling through the loss of latent and sensible heat (non-radiative processes) usually dominates over the warming due to the lower albedo at mid latitudes (Bright et al. 2017; Alkama and Cescatti 2016), and changing from forest to grassland raises albedo and lowers ET, with a sign that depends on which dominates (Duveiller et al. 2018). Forests and trees regulate water and local temperature (Ellison et al. 2017). ET is that of MOD16 (Mu et al. 2011); MSI and LSWI, those of Hunt and Rock (1989) and Xiao et al. (2004); the fire metrics, those of Marcos et al. (2023).\n\nAlkama, R., & Cescatti, A. (2016). Biophysical climate impacts of recent changes in global forest cover. Science. https://doi.org/10.1126/science.aac8083\n\nBright, R. M., et al. (2017). Local temperature response to land cover and management change driven by non-radiative processes. Nature Climate Change. https://doi.org/10.1038/nclimate3250\n\nDuveiller, G., Hooker, J., & Cescatti, A. (2018). The mark of vegetation change on Earth's surface energy balance. Nature Communications. https://doi.org/10.1038/s41467-017-02810-8\n\nEllison, D., et al. (2017). Trees, forests and water: cool insights for a hot world. Global Environmental Change. https://doi.org/10.1016/j.gloenvcha.2017.01.002\n\nGarcía-Valdecasas Ojeda, M., et al. (2025). HighResClimNevada: a high-resolution climatological dataset for a high-altitude region in southern Spain (Sierra Nevada). Earth System Science Data, 17, 2809-2829. https://doi.org/10.5194/essd-17-2809-2025\n\nHunt, E. R., Jr., & Rock, B. N. (1989). Detection of changes in leaf water content using near- and middle-infrared reflectances. Remote Sensing of Environment, 30, 43-54. https://doi.org/10.1016/0034-4257(89)90046-1\n\nLi, Y., et al. (2015). Local cooling and warming effects of forests based on satellite observations. Nature Communications. https://doi.org/10.1038/ncomms7603\n\nMarcos, B., Gonçalves, J., Alcaraz-Segura, D., Cunha, M., & Honrado, J. P. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment, 286, 113441. https://doi.org/10.1016/j.rse.2022.113441\n\nMu, Q., Zhao, M., & Running, S. W. (2011). Improvements to a MODIS global terrestrial evapotranspiration algorithm. Remote Sensing of Environment, 115, 1781-1800. https://doi.org/10.1016/j.rse.2011.02.019\n\nXiao, X., et al. (2004). Modeling gross primary production of temperate deciduous broadleaf forest using satellite images and climate data. Remote Sensing of Environment, 91, 256-270. https://doi.org/10.1016/j.rse.2004.03.010"
   },
   {
-   "title": "Fuentes y referencias del texto",
-   "text": "Mapa Forestal de España 1:50.000 (MFE50), provincias de Granada y Almería, MITECO (descargado por el caso C19). Perímetro oficial del incendio de Lanjarón de 2005. HighResClimNevada: García-Valdecasas Ojeda et al. (2025); datos en Zenodo, https://doi.org/10.5281/zenodo.14883471, CC BY 4.0 (radiación neta, viento a 10 m, tasmax y tasmin diarias y DTR anual, 1991-2022). Polígonos de la WDPA (UNEP-WCMC e IUCN, Protected Planet).\n\nDatos y cálculo: MODIS MOD16A2GF, MOD16A2, MCD43A3, MYD11A1, MOD11A1 y MCD15A3H V061 (NASA LP DAAC), Copernicus Sentinel-2 (2017-2025), Landsat Collection 2 Level-2 (cortesía del U.S. Geological Survey), TerraClimate, CORINE Land Cover 2000 (Copernicus Land Monitoring Service) y Copernicus DEM, con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). Los DOI de la literatura se verificaron con scite el 2026-11-28 (sin retractaciones). Las referencias de los datos y los métodos que devuelve cada herramienta, con sus créditos, están al final de la página."
+   "title": "Sources and references of the text",
+   "text": "Mapa Forestal de España 1:50,000 (Spanish Forest Map, MFE50), provinces of Granada and Almería, MITECO (downloaded by case C19). Official perimeter of the 2005 Lanjarón fire. HighResClimNevada: García-Valdecasas Ojeda et al. (2025); data in Zenodo, https://doi.org/10.5281/zenodo.14883471, CC BY 4.0 (net radiation, wind at 10 m, daily tasmax and tasmin and annual DTR, 1991-2022). WDPA polygons (UNEP-WCMC and IUCN, Protected Planet).\n\nData and computation: MODIS MOD16A2GF, MOD16A2, MCD43A3, MYD11A1, MOD11A1 and MCD15A3H V061 (NASA LP DAAC), Copernicus Sentinel-2 (2017-2025), Landsat Collection 2 Level-2 (courtesy of the U.S. Geological Survey), TerraClimate, CORINE Land Cover 2000 (Copernicus Land Monitoring Service) and Copernicus DEM, with MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) and Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). The DOIs of the literature were verified with scite on 2026-11-28 (no retractions). The references of the data and methods returned by each tool, with their credits, are at the end of the page."
   }
  ],
  "region": {
   "name": "Sierra Nevada",
-  "full_name": "Espacio natural de Sierra Nevada, Parque Nacional (WDPA 389011) y Parque Natural (ZEC/ZEPA Sierra Nevada, WDPA 555588878), Granada y Almería, España",
-  "designation": "Parque Nacional y Parque Natural (ZEC/ZEPA)",
+  "full_name": "Sierra Nevada protected area, National Park (WDPA 389011) and Natural Park (SAC/SPA Sierra Nevada, WDPA 555588878), Granada and Almería, Spain",
+  "designation": "National Park and Natural Park (SAC/SPA)",
   "wdpa_id": 555588878,
   "area_km2": 1722.4
  },
@@ -126,30 +127,29 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "collection": "EVEREST · case studies applied to management (November 2026)",
  "keywords": [
-  "regulación climática",
-  "clima local",
-  "evapotranspiración",
-  "calor latente",
+  "climate regulation",
+  "local climate",
+  "evapotranspiration",
+  "latent heat",
   "albedo",
-  "temperatura de la superficie",
+  "land surface temperature",
   "LST",
   "LAI",
   "LSWI",
   "MSI",
-  "pinar",
-  "robledal",
-  "encinar",
-  "pastizal",
-  "incendio de Lanjarón",
-  "años secos",
+  "pine forest",
+  "Pyrenean oak forest",
+  "holm oak forest",
+  "grassland",
+  "Lanjarón fire",
+  "dry years",
   "HighResClimNevada",
-  "Sierra Nevada",
-  "gestión"
+  "Sierra Nevada"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -163,11 +163,11 @@
   {
    "id": "r1",
    "kind": "figure",
-   "title": "El pinar denso frente al pastizal-matorral mes a mes, a 1.600-2.000 m (MODIS, Sentinel-2 y Landsat, 2003-2025)",
-   "caption": "Diferencia pinar denso − pastizal-matorral de cada mes (medias de 2003-2025; LSWI de Landsat desde 2013 y de Sentinel-2 desde 2017), con MODIS recalculado con MonitorEO 0.3.100. La superficie del pinar está de 1,4 a 3,8 °C más fresca de día y de 1,1 a 1,7 °C más templada de noche todo el año; evapotranspira más de marzo a octubre (calor latente de 4,5 a 12,3 W m⁻² mayor); es más oscura todo el año (más en invierno, con la nieve del pasto); y tiene más agua en la vegetación, sobre todo en invierno. El LE no se recalculó (0.3.98).",
+   "title": "Dense pine forest versus grassland-shrubland month by month, at 1,600-2,000 m (MODIS, Sentinel-2 and Landsat, 2003-2025)",
+   "caption": "Difference dense pine forest − grassland-shrubland of each month (means of 2003-2025; Landsat LSWI since 2013 and Sentinel-2 since 2017). The surface of the pine forest is 1.4 to 3.8 °C cooler by day and 1.1 to 1.7 °C warmer at night all year round; it evapotranspires more from March to October (latent heat 4.5 to 12.3 W m⁻² higher); it is darker all year (more so in winter, with the snow on the grassland); and it has more water in the vegetation, especially in winter. LE and night-time LST were sampled at 500 and 1,000 m, mixing neighbouring pixels.",
    "tool": null,
-   "image": "files/fig_par_delta_mensual_0_3_100.png",
-   "file": "files/fig_par_delta_mensual_0_3_100.png",
+   "image": "files/fig_par_delta_mensual.png",
+   "file": "files/fig_par_delta_mensual.png",
    "call": null,
    "references": [
     21
@@ -177,26 +177,33 @@
    "id": "r2",
    "kind": "chart",
    "chart": "table",
-   "title": "Diferencia de cada cubierta con el pastizal-matorral en temperatura de la superficie, evapotranspiración, albedo, LAI y agua en la vegetación",
-   "caption": "Mediana de las diferencias de los estratos de cada cubierta con el pastizal-matorral de su misma banda de 200 m y su misma orientación (69 estratos; MODIS recalculado con 0.3.100 donde se repitió). Pinar denso: −2,79 °C de día en verano, +1,24 °C de noche, +2,11 kg m⁻² de ET cada 8 días, albedo −0,022 y LSWI de Sentinel-2 +0,188. La LST del encinar con MODIS (+0,56 °C) no es fiable: con Landsat está 1,30 °C más fresco.",
+   "title": "Difference of each cover with the grassland-shrubland in land surface temperature, evapotranspiration, albedo, LAI and water in the vegetation",
+   "caption": "Median of the differences of the strata of each cover with the grassland-shrubland of the same 200 m band and the same aspect (69 strata). Dense pine forest: −2.79 °C by day in summer, +1.24 °C at night, +2.11 kg m⁻² of ET every 8 days, albedo −0.022 and Sentinel-2 LSWI +0.188. The MODIS LST of holm oak forest (+0.56 °C) is not reliable: with Landsat it is 1.30 °C cooler.",
    "tool": null,
-   "csv": "data/delta_por_cubierta_0_3_100.csv",
+   "csv": "data/delta_by_cover.csv",
    "png": null,
    "unit": "",
    "step": null,
    "call": null,
    "references": [
     21
-   ]
+   ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   }
   },
   {
    "id": "r3",
    "kind": "figure",
-   "title": "Más evapotranspiración, superficie más fresca; más oscuro, también más fresco (69 estratos, verano)",
-   "caption": "Cada punto es un estrato cubierta|banda|orientación frente al pastizal-matorral de su banda y orientación (MonitorEO 0.3.100). La LST de verano baja cuanto más evapotranspira la cubierta (r = −0,34), y también cuanto más oscura es: el albedo no es la causa (lo oscuro se calentaría), sino un indicador de dosel denso. Regresión: R² 0,25 (p de la ET 0,003).",
+   "title": "More evapotranspiration, cooler surface; darker, also cooler (69 strata, summer)",
+   "caption": "Each point is a stratum cover|band|aspect versus the grassland-shrubland of its band and aspect. Summer LST is lower the more the cover evapotranspires (r = −0.34), and also the darker it is: albedo is not the cause (a dark surface would warm up), but an indicator of dense canopy. Regression: R² 0.25 (p of ET 0.003).",
    "tool": null,
-   "image": "files/fig_estratos_mecanismo_0_3_100.png",
-   "file": "files/fig_estratos_mecanismo_0_3_100.png",
+   "image": "files/fig_estratos_mecanismo.png",
+   "file": "files/fig_estratos_mecanismo.png",
    "call": null,
    "references": [
     21
@@ -206,8 +213,8 @@
    "id": "r4",
    "kind": "chart",
    "chart": "series",
-   "title": "Temperatura de la superficie de día del pinar denso y del pastizal-matorral de 1.600-2.000 m (MODIS Aqua, mensual, 2003-2025)",
-   "caption": "LST media mensual de MODIS Aqua (13:30, cielo despejado, sin nieve) de las dos zonas del par (recálculo con MonitorEO 0.3.100). El pinar está más fresco todos los meses; en los 8 veranos más secos, 3,34 °C, y en los 8 más húmedos, 3,18 °C. Aqua pasa cada vez más tarde desde 2023: la LST absoluta de 2023-2025 no es comparable con la de antes.",
+   "title": "Daytime land surface temperature of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MODIS Aqua, monthly, 2003-2025)",
+   "caption": "Monthly mean LST of MODIS Aqua (13:30, clear sky, snow-free) of the two areas of the pair. The pine forest is cooler every month; in the 8 driest summers by 3.34 °C, and in the 8 wettest by 3.18 °C. Aqua has been passing later and later since 2023: the absolute LST of 2023-2025 is not comparable with that of earlier years.",
    "tool": "time_series",
    "csv": "data/LST_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
    "png": "files/LST_Modis_monthly_mean_2003-01-01_2025-12-31.png",
@@ -237,6 +244,13 @@
     31,
     32
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "LST",
@@ -250,8 +264,8 @@
    "id": "r5",
    "kind": "chart",
    "chart": "series",
-   "title": "Evapotranspiración del pinar denso y del pastizal-matorral de 1.600-2.000 m (MOD16A2GF, mensual, 2003-2025)",
-   "caption": "ET media mensual (kg m⁻² cada 8 días) de las dos zonas del par (recálculo 0.3.100). En verano el pinar evapotranspira de media 2,45 kg m⁻² más cada 8 días; de noviembre a febrero, algo menos. MOD16 es un modelo: sirve para comparar, no como valor absoluto.",
+   "title": "Evapotranspiration of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MOD16A2GF, monthly, 2003-2025)",
+   "caption": "Monthly mean ET (kg m⁻² every 8 days) of the two areas of the pair. In summer the pine forest evapotranspires on average 2.45 kg m⁻² more every 8 days; from November to February, slightly less. MOD16 is a model: it serves to compare, not as an absolute value.",
    "tool": "time_series",
    "csv": "data/ET_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
    "png": "files/ET_Modis_monthly_mean_2003-01-01_2025-12-31.png",
@@ -278,6 +292,13 @@
     21,
     25
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "ET",
@@ -291,8 +312,8 @@
    "id": "r6",
    "kind": "chart",
    "chart": "series",
-   "title": "Albedo del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD43A3, mensual, 2003-2025)",
-   "caption": "Albedo medio mensual, ya con valores sobre nieve (recálculo 0.3.100). El pinar es más oscuro todo el año; en enero y febrero, 0,041 y 0,048 menos que el pastizal-matorral nevado (sin la nieve, 0,025). Lo oscuro calentaría al pinar; aun así está más fresco.",
+   "title": "Albedo of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MCD43A3, monthly, 2003-2025)",
+   "caption": "Monthly mean albedo, with the values over snow. The pine forest is darker all year; in January and February, by 0.041 and 0.048 compared with the snow-covered grassland-shrubland. Being darker would warm the pine forest; still it is cooler.",
    "tool": "time_series",
    "csv": "data/ALBEDO_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
    "png": "files/ALBEDO_Modis_monthly_mean_2003-01-01_2025-12-31.png",
@@ -319,6 +340,13 @@
     26,
     27
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "ALBEDO",
@@ -332,8 +360,8 @@
    "id": "r7",
    "kind": "chart",
    "chart": "series",
-   "title": "Índice de área foliar del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD15A3H, mensual, 2003-2025)",
-   "caption": "LAI medio mensual de las dos zonas (recálculo 0.3.100). La ventaja del pinar (+0,84 de media en el par) baja 0,0045 por año (p = 0,057; en verano 0,0051, p = 0,034): una señal a vigilar.",
+   "title": "Leaf area index of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MCD15A3H, monthly, 2003-2025)",
+   "caption": "Monthly mean LAI of the two areas. The advantage of the pine forest (+0.84 on average in the pair) decreases by 0.0045 per year (p = 0.057; in summer 0.0051, p = 0.034), at the limit of significance.",
    "tool": "time_series",
    "csv": "data/LAI_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
    "png": "files/LAI_Modis_monthly_mean_2003-01-01_2025-12-31.png",
@@ -360,6 +388,13 @@
     20,
     21
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "LAI",
@@ -373,8 +408,8 @@
    "id": "r8",
    "kind": "chart",
    "chart": "series",
-   "title": "Agua en la vegetación del pinar denso y del pastizal-matorral de 1.600-2.000 m (LSWI de Sentinel-2, mensual, 2017-2025)",
-   "caption": "LSWI medio mensual de Sentinel-2 de las dos zonas. El pinar tiene más agua en la vegetación todo el año: la diferencia va de 0,17 en mayo-junio, cuando verdea el pasto, a 0,32-0,36 en diciembre-enero. Landsat da lo mismo.",
+   "title": "Water in the vegetation of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (Sentinel-2 LSWI, monthly, 2017-2025)",
+   "caption": "Monthly mean Sentinel-2 LSWI of the two areas. The pine forest has more water in the vegetation all year: the difference ranges from 0.17 in May-June, when the grass greens up, to 0.32-0.36 in December-January. Landsat gives the same.",
    "tool": "time_series",
    "csv": "data/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31.csv",
    "png": "files/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31.png",
@@ -404,6 +439,13 @@
     22,
     34
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -417,24 +459,31 @@
    "id": "r9",
    "kind": "chart",
    "chart": "table",
-   "title": "Cada verano, el pinar denso frente al pastizal-matorral y el déficit hídrico (2003-2025)",
-   "caption": "Diferencia pinar − pastizal-matorral de la media de verano de cada año (LST de día, ET, LAI y albedo; MODIS recalculado con 0.3.100) y déficit hídrico climático anual (CWD) de TerraClimate en el Parque Nacional (hasta 2024). Los años secos (CWD de 603 mm o más) no reducen el enfriamiento del pinar; sí su ventaja de ET. La tendencia del enfriamiento (+0,028 °C por año, p = 0,057) incluye los años de la deriva de la hora de paso de Aqua.",
+   "title": "Each summer, dense pine forest versus grassland-shrubland and the water deficit (2003-2025)",
+   "caption": "Difference pine − grassland-shrubland of the summer mean of each year (MODIS daytime LST, ET, LAI and albedo) and annual climatic water deficit (CWD) of TerraClimate in the National Park (up to 2024). Dry years (CWD of 603 mm or more) do not reduce the cooling of the pine forest; they do reduce its ET advantage. The trend of the cooling (+0.028 °C per year, p = 0.057) includes the years of the drift of the Aqua overpass time.",
    "tool": null,
-   "csv": "data/par_verano_anual_0_3_100.csv",
+   "csv": "data/pair_summer_by_year.csv",
    "png": null,
    "unit": "",
    "step": null,
    "call": null,
    "references": [
     21
-   ]
+   ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   }
   },
   {
    "id": "r10",
    "kind": "chart",
    "chart": "series",
-   "title": "Déficit hídrico climático anual del Parque Nacional (TerraClimate, 2003-2024)",
-   "caption": "CWD anual (mm). Años secos (603 mm o más): 2003, 2005, 2016, 2017, 2019, 2021, 2022 y 2024; húmedos (532 mm o menos): 2004, 2006-2008, 2010, 2013, 2014 y 2018. Es el único indicador de sequía del caso: no se estudió la precipitación.",
+   "title": "Annual climatic water deficit of the National Park (TerraClimate, 2003-2024)",
+   "caption": "Annual CWD (mm). Dry years (603 mm or more): 2003, 2005, 2016, 2017, 2019, 2021, 2022 and 2024; wet years (532 mm or less): 2004, 2006-2008, 2010, 2013, 2014 and 2018. It is the only drought indicator of the case: precipitation was not studied.",
    "tool": "time_series",
    "csv": "data/CWD_TerraClimate_annual_sum_2003-01-01_2024-12-31.csv",
    "png": "files/CWD_TerraClimate_annual_sum_2003-01-01_2024-12-31.png",
@@ -461,6 +510,13 @@
     21,
     29
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "CWD",
@@ -474,8 +530,8 @@
    "id": "r11",
    "kind": "chart",
    "chart": "table",
-   "title": "Temperatura de la superficie de día tras el incendio de Lanjarón de 2005 frente a su control (MODIS, 2000-2025)",
-   "caption": "LST mensual de día de MODIS de la zona quemada (3.382,6 ha), de un anillo de control a la misma altitud y de su diferencia, con las métricas de Marcos et al. (2023) (recálculo 0.3.100). La diferencia pasó de +0,16 °C antes a +2,04 °C en 2006 y +0,80 °C en 2024 (84,6 % recuperado). La hora de paso de Terra se adelanta desde 2022.",
+   "title": "Daytime land surface temperature after the 2005 Lanjarón fire versus its control (MODIS, 2000-2025)",
+   "caption": "Monthly daytime MODIS LST of the burnt area (3,382.6 ha), of a control ring at the same elevation and of their difference, with the metrics of Marcos et al. (2023). The difference went from +0.16 °C before to +2.04 °C in 2006 and +0.80 °C in 2024 (84.6 % recovered). The Terra overpass time has been getting earlier since 2022.",
    "tool": "recovery_metrics",
    "csv": "data/recovery_LST_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
    "png": "files/recovery_LST_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
@@ -530,6 +586,13 @@
     31,
     33
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "LST",
@@ -543,8 +606,8 @@
    "id": "r12",
    "kind": "chart",
    "chart": "table",
-   "title": "Evapotranspiración tras el incendio de Lanjarón frente a su control (MOD16, 2000-2025)",
-   "caption": "La diferencia afectada − control de la ET pasó de +0,88 antes a −0,73 kg m⁻² cada 8 días en 2006 y −0,64 en 2024 (65,9 % recuperado; sube 0,013 por año, p = 0,025): 19 años después la zona quemada evapotranspira menos.",
+   "title": "Evapotranspiration after the Lanjarón fire versus its control (MOD16, 2000-2025)",
+   "caption": "The affected − control difference of ET went from +0.88 before to −0.73 kg m⁻² every 8 days in 2006 and −0.64 in 2024 (65.9 % recovered; it rises by 0.013 per year, p = 0.025): 19 years later the burnt area evapotranspires less.",
    "tool": "recovery_metrics",
    "csv": "data/recovery_ET_Modis_2005-09-22_monthly_2000-01-01_2025-12-31.csv",
    "png": "files/recovery_ET_Modis_2005-09-22_monthly_2000-01-01_2025-12-31.png",
@@ -597,6 +660,13 @@
     25,
     28
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "ET",
@@ -610,8 +680,8 @@
    "id": "r13",
    "kind": "chart",
    "chart": "table",
-   "title": "Albedo tras el incendio de Lanjarón frente a su control (MCD43A3, 2000-2025)",
-   "caption": "El albedo quemado cayó primero (carbón) y después quedó por encima del control (+0,018 en enero de 2008, +0,011 en 2024): la superficie se aclaró y aun así se calentó. Con la nieve dentro (0.3.100) la serie es más ruidosa (impacto de 5,2 MAD, antes 16,4) y sin tendencia.",
+   "title": "Albedo after the Lanjarón fire versus its control (MCD43A3, 2000-2025)",
+   "caption": "The albedo of the burnt area dropped first (charcoal) and then stayed above the control (+0.018 in January 2008, +0.011 in 2024): the surface became brighter and still warmed up. With snow included, the series is noisy (impact of 5.2 MAD) and has no trend.",
    "tool": "recovery_metrics",
    "csv": "data/recovery_ALBEDO_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
    "png": "files/recovery_ALBEDO_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
@@ -664,6 +734,13 @@
     27,
     28
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "ALBEDO",
@@ -677,8 +754,8 @@
    "id": "r14",
    "kind": "chart",
    "chart": "table",
-   "title": "Temperatura de la superficie de noche tras el incendio de Lanjarón frente a su control (MODIS, 2000-2025)",
-   "caption": "La diferencia afectada − control de noche pasó de +0,57 °C antes a +0,13 °C en 2006 y +0,27 °C en 2024: al perder el pinar, la superficie se templa menos de noche.",
+   "title": "Night-time land surface temperature after the Lanjarón fire versus its control (MODIS, 2000-2025)",
+   "caption": "The affected − control difference at night went from +0.57 °C before to +0.13 °C in 2006 and +0.27 °C in 2024: without the pine forest, the surface stays less warm at night.",
    "tool": "recovery_metrics",
    "csv": "data/recovery_LST_NIGHT_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
    "png": "files/recovery_LST_NIGHT_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
@@ -733,6 +810,13 @@
     31,
     33
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "LST_NIGHT",
@@ -746,8 +830,8 @@
    "id": "r15",
    "kind": "chart",
    "chart": "table",
-   "title": "Agua en la vegetación tras el incendio de Lanjarón frente a su control (LSWI de Landsat, 1995-2025)",
-   "caption": "LSWI de Landsat armonizado, referencia de 10 años (MonitorEO 0.3.98). La diferencia afectada − control pasó de +0,050 a −0,069 en 2006 (−18,3 MAD) y −0,015 en 2024 (63,0 % recuperado; nuevo equilibrio a los 10,5 años, sin vuelta a la referencia): la zona quemada, que tenía más agua que su control, tiene ahora algo menos.",
+   "title": "Water in the vegetation after the Lanjarón fire versus its control (Landsat LSWI, 1995-2025)",
+   "caption": "Harmonized Landsat LSWI, 10-year reference. The affected − control difference went from +0.050 to −0.069 in 2006 (−18.3 MAD) and −0.015 in 2024 (63.0 % recovered; new equilibrium after 10.5 years, without returning to the reference): the burnt area, which had more water than its control, now has slightly less.",
    "tool": "recovery_metrics",
    "csv": "data/recovery_LSWI_Landsat_2005-09-22_monthly_1995-01-01_2025-12-31.csv",
    "png": "files/recovery_LSWI_Landsat_2005-09-22_monthly_1995-01-01_2025-12-31.png",
@@ -809,6 +893,13 @@
     28,
     34
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -822,8 +913,8 @@
    "id": "r16",
    "kind": "chart",
    "chart": "series",
-   "title": "Agua en la vegetación de la zona quemada y de su control (LSWI de Sentinel-2, 2017-2025)",
-   "caption": "LSWI mensual de Sentinel-2 de la zona quemada y del anillo de control. 12-20 años después del incendio la zona quemada sigue algo más seca en verano (−0,013) y otoño (−0,028), y no en primavera (+0,008).",
+   "title": "Water in the vegetation of the burnt area and its control (Sentinel-2 LSWI, 2017-2025)",
+   "caption": "Monthly Sentinel-2 LSWI of the burnt area and of the control ring. 12-20 years after the fire the burnt area is still somewhat drier in summer (−0.013) and autumn (−0.028), but not in spring (+0.008).",
    "tool": "time_series",
    "csv": "data/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31-2.csv",
    "png": "files/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31-2.png",
@@ -875,6 +966,13 @@
     23,
     34
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -888,8 +986,8 @@
    "id": "r17",
    "kind": "chart",
    "chart": "table",
-   "title": "Observaciones válidas del albedo de MODIS cada invierno (MCD43A3, 2003/04-2024/25)",
-   "caption": "Imágenes y observaciones válidas por píxel del albedo en diciembre-febrero (MonitorEO 0.3.98, con el filtro de nieve de entonces): mediana de 37 por invierno, con años en que solo el 21 % del pastizal-matorral tiene dato.",
+   "title": "Valid observations of the MODIS albedo each winter, without the values over snow (MCD43A3, 2003/04-2024/25)",
+   "caption": "Images and valid observations per pixel of the albedo in December-February with the snow filter, which removes the values over snow: median of 37 per winter, with years in which only 21 % of the grassland-shrubland has data. This is why the winter albedo of this report includes the values over snow.",
    "tool": "image_count",
    "csv": "data/image_count_ALBEDO_Modis_annual_2003-12-01_2025-02-28.csv",
    "png": "files/image_count_ALBEDO_Modis_annual_2003-12-01_2025-02-28.png",
@@ -920,6 +1018,13 @@
     26,
     27
    ],
+   "region_labels": {
+    "affected": "Burnt area",
+    "control": "Control ring",
+    "affected - control": "Burnt area − control",
+    "pastizal_matorral": "Grassland-shrubland",
+    "pinar_denso": "Dense pine forest"
+   },
    "manual": [
     {
      "variable": "ALBEDO",
@@ -932,212 +1037,206 @@
  ],
  "files": [
   {
-   "path": "files/fig_par_delta_mensual_0_3_100.png",
-   "title": "Figure (PNG): El pinar denso frente al pastizal-matorral mes a mes, a 1.600-2.000 m (MODIS, Sentinel-2 y Landsat, 2003-2025)",
+   "path": "files/fig_par_delta_mensual.png",
+   "title": "Figure (PNG): Dense pine forest versus grassland-shrubland month by month, at 1,600-2,000 m (MODIS, Sentinel-2 and Landsat, 2003-2025)",
    "type": "PNG",
-   "bytes": 85528
+   "bytes": 89037
   },
   {
-   "path": "data/delta_por_cubierta_0_3_100.csv",
-   "title": "Table (CSV): Diferencia de cada cubierta con el pastizal-matorral en temperatura de la superficie, evapotranspiración, albedo, LAI y agua en la vegetación",
+   "path": "data/delta_by_cover.csv",
+   "title": "Table (CSV): Difference of each cover with the grassland-shrubland in land surface temperature, evapotranspiration, albedo, LAI and water in the vegetation",
    "type": "CSV",
-   "bytes": 824
+   "bytes": 823
   },
   {
-   "path": "files/fig_estratos_mecanismo_0_3_100.png",
-   "title": "Figure (PNG): Más evapotranspiración, superficie más fresca; más oscuro, también más fresco (69 estratos, verano)",
+   "path": "files/fig_estratos_mecanismo.png",
+   "title": "Figure (PNG): More evapotranspiration, cooler surface; darker, also cooler (69 strata, summer)",
    "type": "PNG",
-   "bytes": 59577
+   "bytes": 58263
   },
   {
    "path": "data/LST_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Temperatura de la superficie de día del pinar denso y del pastizal-matorral de 1.600-2.000 m (MODIS Aqua, mensual, 2003-2025)",
+   "title": "Table (CSV): Daytime land surface temperature of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MODIS Aqua, monthly, 2003-2025)",
    "type": "CSV",
    "bytes": 50565
   },
   {
    "path": "files/LST_Modis_monthly_mean_2003-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Temperatura de la superficie de día del pinar denso y del pastizal-matorral de 1.600-2.000 m (MODIS Aqua, mensual, 2003-2025)",
+   "title": "Chart (PNG): Daytime land surface temperature of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MODIS Aqua, monthly, 2003-2025)",
    "type": "PNG",
    "bytes": 222017
   },
   {
    "path": "data/ET_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Evapotranspiración del pinar denso y del pastizal-matorral de 1.600-2.000 m (MOD16A2GF, mensual, 2003-2025)",
+   "title": "Table (CSV): Evapotranspiration of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MOD16A2GF, monthly, 2003-2025)",
    "type": "CSV",
    "bytes": 55922
   },
   {
    "path": "files/ET_Modis_monthly_mean_2003-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Evapotranspiración del pinar denso y del pastizal-matorral de 1.600-2.000 m (MOD16A2GF, mensual, 2003-2025)",
+   "title": "Chart (PNG): Evapotranspiration of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MOD16A2GF, monthly, 2003-2025)",
    "type": "PNG",
    "bytes": 227445
   },
   {
    "path": "data/ALBEDO_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Albedo del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD43A3, mensual, 2003-2025)",
+   "title": "Table (CSV): Albedo of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MCD43A3, monthly, 2003-2025)",
    "type": "CSV",
    "bytes": 51302
   },
   {
    "path": "files/ALBEDO_Modis_monthly_mean_2003-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Albedo del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD43A3, mensual, 2003-2025)",
+   "title": "Chart (PNG): Albedo of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MCD43A3, monthly, 2003-2025)",
    "type": "PNG",
    "bytes": 120242
   },
   {
    "path": "data/LAI_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Índice de área foliar del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD15A3H, mensual, 2003-2025)",
+   "title": "Table (CSV): Leaf area index of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MCD15A3H, monthly, 2003-2025)",
    "type": "CSV",
    "bytes": 48591
   },
   {
    "path": "files/LAI_Modis_monthly_mean_2003-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Índice de área foliar del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD15A3H, mensual, 2003-2025)",
+   "title": "Chart (PNG): Leaf area index of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (MCD15A3H, monthly, 2003-2025)",
    "type": "PNG",
    "bytes": 158175
   },
   {
    "path": "data/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31.csv",
-   "title": "Table (CSV): Agua en la vegetación del pinar denso y del pastizal-matorral de 1.600-2.000 m (LSWI de Sentinel-2, mensual, 2017-2025)",
+   "title": "Table (CSV): Water in the vegetation of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (Sentinel-2 LSWI, monthly, 2017-2025)",
    "type": "CSV",
    "bytes": 20633
   },
   {
    "path": "files/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31.png",
-   "title": "Chart (PNG): Agua en la vegetación del pinar denso y del pastizal-matorral de 1.600-2.000 m (LSWI de Sentinel-2, mensual, 2017-2025)",
+   "title": "Chart (PNG): Water in the vegetation of the dense pine forest and the grassland-shrubland at 1,600-2,000 m (Sentinel-2 LSWI, monthly, 2017-2025)",
    "type": "PNG",
    "bytes": 113027
   },
   {
-   "path": "data/par_verano_anual_0_3_100.csv",
-   "title": "Table (CSV): Cada verano, el pinar denso frente al pastizal-matorral y el déficit hídrico (2003-2025)",
+   "path": "data/pair_summer_by_year.csv",
+   "title": "Table (CSV): Each summer, dense pine forest versus grassland-shrubland and the water deficit (2003-2025)",
    "type": "CSV",
    "bytes": 877
   },
   {
    "path": "data/CWD_TerraClimate_annual_sum_2003-01-01_2024-12-31.csv",
-   "title": "Table (CSV): Déficit hídrico climático anual del Parque Nacional (TerraClimate, 2003-2024)",
+   "title": "Table (CSV): Annual climatic water deficit of the National Park (TerraClimate, 2003-2024)",
    "type": "CSV",
    "bytes": 2128
   },
   {
    "path": "files/CWD_TerraClimate_annual_sum_2003-01-01_2024-12-31.png",
-   "title": "Chart (PNG): Déficit hídrico climático anual del Parque Nacional (TerraClimate, 2003-2024)",
+   "title": "Chart (PNG): Annual climatic water deficit of the National Park (TerraClimate, 2003-2024)",
    "type": "PNG",
    "bytes": 75462
   },
   {
    "path": "data/recovery_LST_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
-   "title": "Table (CSV): Temperatura de la superficie de día tras el incendio de Lanjarón de 2005 frente a su control (MODIS, 2000-2025)",
+   "title": "Table (CSV): Daytime land surface temperature after the 2005 Lanjarón fire versus its control (MODIS, 2000-2025)",
    "type": "CSV",
    "bytes": 1301
   },
   {
    "path": "files/recovery_LST_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
-   "title": "Chart (PNG): Temperatura de la superficie de día tras el incendio de Lanjarón de 2005 frente a su control (MODIS, 2000-2025)",
+   "title": "Chart (PNG): Daytime land surface temperature after the 2005 Lanjarón fire versus its control (MODIS, 2000-2025)",
    "type": "PNG",
    "bytes": 317960
   },
   {
    "path": "data/recovery_ET_Modis_2005-09-22_monthly_2000-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Evapotranspiración tras el incendio de Lanjarón frente a su control (MOD16, 2000-2025)",
+   "title": "Table (CSV): Evapotranspiration after the Lanjarón fire versus its control (MOD16, 2000-2025)",
    "type": "CSV",
    "bytes": 1328
   },
   {
    "path": "files/recovery_ET_Modis_2005-09-22_monthly_2000-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Evapotranspiración tras el incendio de Lanjarón frente a su control (MOD16, 2000-2025)",
+   "title": "Chart (PNG): Evapotranspiration after the Lanjarón fire versus its control (MOD16, 2000-2025)",
    "type": "PNG",
    "bytes": 328629
   },
   {
    "path": "data/recovery_ALBEDO_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
-   "title": "Table (CSV): Albedo tras el incendio de Lanjarón frente a su control (MCD43A3, 2000-2025)",
+   "title": "Table (CSV): Albedo after the Lanjarón fire versus its control (MCD43A3, 2000-2025)",
    "type": "CSV",
    "bytes": 1342
   },
   {
    "path": "files/recovery_ALBEDO_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
-   "title": "Chart (PNG): Albedo tras el incendio de Lanjarón frente a su control (MCD43A3, 2000-2025)",
+   "title": "Chart (PNG): Albedo after the Lanjarón fire versus its control (MCD43A3, 2000-2025)",
    "type": "PNG",
    "bytes": 253837
   },
   {
    "path": "data/recovery_LST_NIGHT_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
-   "title": "Table (CSV): Temperatura de la superficie de noche tras el incendio de Lanjarón frente a su control (MODIS, 2000-2025)",
+   "title": "Table (CSV): Night-time land surface temperature after the Lanjarón fire versus its control (MODIS, 2000-2025)",
    "type": "CSV",
    "bytes": 1340
   },
   {
    "path": "files/recovery_LST_NIGHT_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
-   "title": "Chart (PNG): Temperatura de la superficie de noche tras el incendio de Lanjarón frente a su control (MODIS, 2000-2025)",
+   "title": "Chart (PNG): Night-time land surface temperature after the Lanjarón fire versus its control (MODIS, 2000-2025)",
    "type": "PNG",
    "bytes": 319046
   },
   {
    "path": "data/recovery_LSWI_Landsat_2005-09-22_monthly_1995-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Agua en la vegetación tras el incendio de Lanjarón frente a su control (LSWI de Landsat, 1995-2025)",
+   "title": "Table (CSV): Water in the vegetation after the Lanjarón fire versus its control (Landsat LSWI, 1995-2025)",
    "type": "CSV",
    "bytes": 1323
   },
   {
    "path": "files/recovery_LSWI_Landsat_2005-09-22_monthly_1995-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Agua en la vegetación tras el incendio de Lanjarón frente a su control (LSWI de Landsat, 1995-2025)",
+   "title": "Chart (PNG): Water in the vegetation after the Lanjarón fire versus its control (Landsat LSWI, 1995-2025)",
    "type": "PNG",
    "bytes": 241231
   },
   {
    "path": "data/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31-2.csv",
-   "title": "Table (CSV): Agua en la vegetación de la zona quemada y de su control (LSWI de Sentinel-2, 2017-2025)",
+   "title": "Table (CSV): Water in the vegetation of the burnt area and its control (Sentinel-2 LSWI, 2017-2025)",
    "type": "CSV",
    "bytes": 29306
   },
   {
    "path": "files/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31-2.png",
-   "title": "Chart (PNG): Agua en la vegetación de la zona quemada y de su control (LSWI de Sentinel-2, 2017-2025)",
+   "title": "Chart (PNG): Water in the vegetation of the burnt area and its control (Sentinel-2 LSWI, 2017-2025)",
    "type": "PNG",
    "bytes": 168052
   },
   {
    "path": "data/image_count_ALBEDO_Modis_annual_2003-12-01_2025-02-28.csv",
-   "title": "Table (CSV): Observaciones válidas del albedo de MODIS cada invierno (MCD43A3, 2003/04-2024/25)",
+   "title": "Table (CSV): Valid observations of the MODIS albedo each winter, without the values over snow (MCD43A3, 2003/04-2024/25)",
    "type": "CSV",
    "bytes": 4163
   },
   {
    "path": "files/image_count_ALBEDO_Modis_annual_2003-12-01_2025-02-28.png",
-   "title": "Chart (PNG): Observaciones válidas del albedo de MODIS cada invierno (MCD43A3, 2003/04-2024/25)",
+   "title": "Chart (PNG): Valid observations of the MODIS albedo each winter, without the values over snow (MCD43A3, 2003/04-2024/25)",
    "type": "PNG",
    "bytes": 60225
   },
   {
    "path": "files/estratos_delta_vs_pastizal_matorral.csv",
-   "title": "Diferencias de cada estrato con el pastizal-matorral, todas las variables (recálculo 0.3.100; CSV)",
+   "title": "Differences of each stratum with the grassland-shrubland, all variables (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 43791
   },
   {
    "path": "files/par_climatologia_mensual.csv",
-   "title": "Ciclo mensual del par de 1.600-2.000 m, todas las variables (recálculo 0.3.100; CSV)",
+   "title": "Monthly cycle of the 1,600-2,000 m pair, all variables (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 6540
   },
   {
-   "path": "files/comparacion_0_3_98_vs_0_3_100.csv",
-   "title": "Cifras antes y después del recálculo con MonitorEO 0.3.100 (CSV)",
-   "type": "CSV",
-   "bytes": 12485
-  },
-  {
    "path": "files/wrf_estratos.csv",
-   "title": "Covariables de HighResClimNevada por estrato (CSV; García-Valdecasas Ojeda et al. 2025, CC BY 4.0)",
+   "title": "HighResClimNevada covariates per stratum (CSV; García-Valdecasas Ojeda et al. 2025, CC BY 4.0)",
    "type": "CSV",
    "bytes": 38048
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

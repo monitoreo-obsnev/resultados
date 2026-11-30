@@ -1,32 +1,33 @@
 {
  "schema": 1,
  "id": "2026-11-everest-c02-turberas",
- "title": "¿Se están secando las turberas y los pastos húmedos de Peneda-Gerês, Picos de Europa y Sierra Nevada, y cuáles conviene restaurar primero?",
+ "lang": "en",
+ "title": "Are the peatlands and wet pastures of Peneda-Gerês, Picos de Europa and Sierra Nevada drying out, and which show the most signs of drying?",
  "question": null,
- "summary": "No hay un secado general en 40 años: de 1985 a 2025 la humedad de verano que ve Landsat (LSWI) baja de forma significativa en 4 de las 134 turberas y sube en 56. Hay señales concretas: cuatro turberas de la Serra do Gerês/Amarela (45 ha) pierden humedad y se secan en el 44-63 % de su superficie, y en la Mourela las turberas se parecen cada vez más a su entorno. Los años secos se notan (2025 en Peneda-Gerês). Se propone visitar primero PG_GE_19, PG_CL_10, PG_GE_04, PG_GE_14, PG_GE_01 y la Mourela, revisar un posible fuego de 2025 en PG_GE_17 e instalar piezómetros para calibrar el índice.",
- "answer": "Resumen para gestores. (1) No hay un secado general en 40 años. En el verano (julio-septiembre) de 1985 a 2025, la humedad de la superficie que ve Landsat (índice LSWI) sube o no cambia en casi todas las 134 turberas y borreguiles estudiados: baja de forma significativa en 4 y sube en 56. Parte de esa subida se debe al cambio de satélite, pero la diferencia turbera menos alrededores también sube en Castro Laboreiro, Gerês y Sierra Nevada. (2) Señales de alarma concretas: cuatro turberas de la Serra do Gerês/Amarela (PG_GE_19, PG_GE_14, PG_GE_01 y PG_GE_12, 45 ha) pierden humedad de forma significativa y entre el 44 % y el 63 % de su superficie se seca píxel a píxel; en la Mourela las turberas en conjunto se parecen cada vez más a su entorno: su ventaja de humedad sobre los alrededores baja de 0,067 a 0,049 (LSWI) entre 1985-1999 y 2013-2025 (tendencia significativa); en Sierra Nevada, dos borreguiles aproximados (SN_B069 y SN_B176) bajan de forma significativa en 2017-2025 con Sentinel-2, pero con 60 borreguiles y 9 veranos cabe esperar 1-2 descensos «significativos» por azar (y otros 7 suben): es una señal débil que hay que confirmar. (3) Los años secos se notan: la humedad de las turberas sigue a la del suelo (TerraClimate), con una correlación de 0,43 a 0,52 en Castro Laboreiro, la Mourela y Sierra Nevada; 2025 fue un verano muy seco en Peneda-Gerês (LSWI de agosto 0,10 por debajo de la media de 2017-2025 en Castro Laboreiro), y la falta de agua en el suelo en verano (CWD) aumenta en los cinco sectores con datos (significativa en la Mourela). (4) El verdor de invierno sube en todas partes, también fuera de las turberas, así que no basta para hablar de entrada de leñosas; en Castro Laboreiro sube algo más en las turberas que alrededor (diferencia significativa), y hay que comprobarlo en el campo.\n\nQué hacer. Visitar primero las turberas de la tabla de prioridad: en Peneda-Gerês, PG_GE_19, PG_CL_10, PG_GE_04, PG_GE_14 y PG_GE_01, y el conjunto de la Mourela, buscando drenajes, pisoteo y matorral. Revisar PG_GE_17, que pudo quemarse en 2025. En Sierra Nevada, confirmar en el campo que SN_B069, SN_B041 y SN_B174 son borreguiles. Instalar piezómetros en dos o tres turberas (una que se seca y una estable) para calibrar el índice. Sirve para ordenar las turberas en el plan de restauración del Reglamento (UE) 2024/1991 (cerrar drenajes, quitar leñosas, regular el pisoteo) y para seguir el efecto de las actuaciones.\n\nTendencias de 40 años (Landsat armonizado, verano; p < 0,05). LSWI: baja en 4 turberas y sube en 56 de 134. MSI (sube = más seco): sube en 7 y baja en 52. TCW: baja en 11 y sube en 37. NDVI de verano: sube en 113 y baja en ninguna. NDVI de final de invierno: sube en 82 de 119 y baja en ninguna. Con Sentinel-2 (2017-2025): LSWI baja en 3 y sube en 8; MSI sube en 8 y baja en 3; NDWI baja en 27 y sube en 1; WAVI baja en 7 y sube en 19. El LSWI y el MSI dicen lo mismo: en 40 años las turberas están más verdes y con más agua en la vegetación en verano, no más secas. El descenso del NDWI de McFeeters con Sentinel-2 va con el aumento del infrarrojo cercano (más verdor), no con menos agua. Por sector, el LSWI de Landsat sube de forma significativa en Castro Laboreiro (+0,0018 por año, p = 0,009) y Peneda-Soajo (+0,0011, p = 0,005) y no cambia de forma significativa en Gerês, la Mourela, Comeya ni Sierra Nevada (+0,0007, p = 0,058). Con Sentinel-2 (9 años) la pendiente es negativa en los cinco sectores atlánticos (de −0,0013 a −0,0072 por año) y positiva en Sierra Nevada, ninguna significativa: hacen falta más años. Píxel a píxel se seca (media ponderada por superficie) el 11,5 % de las turberas de Peneda-Gerês, el 0,2 % en Picos y el 4,8 % de los borreguiles de Sierra Nevada, y se humedece el 39,6 %, el 43,0 % y el 36,0 %; en Gerês la media por turbera de lo que se seca es el 25,1 %.\n\nTurbera frente a su entorno (BACI con un anillo de control de 1.000 m, LSWI de Landsat en verano, 1985-2025). La diferencia turbera − anillo quita el clima común y el salto de Landsat 5/7 a 8/9. Sube en Castro Laboreiro (+0,0009 por año, p = 0,001; de 0,072 a 0,100 entre 1985-1999 y 2013-2025), Gerês/Amarela (+0,0006, p < 0,001; de 0,054 a 0,069) y Sierra Nevada (+0,0012, p < 0,001; de 0,053 a 0,097), no cambia de forma significativa en Peneda-Soajo ni en Comeya-Fuenfría, y baja solo en la Mourela (−0,0007 por año, p < 0,001; de 0,067 a 0,049). En la Mourela las turberas no se secan (su LSWI no cambia de forma significativa) sino que su entorno se humedece más deprisa: puede ser cierre de matorral o cambios de uso alrededor, y conviene revisarlo. En Sierra Nevada los borreguiles se mantienen mientras su entorno de cumbre se seca (−0,0007 por año, p < 0,001). El NDVI de final de invierno sube en las turberas y en el anillo (de 0,49 a 0,60 en las turberas de Castro Laboreiro); la diferencia sube en Castro Laboreiro (+0,0011 por año, p = 0,005) y no en la Mourela (p = 0,28): una posible entrada de leñosas en Castro Laboreiro que hay que confirmar en el campo.\n\nAños secos. La correlación de Spearman entre el LSWI de verano y la humedad del suelo de verano (SOILM) es de 0,43 en Castro Laboreiro, 0,26 en Gerês (no significativa), 0,46 en la Mourela, 0,30 en Comeya (p = 0,06), 0,17 en Peneda-Soajo (no significativa) y 0,52 en Sierra Nevada; con el déficit hídrico (CWD), de −0,33 a −0,50 en todos los sectores menos Comeya. En 2011 el LSWI quedó en z = −2,3 en Gerês y −2,2 en la Mourela. En 2025, frente a 2017-2025 (Sentinel-2), el LSWI estuvo de 0,07 a 0,10 por debajo de julio a septiembre en Castro Laboreiro y de 0,06 a 0,07 en agosto-septiembre en Peneda-Soajo; en Landsat, la z de 2025 fue −1,6 (Castro Laboreiro), −2,2 (Gerês) y −1,8 (Peneda-Soajo). En 2017 estuvo de 0,01 a 0,05 por debajo en junio-septiembre en Castro Laboreiro y la Mourela, y de 0,04 a 0,05 en julio-septiembre en Sierra Nevada. Clima de 1985-2024: el CWD de verano sube en los cinco sectores con dato (de +0,29 a +0,41 mm al mes por año; significativo en la Mourela, p = 0,047); la humedad del suelo baja de forma significativa solo en Sierra Nevada (−0,10 mm por año, p = 0,020), y la precipitación anual no tiene tendencia significativa.\n\n¿Se quemaron turberas en 2025? La superficie con dNBR mayor de 0,27 fue menor en 2025 que en 2024 en Castro Laboreiro (25,7 frente a 89,2 ha): la caída de humedad de 2025 es sobre todo sequía, no fuego. PG_GE_17 (5,0 ha, Gerês/Amarela) tuvo el 97,5 % por encima de 0,27 en 2025 y nada en 2024: probablemente ardió, y hay que comprobarlo con los perímetros del ICNF o de EFFIS. Otras con un aumento del 30-75 %: SN_B201, PG_PS_07, PG_PS_03, SN_B028 y PG_CL_24. Sin un control ni un perímetro oficial, es una alerta, no una cartografía de incendios.\n\nPrioridad de restauración. Dentro de cada parque, la media de los rangos percentiles de la pendiente del LSWI de Landsat, del % de superficie que se seca, de la pendiente del LSWI de Sentinel-2 y de la del NDVI de final de invierno (no en Sierra Nevada, por la nieve); 1 es la peor del parque. En Peneda-Gerês: PG_GE_19 (4,5 ha; LSWI −0,0009 por año, p = 0,03; el 51 % de su superficie se seca), PG_CL_10 (18,6 ha) y PG_GE_04 (15,6 ha), empatadas en el segundo puesto, PG_GE_14 (5,4 ha; −0,0011 por año, p < 0,001; el 57 % se seca) y PG_GE_01 (29,9 ha; −0,0008 por año, p = 0,04; el 44 % se seca). PG_GE_12 (5,8 ha), la cuarta que se seca de forma significativa (el 63 % de su superficie), queda en el puesto 18. En Picos de Europa solo hay dos turberas (Comeya y Fuenfría) y el orden no informa: ninguna se seca. En Sierra Nevada: SN_B069, SN_B041, SN_B174, SN_B194 y SN_B201. En la Mourela, donde el conjunto pierde ventaja frente al entorno, la turbera mayor (PG_MO_01, 42,8 ha) queda novena.\n\nEstado del caso: completado (2026-11-28), con las limitaciones que se dicen abajo; es un borrador, aún no revisado por los gestores de los parques ni contrastado en el campo.",
- "method": "Regiones (134 polígonos, 1.126 ha). Peneda-Gerês: los polígonos del hábitat 7140 (turfeiras de transição, en mosaico con 4010, 4020, 6230 y 7150) del Plano Setorial da Rede Natura 2000 del ICNF, de 1 ha o más (72 polígonos, 970,6 ha), en cuatro sectores: Castro Laboreiro (CL, 28), Serra do Gerês/Amarela (GE, 29), Mourela/Pitões (MO, 8) y Peneda-Soajo (PS, 7). Picos de Europa: la Turbera de Comeya (26,0 ha) y Fuenfría (0,7 ha) del Inventario Español de Zonas Húmedas (IEZH 2025). Sierra Nevada: borreguiles aproximados, no oficiales: manchas de 1 ha o más con un NDVI de verano (mediana del 15 de julio al 15 de septiembre de 2017-2025, Sentinel-2, 20 m) de 0,40 o más, por encima de 2.300 m, sin agua, edificado, árboles ni cultivos (WorldCover 2021) y con una altitud media de 2.500 m o más (60 manchas, 128,6 ha, de 2.506 a 2.976 m).\n\nImágenes (image_count, LSWI, 15 de junio-30 de septiembre): en Sentinel-2 todas las turberas tienen de 20 a 23 observaciones válidas como mínimo cada verano; en Landsat, una mediana de unas 4 por verano, con veranos de 1 o 2 y ninguna en 2012.\n\nTendencias (trend_table, Mann-Kendall con la corrección de Hamed y Rao y pendiente de Sen) por turbera y por sector, paso anual, mediana del 1 de julio al 30 de septiembre: LSWI, MSI, TCW y NDVI de Landsat armonizado (1985-2025); LSWI, MSI, NDWI, WAVI y NDVI de Sentinel-2 (2017-2025); NDVI de final de invierno (1 de febrero-31 de marzo) de Landsat y Sentinel-2; y humedad del suelo (SOILM) y CWD (media de julio a septiembre) y precipitación (suma anual) de TerraClimate (1985-2024). Superficie que se seca: area_by_class con trend del LSWI de Landsat, el % de cada turbera con un descenso significativo, sin tendencia o con un aumento (por sector; con las 134 turberas a la vez superó la memoria de Earth Engine).\n\nTurbera frente a su entorno: time_series con un anillo de control (de 1.000 m, a 100 m de las turberas, sin otras turberas, emparejado por altitud) del LSWI de Landsat en los seis sectores y del NDVI de invierno en Castro Laboreiro y la Mourela; la tendencia de la diferencia turbera − anillo se calculó fuera de MonitorEO (Mann-Kendall y Sen sin corrección de autocorrelación). En los gráficos, «affected» son las turberas y «control», el anillo.\n\nAños secos: anomalías z anuales del LSWI de Landsat por sector (frente a toda la serie 1985-2025), compare_series del LSWI de Sentinel-2 de 2017 y de 2025 frente a 2017-2025 por mes, y correlaciones de Spearman con la humedad del suelo y el CWD. Mapas de tendencias por píxel (trend_map) del LSWI de Landsat (Castro Laboreiro, Mourela, Sierra Nevada y Comeya), del WAVI de Sentinel-2 y del NDVI de invierno de Landsat (Castro Laboreiro). Alerta de fuego: burn_severity (dNBR de Sentinel-2, mediana del 15 de junio-31 de julio frente al 1 de septiembre-15 de octubre) de 2025 y de 2024 en cada turbera.\n\nÍndice de prioridad (fuera de MonitorEO): dentro de cada parque, la media de los rangos percentiles de (a) la pendiente del LSWI de Landsat de 1985-2025, (b) el % de superficie con un descenso significativo del LSWI, (c) la pendiente del LSWI de Sentinel-2 de 2017-2025 y (d) la pendiente del NDVI de final de invierno de Landsat (no en Sierra Nevada, por la nieve); 1 es la peor del parque. La tabla de prioridad y la del BACI se copiaron de los resultados de ese análisis.\n\nÍndices. El LSWI, (NIR − SWIR1)/(NIR + SWIR1) (Xiao et al., 2004; equivale al NDWI de Gao, 1996), y el MSI, SWIR1/NIR (Hunt y Rock, 1989; más alto, más seco), miden el agua de la vegetación y de la superficie, y responden a la capa freática de las turberas (Burdun et al., 2020; Kalácska et al., 2018; Jussila et al., 2023). El TCW es la componente de humedad del Tasseled Cap (Crist, 1985). El NDWI de MonitorEO es el de McFeeters (1996), verde − NIR, que sobre todo mide agua libre. El WAVI (Villa et al., 2014) tolera el suelo encharcado.\n\nLlamadas: 54 cálculos de MonitorEO 0.3.96 en Earth Engine (4 de ellos fallidos), el 2026-11-28.",
+ "summary": "Main results. There is no general drying in 40 years: from 1985 to 2025 the summer moisture seen by Landsat (LSWI index) falls significantly in 4 of the 134 peatlands and wet pastures studied and rises in 56, and the moisture stress index (MSI) says the same. Part of the rise is due to the change of satellite, but the moisture advantage of the peatlands over their surroundings also grows in Castro Laboreiro, Gerês and Sierra Nevada. There are specific signs of drying: four peatlands of the Serra do Gerês/Amarela (PG_GE_19, PG_GE_14, PG_GE_01 and PG_GE_12; 45 ha) lose moisture and between 44 % and 63 % of their area dries out pixel by pixel; in the Mourela the peatlands do not dry out, but they look more and more like their surroundings (their advantage falls from 0.067 to 0.049 of LSWI between 1985-1999 and 2013-2025). Dry years show: the moisture of the peatlands follows that of the soil, and 2025 was a very dry summer in Peneda-Gerês; the drop of 2025 in Castro Laboreiro is mostly drought, not fire, but PG_GE_17 probably burned in 2025 (not confirmed with an official perimeter). Winter greenness rises everywhere, inside and outside the peatlands. Main caveats: the indices measure the water of the vegetation and the surface, not the water table, and have not been calibrated with piezometers; the ICNF polygons are habitat mosaics and the borreguiles of Sierra Nevada are an approximation; Sentinel-2 gives only 9 summers; and with 134 tests a few «significant» trends are expected by chance.",
+ "answer": "(1) There is no general drying in 40 years. In summer (July-September) from 1985 to 2025, the surface moisture seen by Landsat (LSWI index) rises or does not change in almost all of the 134 peatlands and borreguiles (wet high-mountain pastures) studied: it falls significantly in 4 and rises in 56. Part of that rise is due to the change of satellite, but the difference peatland minus surroundings also rises in Castro Laboreiro, Gerês and Sierra Nevada. (2) Specific signals: four peatlands of the Serra do Gerês/Amarela (PG_GE_19, PG_GE_14, PG_GE_01 and PG_GE_12, 45 ha) lose moisture significantly and between 44 % and 63 % of their area dries out pixel by pixel; in the Mourela the peatlands as a whole look more and more like their surroundings: their moisture advantage over the surroundings falls from 0.067 to 0.049 (LSWI) between 1985-1999 and 2013-2025 (significant trend); in Sierra Nevada, two approximate borreguiles (SN_B069 and SN_B176) fall significantly in 2017-2025 with Sentinel-2, but with 60 borreguiles and 9 summers 1-2 «significant» declines are expected by chance (and another 7 rise): it is a weak, unconfirmed signal. (3) Dry years show: the moisture of the peatlands follows that of the soil (TerraClimate), with a correlation of 0.43 to 0.52 in Castro Laboreiro, the Mourela and Sierra Nevada; 2025 was a very dry summer in Peneda-Gerês (August LSWI 0.10 below the 2017-2025 mean in Castro Laboreiro), and the lack of water in the soil in summer (CWD) increases in the five sectors with data (significant in the Mourela). (4) Winter greenness rises everywhere, also outside the peatlands, so it is not enough to speak of woody encroachment; in Castro Laboreiro it rises somewhat more in the peatlands than around them (significant difference), not checked in the field.\n\nTrends over 40 years (harmonized Landsat, summer; p < 0.05). LSWI: falls in 4 peatlands and rises in 56 of 134. MSI (rises = drier): rises in 7 and falls in 52. TCW: falls in 11 and rises in 37. Summer NDVI: rises in 113 and falls in none. Late-winter NDVI: rises in 82 of 119 and falls in none. With Sentinel-2 (2017-2025): LSWI falls in 3 and rises in 8; MSI rises in 8 and falls in 3; NDWI falls in 27 and rises in 1; WAVI falls in 7 and rises in 19. LSWI and MSI say the same: over 40 years the peatlands are greener and with more water in the vegetation in summer, not drier. The decline of the McFeeters NDWI with Sentinel-2 goes with the increase of the near infrared (more greenness), not with less water. By sector, the Landsat LSWI rises significantly in Castro Laboreiro (+0.0018 per year, p = 0.009) and Peneda-Soajo (+0.0011, p = 0.005) and does not change significantly in Gerês, the Mourela, Comeya or Sierra Nevada (+0.0007, p = 0.058). With Sentinel-2 (9 years) the slope is negative in the five Atlantic sectors (from −0.0013 to −0.0072 per year) and positive in Sierra Nevada, none significant: more years are needed. Pixel by pixel, 11.5 % of the peatlands of Peneda-Gerês dries out (mean weighted by area), 0.2 % in Picos and 4.8 % of the borreguiles of Sierra Nevada, and 39.6 %, 43.0 % and 36.0 % becomes wetter; in Gerês the mean per peatland of what dries out is 25.1 %.\n\nPeatland against its surroundings (BACI with a control ring of 1,000 m, summer Landsat LSWI, 1985-2025). The difference peatland − ring removes the common climate and the jump from Landsat 5/7 to 8/9. It rises in Castro Laboreiro (+0.0009 per year, p = 0.001; from 0.072 to 0.100 between 1985-1999 and 2013-2025), Gerês/Amarela (+0.0006, p < 0.001; from 0.054 to 0.069) and Sierra Nevada (+0.0012, p < 0.001; from 0.053 to 0.097), does not change significantly in Peneda-Soajo or in Comeya-Fuenfría, and falls only in the Mourela (−0.0007 per year, p < 0.001; from 0.067 to 0.049). In the Mourela the peatlands do not dry out (their LSWI does not change significantly), but their surroundings become wetter faster: it may be shrub closure or land-use changes around them, not checked. In Sierra Nevada the borreguiles hold while their summit surroundings dry out (−0.0007 per year, p < 0.001). Late-winter NDVI rises in the peatlands and in the ring (from 0.49 to 0.60 in the peatlands of Castro Laboreiro); the difference rises in Castro Laboreiro (+0.0011 per year, p = 0.005) and not in the Mourela (p = 0.28): a possible woody encroachment in Castro Laboreiro, not confirmed in the field.\n\nDry years. The Spearman correlation between summer LSWI and summer soil moisture (SOILM) is 0.43 in Castro Laboreiro, 0.26 in Gerês (not significant), 0.46 in the Mourela, 0.30 in Comeya (p = 0.06), 0.17 in Peneda-Soajo (not significant) and 0.52 in Sierra Nevada; with the water deficit (CWD), from −0.33 to −0.50 in all sectors except Comeya. In 2011 the LSWI was at z = −2.3 in Gerês and −2.2 in the Mourela. In 2025, against 2017-2025 (Sentinel-2), the LSWI was 0.07 to 0.10 below from July to September in Castro Laboreiro and 0.06 to 0.07 below in August-September in Peneda-Soajo; with Landsat, the z of 2025 was −1.6 (Castro Laboreiro), −2.2 (Gerês) and −1.8 (Peneda-Soajo). In 2017 it was 0.01 to 0.05 below in June-September in Castro Laboreiro and the Mourela, and 0.04 to 0.05 below in July-September in Sierra Nevada. Climate of 1985-2024: summer CWD rises in the five sectors with data (from +0.29 to +0.41 mm per month per year; significant in the Mourela, p = 0.047); soil moisture falls significantly only in Sierra Nevada (−0.10 mm per year, p = 0.020), and annual precipitation has no significant trend.\n\nDid any peatland burn in 2025? The area with dNBR above 0.27 was smaller in 2025 than in 2024 in Castro Laboreiro (25.7 against 89.2 ha): the drop in moisture of 2025 is mostly drought, not fire. PG_GE_17 (5.0 ha, Gerês/Amarela) had 97.5 % above 0.27 in 2025 and none in 2024: it probably burned, although this has not been checked with the perimeters of ICNF or EFFIS. Others with an increase of 30-75 %: SN_B201, PG_PS_07, PG_PS_03, SN_B028 and PG_CL_24. Without a control or an official perimeter, it is an alert, not a fire map.\n\nRelative degradation index. Within each park, the mean of the percentile ranks of the slope of the Landsat LSWI, of the % of area that dries out, of the slope of the Sentinel-2 LSWI and of that of the late-winter NDVI (not in Sierra Nevada, because of snow); 1 is the one with the most signs of drying in the park. In Peneda-Gerês: PG_GE_19 (4.5 ha; LSWI −0.0009 per year, p = 0.03; 51 % of its area dries out), PG_CL_10 (18.6 ha) and PG_GE_04 (15.6 ha), tied in second place, PG_GE_14 (5.4 ha; −0.0011 per year, p < 0.001; 57 % dries out) and PG_GE_01 (29.9 ha; −0.0008 per year, p = 0.04; 44 % dries out). PG_GE_12 (5.8 ha), the fourth that dries out significantly (63 % of its area), comes 18th. In Picos de Europa there are only two peatlands (Comeya and Fuenfría) and the ranking is not informative: neither dries out. In Sierra Nevada: SN_B069, SN_B041, SN_B174, SN_B194 and SN_B201. In the Mourela, where the whole loses advantage against its surroundings, the largest peatland (PG_MO_01, 42.8 ha) comes ninth.\n\nStatus of the case: completed (2026-11-28), with the limitations given below; it is a draft, not yet reviewed by the park staff nor checked in the field.",
+ "method": "Regions (134 polygons, 1,126 ha). Peneda-Gerês: the polygons of habitat 7140 (turfeiras de transição, transition mires, in a mosaic with 4010, 4020, 6230 and 7150) of the Plano Setorial da Rede Natura 2000 (Natura 2000 Sectoral Plan) of ICNF, of 1 ha or more (72 polygons, 970.6 ha), in four sectors: Castro Laboreiro (CL, 28), Serra do Gerês/Amarela (GE, 29), Mourela/Pitões (MO, 8) and Peneda-Soajo (PS, 7). Picos de Europa: the Turbera de Comeya (26.0 ha) and Fuenfría (0.7 ha) of the Inventario Español de Zonas Húmedas (Spanish Wetland Inventory, IEZH 2025). Sierra Nevada: approximate, non-official borreguiles: patches of 1 ha or more with a summer NDVI (median from 15 July to 15 September of 2017-2025, Sentinel-2, 20 m) of 0.40 or more, above 2,300 m, without water, built-up land, trees or crops (WorldCover 2021) and with a mean elevation of 2,500 m or more (60 patches, 128.6 ha, from 2,506 to 2,976 m).\n\nImages (image_count, LSWI, 15 June-30 September): with Sentinel-2 all the peatlands have at least 20 to 23 valid observations every summer; with Landsat, a median of about 4 per summer, with summers of 1 or 2 and none in 2012.\n\nTrends (trend_table, Mann-Kendall with the Hamed and Rao correction and Sen's slope) per peatland and per sector, annual step, median from 1 July to 30 September: LSWI, MSI, TCW and NDVI of harmonized Landsat (1985-2025); LSWI, MSI, NDWI, WAVI and NDVI of Sentinel-2 (2017-2025); late-winter NDVI (1 February-31 March) of Landsat and Sentinel-2; and soil moisture (SOILM) and CWD (mean of July to September) and precipitation (annual sum) of TerraClimate (1985-2024). Area that dries out: area_by_class with trend of the Landsat LSWI, the % of each peatland with a significant decline, no trend or an increase (per sector; with the 134 peatlands at once it exceeded the memory of Earth Engine).\n\nPeatland against its surroundings: time_series with a control ring (of 1,000 m, 100 m away from the peatlands, without other peatlands, matched by elevation) of the Landsat LSWI in the six sectors and of the winter NDVI in Castro Laboreiro and the Mourela; the trend of the difference peatland − ring was computed outside MonitorEO (Mann-Kendall and Sen without autocorrelation correction). In the tables (CSV), «affected» are the peatlands and «control» the ring.\n\nDry years: annual z anomalies of the Landsat LSWI per sector (against the whole 1985-2025 series), compare_series of the Sentinel-2 LSWI of 2017 and of 2025 against 2017-2025 per month, and Spearman correlations with soil moisture and CWD. Per-pixel trend maps (trend_map) of the Landsat LSWI (Castro Laboreiro, Mourela, Sierra Nevada and Comeya), of the Sentinel-2 WAVI and of the Landsat winter NDVI (Castro Laboreiro). Fire alert: burn_severity (Sentinel-2 dNBR, median of 15 June-31 July against 1 September-15 October) of 2025 and of 2024 in each peatland.\n\nRelative degradation index (outside MonitorEO): within each park, the mean of the percentile ranks of (a) the slope of the Landsat LSWI of 1985-2025, (b) the % of area with a significant decline of the LSWI, (c) the slope of the Sentinel-2 LSWI of 2017-2025 and (d) the slope of the Landsat late-winter NDVI (not in Sierra Nevada, because of snow); 1 is the one with the most signs of drying in the park. The table of the index and that of the BACI were copied from the results of that analysis.\n\nIndices. The LSWI, (NIR − SWIR1)/(NIR + SWIR1) (Xiao et al., 2004; equivalent to the NDWI of Gao, 1996), and the MSI, SWIR1/NIR (Hunt and Rock, 1989; higher, drier), measure the water of the vegetation and the surface, and respond to the water table of peatlands (Burdun et al., 2020; Kalácska et al., 2018; Jussila et al., 2023). The TCW is the wetness component of the Tasseled Cap (Crist, 1985). The NDWI of MonitorEO is that of McFeeters (1996), green − NIR, which mostly measures open water. The WAVI (Villa et al., 2014) is tolerant of waterlogged soil.\n\nCalls: 54 computations of MonitorEO in Earth Engine (4 of them failed), on 2026-11-28.",
  "sections": [
   {
-   "title": "Limitaciones y lo que no se pudo hacer",
-   "text": "Sin piezómetros: el LSWI, el MSI y el TCW miden el agua de la vegetación y de la superficie, no el nivel freático, y no se han calibrado.\n\nPolígonos: los del ICNF son mosaicos (7140 con brezal húmedo 4010/4020, cervunal 6230 y 7150), no turba pura; los borreguiles de Sierra Nevada son una aproximación por el NDVI y la altitud (pueden faltar borreguiles pequeños o secos y entrar manchas de otra vegetación). En Picos solo hay dos turberas del IEZH dentro del parque, y no se buscó la cartografía de hábitats 7140 de España. Las turberas de 1 a 5 ha son de 11 a 55 píxeles de Landsat; Fuenfría (0,7 ha) se queda corta.\n\nLandsat está armonizado (Roy et al., 2016), pero el salto de sensor puede seguir inflando las tendencias largas; por eso se da la diferencia con el anillo. No hay datos en 2012 y algunos veranos tienen 1-2 imágenes. Sentinel-2 da solo 9 veranos: poca potencia para tendencias. El anillo de control mezcla brezal, roca, pasto y bosque a la misma altitud: no es una turbera de referencia.\n\nClima: TerraClimate (4,6 km) es contexto, no un valor local, y su serie acaba en 2024; la Turbera de Comeya no dio valor y se usó una zona de 3 km alrededor. No se usó el SPEI6, que sí está en MonitorEO (SPEIbase, 0,5°, hasta 2024), sino la humedad del suelo y el CWD.\n\nComparaciones múltiples: se probaron 134 turberas con p < 0,05 sin corregir; por azar cabe esperar unas 3 tendencias «significativas» en cada sentido por índice. Las cuatro turberas de Gerês que se secan (Landsat) están agrupadas y el análisis píxel a píxel lo confirma (44-63 % de su superficie), lo que las hace creíbles; los casos sueltos de Sentinel-2 (9 veranos), no tanto. Las anomalías z de Landsat se calcularon frente a toda la serie 1985-2025 sin quitar la tendencia ascendente (en parte, el salto de sensor): los años de los 80 (p. ej. 1989 en Castro Laboreiro y Peneda-Soajo) salen más negativos por eso.\n\nEl índice de prioridad es relativo dentro de cada parque y pondera igual sus cuatro componentes: no mide el estado absoluto ni la causa (drenaje, pisoteo, fuego, clima).\n\nNo se hizo: los píxeles representativos de la capa freática de Burdun et al. (2020), que faltan en MonitorEO; el radar Sentinel-1 para los veranos nublados; el BACI de turberas restauradas (no se encontraron actuaciones con fecha); el % de superficie por turbera del NDVI de invierno (superó la memoria de Earth Engine); y la comprobación del posible fuego de 2025 en PG_GE_17 con un perímetro oficial."
+   "title": "Limitations and what could not be done",
+   "text": "No piezometers: the LSWI, MSI and TCW measure the water of the vegetation and the surface, not the water table, and have not been calibrated; that would require measurements of the water table in some peatlands.\n\nPolygons: those of ICNF are mosaics (7140 with wet heath 4010/4020, Nardus grassland 6230 and 7150), not pure peat; the borreguiles of Sierra Nevada are an approximation by NDVI and elevation (small or dry borreguiles may be missing and patches of other vegetation may be included). In Picos there are only two IEZH peatlands within the park, and the Spanish mapping of habitat 7140 was not searched. Peatlands of 1 to 5 ha are 11 to 55 Landsat pixels; Fuenfría (0.7 ha) falls short.\n\nLandsat is harmonized (Roy et al., 2016), but the sensor jump may still inflate long trends; that is why the difference with the ring is given. There are no data in 2012 and some summers have 1-2 images. Sentinel-2 gives only 9 summers: little power for trends. The control ring mixes heath, rock, pasture and forest at the same elevation: it is not a reference peatland.\n\nClimate: TerraClimate (4.6 km) is context, not a local value, and its series ends in 2024; the Turbera de Comeya gave no value and a zone of 3 km around it was used. The SPEI6, which MonitorEO does have (SPEIbase, 0.5°, up to 2024), was not used, but soil moisture and CWD.\n\nMultiple comparisons: 134 peatlands were tested with p < 0.05 without correction; by chance about 3 «significant» trends in each direction are expected per index. The four peatlands of Gerês that dry out (Landsat) are clustered and the pixel-by-pixel analysis confirms it (44-63 % of their area), which makes them credible; the isolated cases of Sentinel-2 (9 summers), less so. The Landsat z anomalies were computed against the whole 1985-2025 series without removing the rising trend (partly the sensor jump): the years of the 1980s (e.g. 1989 in Castro Laboreiro and Peneda-Soajo) come out more negative because of that.\n\nThe relative degradation index is relative within each park and weights its four components equally: it does not measure the absolute condition or the cause (drainage, trampling, fire, climate).\n\nNot done: the representative pixels of the water table of Burdun et al. (2020), which are missing in MonitorEO; Sentinel-1 radar for cloudy summers; the BACI of restored peatlands (no dated restoration works were found); the % of area per peatland of the winter NDVI (it exceeded the memory of Earth Engine); and the check of the possible fire of 2025 in PG_GE_17 with an official perimeter."
   },
   {
-   "title": "Qué se ha comprobado y qué no",
-   "text": "Comprobado: todas las cifras salen de las respuestas de MonitorEO, de sus ficheros y del análisis local del caso; una revisión independiente recalculó los recuentos de tendencias por índice, el BACI por sector, las superficies que se secan, las prioridades, las anomalías z, el clima por sector, el dNBR y las comparaciones de 2017 y 2025, y coinciden salvo dos rangos de las comparaciones, ya corregidos. Las tendencias del LSWI y del MSI concuerdan entre sí, y la caída de 2025 en Castro Laboreiro no se explica por fuego (dNBR de 2025 menor que el de 2024). Los DOI de la literatura se verificaron con scite (verify_papers, 10 de 10).\n\nNo comprobado: que los polígonos de Sierra Nevada sean borreguiles; el estado de las turberas en el campo; la causa de las tendencias; el fuego de 2025 en PG_GE_17. La tendencia de la diferencia turbera − anillo se calculó con Mann-Kendall sin corrección de autocorrelación.\n\nCorrecciones de la revisión de 2026-11-28: el descenso de dos borreguiles de Sierra Nevada con Sentinel-2 se presentaba como un secado y ahora lleva la advertencia de comparaciones múltiples; se ajustaron a sus tablas los rangos de 2017 en Castro Laboreiro y la Mourela y de 2025 en Peneda-Soajo; una primera versión decía que MonitorEO no tiene el SPEI6, y lo tiene."
+   "title": "What was checked and what was not",
+   "text": "Checked: all the figures come from the responses of MonitorEO, from its files and from the local analysis of the case; an independent review recomputed the counts of trends per index, the BACI per sector, the areas that dry out, the degradation index, the z anomalies, the climate per sector, the dNBR and the comparisons of 2017 and 2025, and they match except for two ranges of the comparisons, already corrected. The LSWI and MSI trends agree with each other, and the drop of 2025 in Castro Laboreiro is not explained by fire (dNBR of 2025 smaller than that of 2024). The DOIs of the literature were verified with scite (verify_papers, 10 of 10).\n\nNot checked: that the polygons of Sierra Nevada are borreguiles; the condition of the peatlands in the field; the cause of the trends; the fire of 2025 in PG_GE_17. The trend of the difference peatland − ring was computed with Mann-Kendall without autocorrelation correction.\n\nCorrections from the review of 2026-11-28: the decline of two borreguiles of Sierra Nevada with Sentinel-2 was presented as drying and now carries the multiple-comparisons caveat; the ranges of 2017 in Castro Laboreiro and the Mourela and of 2025 in Peneda-Soajo were adjusted to their tables; a first version said that MonitorEO does not have the SPEI6, and it does."
   },
   {
-   "title": "Qué dice la literatura",
-   "text": "Los índices de onda corta (SWIR) como el LSWI y el MSI siguen la dinámica de la capa freática de las turberas, sobre todo en los píxeles más representativos (Burdun et al., 2020); el satélite permite estimar la profundidad de la capa freática y el intercambio de carbono de una turbera, con más detalle desde el avión (Kalácska et al., 2018), y Sentinel-2 mide la variación de la humedad de las turberas aapa, un hábitat prioritario de la UE (Jussila et al., 2023). El LSWI equivale al NDWI de Gao (1996), que mide el agua líquida de la vegetación.\n\nBurdun, I., Bechtold, M., Sagris, V., et al. (2020). Satellite determination of peatland water table temporal dynamics by localizing representative pixels of a SWIR-based moisture index. Remote Sensing, 12, 2936. https://doi.org/10.3390/rs12182936\n\nGao, B.-C. (1996). NDWI—A normalized difference water index for remote sensing of vegetation liquid water from space. Remote Sensing of Environment. https://doi.org/10.1016/S0034-4257(96)00067-3\n\nJussila, T., Heikkinen, R. K., Anttila, S., et al. (2023). Quantifying wetness variability in aapa mires with Sentinel-2: towards improved monitoring of an EU priority habitat. Remote Sensing in Ecology and Conservation, 10, 172–187. https://doi.org/10.1002/rse2.363\n\nKalácska, M., Arroyo-Mora, J. P., Soffer, R. J., et al. (2018). Estimating peatland water table depth and net ecosystem exchange: a comparison between satellite and airborne imagery. Remote Sensing, 10, 687. https://doi.org/10.3390/rs10050687"
+   "title": "What the literature says",
+   "text": "Shortwave infrared (SWIR) indices such as the LSWI and the MSI follow the dynamics of the water table of peatlands, especially in the most representative pixels (Burdun et al., 2020); satellites make it possible to estimate the depth of the water table and the carbon exchange of a peatland, with more detail from aircraft (Kalácska et al., 2018), and Sentinel-2 measures the variation of the wetness of aapa mires, an EU priority habitat (Jussila et al., 2023). The LSWI is equivalent to the NDWI of Gao (1996), which measures the liquid water of vegetation.\n\nBurdun, I., Bechtold, M., Sagris, V., et al. (2020). Satellite determination of peatland water table temporal dynamics by localizing representative pixels of a SWIR-based moisture index. Remote Sensing, 12, 2936. https://doi.org/10.3390/rs12182936\n\nGao, B.-C. (1996). NDWI—A normalized difference water index for remote sensing of vegetation liquid water from space. Remote Sensing of Environment. https://doi.org/10.1016/S0034-4257(96)00067-3\n\nJussila, T., Heikkinen, R. K., Anttila, S., et al. (2023). Quantifying wetness variability in aapa mires with Sentinel-2: towards improved monitoring of an EU priority habitat. Remote Sensing in Ecology and Conservation, 10, 172–187. https://doi.org/10.1002/rse2.363\n\nKalácska, M., Arroyo-Mora, J. P., Soffer, R. J., et al. (2018). Estimating peatland water table depth and net ecosystem exchange: a comparison between satellite and airborne imagery. Remote Sensing, 10, 687. https://doi.org/10.3390/rs10050687"
   },
   {
-   "title": "Fuentes y datos externos",
-   "text": "Inventario Español de Zonas Húmedas 2025 (MITECO), shapefile de 3,4 MB: https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/servicios/banco-datos-naturaleza/iezh/IEZH_shp_2025.zip (Turbera de Comeya, IH120049, y Fuenfría, IH120019).\n\nHábitats del Plano Setorial da Rede Natura 2000 del ICNF, servicio WFS https://si.icnf.pt/wfs/psrn2000_habitats_nacional (hábitats húmedos de la ZEC PTCON0001, GeoJSON de 1,5 MB).\n\nNo encontrados: los borreguiles oficiales de Sierra Nevada (REDIAM, no usada por su certificado), el anexo digital de hábitats de 2023 del ICNF, piezómetros y actuaciones de restauración con fecha.\n\nDatos de hábitats: ICNF (PSRN2000); zonas húmedas: MITECO (IEZH). Cálculos con MonitorEO (Observatorio de Cambio Global de Sierra Nevada, 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al., 2017, https://doi.org/10.1016/j.rse.2017.06.031). Las referencias de cada variable, conjunto de datos y método, y los créditos de los datos, son los que devolvió MonitorEO y se listan al final de la página."
+   "title": "Sources and external data",
+   "text": "Inventario Español de Zonas Húmedas 2025 (Spanish Wetland Inventory, MITECO), shapefile of 3.4 MB: https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/servicios/banco-datos-naturaleza/iezh/IEZH_shp_2025.zip (Turbera de Comeya, IH120049, and Fuenfría, IH120019).\n\nHabitats of the Plano Setorial da Rede Natura 2000 of ICNF, WFS service https://si.icnf.pt/wfs/psrn2000_habitats_nacional (wet habitats of the SAC PTCON0001, GeoJSON of 1.5 MB).\n\nNot found: the official borreguiles of Sierra Nevada (REDIAM, not used because of its certificate), the digital habitat annex of 2023 of ICNF, piezometers and dated restoration works.\n\nHabitat data: ICNF (PSRN2000); wetlands: MITECO (IEZH). Computed with MonitorEO (Observatorio de Cambio Global de Sierra Nevada, 2026, https://doi.org/10.5281/zenodo.23814894) and Google Earth Engine (Gorelick et al., 2017, https://doi.org/10.1016/j.rse.2017.06.031). The references of each variable, dataset and method, and the credits of the data, are those returned by MonitorEO and are listed at the end of the page."
   }
  ],
  "region": {
-  "name": "Turberas de Peneda-Gerês, Picos de Europa y Sierra Nevada",
-  "full_name": "134 turberas y pastos húmedos de los parques nacionales de Peneda-Gerês (Portugal), Picos de Europa y Sierra Nevada (España)",
+  "name": "Peatlands of Peneda-Gerês, Picos de Europa and Sierra Nevada",
+  "full_name": "134 peatlands and wet pastures of the national parks of Peneda-Gerês (Portugal), Picos de Europa and Sierra Nevada (Spain)",
   "area_km2": 11.3
  },
  "variables": [
@@ -138,26 +139,24 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "collection": "EVEREST · case studies applied to management (November 2026)",
  "keywords": [
-  "turberas",
-  "pastos húmedos",
+  "peatlands",
+  "wet pastures",
   "borreguiles",
-  "hábitat 7140",
-  "humedad",
+  "habitat 7140",
+  "moisture",
   "LSWI",
   "MSI",
   "TCW",
   "BACI",
-  "sequía",
-  "restauración",
-  "Reglamento de Restauración de la Naturaleza",
+  "drought",
   "Peneda-Gerês",
   "Picos de Europa",
   "Sierra Nevada"
  ],
  "tags": [
-  "borrador",
+  "draft",
   "EVEREST"
  ],
  "license": {
@@ -172,24 +171,37 @@
    "id": "r1",
    "kind": "chart",
    "chart": "table",
-   "title": "Turberas que conviene visitar primero, por parque",
-   "caption": "Las cinco primeras de cada parque según el índice de prioridad (1 = la peor del parque; PG_CL_10 y PG_GE_04 empatan en el segundo puesto) y PG_GE_12, la cuarta que se seca de forma significativa (puesto 18): superficie, posición, pendiente del LSWI de Landsat de 1985-2025 y su p-valor (Hamed y Rao), % de la superficie donde el LSWI baja o sube de forma significativa, pendiente del LSWI de Sentinel-2 de 2017-2025 y del NDVI de final de invierno (que no entra en el índice de Sierra Nevada) y el índice. En Picos solo hay dos turberas y el orden no informa.",
+   "title": "Peatlands with the most signs of drying, per park (relative degradation index)",
+   "caption": "The top five of each park by the relative degradation index (1 = the one with the most signs of drying in the park; PG_CL_10 and PG_GE_04 tie in second place) and PG_GE_12, the fourth that dries out significantly (18th): area, position, slope of the Landsat LSWI of 1985-2025 and its p-value (Hamed and Rao), % of the area where the LSWI falls or rises significantly, slope of the Sentinel-2 LSWI of 2017-2025 and of the late-winter NDVI (which is not part of the index in Sierra Nevada) and the index. In Picos there are only two peatlands and the ranking is not informative.",
    "tool": null,
-   "csv": "data/turberas_prioritarias.csv",
+   "csv": "data/turberas_indice_degradacion.csv",
    "png": null,
    "unit": "",
    "step": null,
    "call": null,
    "references": [
     16
-   ]
+   ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   }
   },
   {
    "id": "r2",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia de la humedad de verano de cada turbera (LSWI de Landsat armonizado, 1985-2025)",
-   "caption": "Pendiente de Sen de la mediana del LSWI de julio a septiembre de cada una de las 134 turberas, con el test de Hamed y Rao: baja de forma significativa en 4 (PG_GE_19, PG_GE_14, PG_GE_01 y PG_GE_12, en Gerês) y sube en 56. Parte de la subida puede venir del salto de Landsat 5/7 a 8/9.",
+   "title": "Trend of the summer moisture of each peatland (harmonized Landsat LSWI, 1985-2025)",
+   "caption": "Sen's slope of the median LSWI from July to September of each of the 134 peatlands, with the Hamed and Rao test: it falls significantly in 4 (PG_GE_19, PG_GE_14, PG_GE_01 and PG_GE_12, in Gerês) and rises in 56. Part of the rise may come from the jump from Landsat 5/7 to 8/9.",
    "tool": "trend_table",
    "csv": "data/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
    "png": "files/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
@@ -236,6 +248,19 @@
     21,
     24
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -249,8 +274,8 @@
    "id": "r3",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del estrés hídrico de verano de cada turbera (MSI de Landsat armonizado, 1985-2025)",
-   "caption": "El MSI sube cuando la vegetación está más seca: sube de forma significativa en 7 turberas y baja en 52. Dice lo mismo que el LSWI: en 40 años las turberas no están más secas en verano.",
+   "title": "Trend of the summer water stress of each peatland (harmonized Landsat MSI, 1985-2025)",
+   "caption": "The MSI rises when the vegetation is drier: it rises significantly in 7 peatlands and falls in 52. It says the same as the LSWI: over 40 years the peatlands are not drier in summer.",
    "tool": "trend_table",
    "csv": "data/trend_MSI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
    "png": "files/trend_MSI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
@@ -297,6 +322,19 @@
     20,
     21
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "MSI",
@@ -310,8 +348,8 @@
    "id": "r4",
    "kind": "chart",
    "chart": "areas",
-   "title": "Qué parte de cada turbera de la Serra do Gerês/Amarela se seca (LSWI de Landsat, 1985-2025)",
-   "caption": "Hectáreas y % de cada turbera con un descenso significativo del LSWI, sin tendencia o con un aumento, píxel a píxel (elige la turbera). En PG_GE_19, PG_GE_14, PG_GE_01 y PG_GE_12 se seca entre el 44 % y el 63 %; la media por turbera de Gerês es el 25,1 %.",
+   "title": "Which part of each peatland of the Serra do Gerês/Amarela dries out (Landsat LSWI, 1985-2025)",
+   "caption": "Hectares and % of each peatland with a significant decline of the LSWI, no trend or an increase, pixel by pixel (choose the peatland). In PG_GE_19, PG_GE_14, PG_GE_01 and PG_GE_12 between 44 % and 63 % dries out; the mean per peatland in Gerês is 25.1 %.",
    "tool": "area_by_class",
    "csv": "data/areas_LSWI_Landsat_trend_1985-01-01_2025-12-31.csv",
    "png": "files/areas_LSWI_Landsat_trend_1985-01-01_2025-12-31.png",
@@ -344,17 +382,17 @@
    "classes": [
     {
      "class": -1,
-     "label": "Se seca (baja significativa)",
+     "label": "Drying (significant decline)",
      "colour": "d7191c"
     },
     {
      "class": 0,
-     "label": "Sin tendencia significativa",
+     "label": "No significant trend",
      "colour": "bdbdbd"
     },
     {
      "class": 1,
-     "label": "Se humedece (sube significativa)",
+     "label": "Wetting (significant increase)",
      "colour": "1a9641"
     }
    ],
@@ -372,6 +410,19 @@
     23,
     24
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -385,8 +436,8 @@
    "id": "r5",
    "kind": "chart",
    "chart": "areas",
-   "title": "Qué parte de cada borreguil aproximado de Sierra Nevada se seca (LSWI de Landsat, 1985-2025)",
-   "caption": "Lo mismo para los 60 borreguiles aproximados de Sierra Nevada: de media se seca el 4,8 % de su superficie y se humedece el 36,0 %. SN_B174 (41 %), SN_B069 (29 %) y SN_B041 (25 %) son los que más se secan.",
+   "title": "Which part of each approximate borreguil of Sierra Nevada dries out (Landsat LSWI, 1985-2025)",
+   "caption": "The same for the 60 approximate borreguiles of Sierra Nevada: on average 4.8 % of their area dries out and 36.0 % becomes wetter. SN_B174 (41 %), SN_B069 (29 %) and SN_B041 (25 %) are those that dry out most.",
    "tool": "area_by_class",
    "csv": "data/areas_LSWI_Landsat_trend_1985-01-01_2025-12-31-2.csv",
    "png": "files/areas_LSWI_Landsat_trend_1985-01-01_2025-12-31-2.png",
@@ -419,17 +470,17 @@
    "classes": [
     {
      "class": -1,
-     "label": "Se seca (baja significativa)",
+     "label": "Drying (significant decline)",
      "colour": "d7191c"
     },
     {
      "class": 0,
-     "label": "Sin tendencia significativa",
+     "label": "No significant trend",
      "colour": "bdbdbd"
     },
     {
      "class": 1,
-     "label": "Se humedece (sube significativa)",
+     "label": "Wetting (significant increase)",
      "colour": "1a9641"
     }
    ],
@@ -447,6 +498,19 @@
     23,
     24
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -459,8 +523,8 @@
   {
    "id": "r6",
    "kind": "figure",
-   "title": "Mapa de la tendencia de la humedad de verano en Castro Laboreiro (LSWI de Landsat, 1985-2025)",
-   "caption": "Pendiente de Sen del LSWI de julio a septiembre de cada píxel de 30 m en el rectángulo de Castro Laboreiro (8,20 a 8,05° O, 41,99 a 42,09° N): en verde sube y en rojo baja, de −0,0082 a +0,0082 por año. Imagen de Earth Engine sin leyenda ni capa de las turberas.",
+   "title": "Map of the trend of summer moisture in Castro Laboreiro (Landsat LSWI, 1985-2025)",
+   "caption": "Sen's slope of the LSWI from July to September of each 30 m pixel in the rectangle of Castro Laboreiro (8.20 to 8.05° W, 41.99 to 42.09° N): green rises and red falls, from −0.0082 to +0.0082 per year. Earth Engine image without a legend or a layer of the peatlands.",
    "tool": "trend_map",
    "image": "files/trend_LSWI_Landsat_annual_slope_hamed-rao.png",
    "file": "files/trend_LSWI_Landsat_annual_slope_hamed-rao.png",
@@ -519,8 +583,8 @@
    "id": "r7",
    "kind": "chart",
    "chart": "series",
-   "title": "Turberas de la Mourela frente a su entorno (LSWI de Landsat, verano, 1985-2025)",
-   "caption": "Mediana del LSWI de julio a septiembre de las turberas («affected»), del anillo de control de 1.000 m («control») y su diferencia. La ventaja de humedad de las turberas baja de 0,067 (1985-1999) a 0,049 (2013-2025; −0,0007 por año, p < 0,001): no porque se sequen, sino porque su entorno se humedece más deprisa.",
+   "title": "Peatlands of the Mourela against their surroundings (Landsat LSWI, summer, 1985-2025)",
+   "caption": "Median LSWI from July to September of the peatlands, of the 1,000 m control ring and their difference. The moisture advantage of the peatlands falls from 0.067 (1985-1999) to 0.049 (2013-2025; −0.0007 per year, p < 0.001): not because they dry out, but because their surroundings become wetter faster.",
    "tool": "time_series",
    "csv": "data/LSWI_Landsat_annual_median_1985-01-01_2025-12-31.csv",
    "png": "files/LSWI_Landsat_annual_median_1985-01-01_2025-12-31.png",
@@ -567,6 +631,19 @@
     20,
     24
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -580,8 +657,8 @@
    "id": "r8",
    "kind": "chart",
    "chart": "series",
-   "title": "Turberas de Castro Laboreiro frente a su entorno (LSWI de Landsat, verano, 1985-2025)",
-   "caption": "Las turberas («affected») suben +0,0018 por año y el anillo («control») +0,0008; su diferencia sube +0,0009 por año (p = 0,001), de 0,072 a 0,100 entre 1985-1999 y 2013-2025.",
+   "title": "Peatlands of Castro Laboreiro against their surroundings (Landsat LSWI, summer, 1985-2025)",
+   "caption": "The peatlands rise by +0.0018 per year and the ring by +0.0008; their difference rises by +0.0009 per year (p = 0.001), from 0.072 to 0.100 between 1985-1999 and 2013-2025.",
    "tool": "time_series",
    "csv": "data/LSWI_Landsat_annual_median_1985-01-01_2025-12-31-2.csv",
    "png": "files/LSWI_Landsat_annual_median_1985-01-01_2025-12-31-2.png",
@@ -628,6 +705,19 @@
     20,
     24
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -641,8 +731,8 @@
    "id": "r9",
    "kind": "chart",
    "chart": "series",
-   "title": "Borreguiles aproximados de Sierra Nevada frente a su entorno de cumbre (LSWI de Landsat, verano, 1985-2025)",
-   "caption": "Los borreguiles («affected») se mantienen (+0,0007 por año, no significativa) mientras su entorno («control») se seca (−0,0007 por año, p < 0,001); la diferencia sube de 0,053 a 0,097.",
+   "title": "Approximate borreguiles of Sierra Nevada against their summit surroundings (Landsat LSWI, summer, 1985-2025)",
+   "caption": "The borreguiles hold (+0.0007 per year, not significant) while their surroundings dry out (−0.0007 per year, p < 0.001); the difference rises from 0.053 to 0.097.",
    "tool": "time_series",
    "csv": "data/LSWI_Landsat_annual_median_1985-01-01_2025-12-31-3.csv",
    "png": "files/LSWI_Landsat_annual_median_1985-01-01_2025-12-31-3.png",
@@ -689,6 +779,19 @@
     20,
     24
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Approximate borreguiles",
+    "control": "Summit surroundings",
+    "affected - control": "Borreguiles − surroundings"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -702,8 +805,8 @@
    "id": "r10",
    "kind": "chart",
    "chart": "table",
-   "title": "Turbera frente a su anillo de control en cada sector (BACI)",
-   "caption": "Por sector (CL Castro Laboreiro, GE Gerês/Amarela, MO Mourela, PE Comeya-Fuenfría, PS Peneda-Soajo, SN Sierra Nevada), variable (LSWI de verano y NDVI de final de invierno de Landsat) y serie (turberas, anillo y su diferencia): años, τ y p de Mann-Kendall sin corrección, pendiente de Sen por año, media de 1985-1999 y de 2013-2025 y hectáreas (del anillo, en las filas del anillo y de la diferencia).",
+   "title": "Peatland against its control ring in each sector (BACI)",
+   "caption": "Per sector (CL Castro Laboreiro, GE Gerês/Amarela, MO Mourela, PE Comeya-Fuenfría, PS Peneda-Soajo, SN Sierra Nevada), variable (summer LSWI and late-winter NDVI of Landsat) and series (peatlands, «affected»; ring, «control»; and their difference, «affected - control»): years, Mann-Kendall τ and p without correction, Sen's slope per year, mean of 1985-1999 and of 2013-2025, and hectares (of the ring, in the rows of the ring and of the difference).",
    "tool": null,
    "csv": "data/baci_sectores.csv",
    "png": null,
@@ -712,14 +815,27 @@
    "call": null,
    "references": [
     16
-   ]
+   ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   }
   },
   {
    "id": "r11",
    "kind": "chart",
    "chart": "series",
-   "title": "Verdor de final de invierno de las turberas de Castro Laboreiro y de su entorno (NDVI de Landsat, 1985-2025)",
-   "caption": "Mediana del NDVI del 1 de febrero al 31 de marzo. Sube en las turberas (de 0,49 a 0,60 entre 1985-1999 y 2013-2025) y en el anillo, y su diferencia sube +0,0011 por año (p = 0,005): una posible entrada de leñosas que hay que confirmar en el campo.",
+   "title": "Late-winter greenness of the peatlands of Castro Laboreiro and of their surroundings (Landsat NDVI, 1985-2025)",
+   "caption": "Median NDVI from 1 February to 31 March. It rises in the peatlands (from 0.49 to 0.60 between 1985-1999 and 2013-2025) and in the ring, and their difference rises by +0.0011 per year (p = 0.005): a possible woody encroachment, not confirmed in the field.",
    "tool": "time_series",
    "csv": "data/NDVI_Landsat_annual_median_1985-01-01_2025-12-31.csv",
    "png": "files/NDVI_Landsat_annual_median_1985-01-01_2025-12-31.png",
@@ -766,6 +882,19 @@
     20,
     22
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "NDVI",
@@ -779,8 +908,8 @@
    "id": "r12",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia de la humedad de verano de cada sector (LSWI de Landsat armonizado, 1985-2025)",
-   "caption": "Sube de forma significativa en Castro Laboreiro (+0,0018 por año, p = 0,009) y Peneda-Soajo (+0,0011, p = 0,005); no cambia de forma significativa en Gerês, la Mourela, Comeya ni Sierra Nevada (+0,0007, p = 0,058).",
+   "title": "Trend of the summer moisture of each sector (harmonized Landsat LSWI, 1985-2025)",
+   "caption": "It rises significantly in Castro Laboreiro (+0.0018 per year, p = 0.009) and Peneda-Soajo (+0.0011, p = 0.005); it does not change significantly in Gerês, the Mourela, Comeya or Sierra Nevada (+0.0007, p = 0.058).",
    "tool": "trend_table",
    "csv": "data/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.csv",
    "png": "files/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.png",
@@ -827,6 +956,19 @@
     21,
     24
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -840,8 +982,8 @@
    "id": "r13",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia de la humedad de verano de cada turbera en los últimos 9 años (LSWI de Sentinel-2, 2017-2025)",
-   "caption": "Baja de forma significativa en 3 turberas y sube en 8. Con 9 veranos y 134 turberas cabe esperar unas 3 tendencias «significativas» en cada sentido por azar: los casos sueltos (como SN_B069 y SN_B176) son una señal débil que hay que confirmar.",
+   "title": "Trend of the summer moisture of each peatland over the last 9 years (Sentinel-2 LSWI, 2017-2025)",
+   "caption": "It falls significantly in 3 peatlands and rises in 8. With 9 summers and 134 peatlands about 3 «significant» trends in each direction are expected by chance: the isolated cases (such as SN_B069 and SN_B176) are a weak, unconfirmed signal.",
    "tool": "trend_table",
    "csv": "data/trend_LSWI_Sentinel-2_annual_2017-01-01_2025-12-31_hamed-rao.csv",
    "png": "files/trend_LSWI_Sentinel-2_annual_2017-01-01_2025-12-31_hamed-rao.png",
@@ -883,6 +1025,19 @@
     21,
     24
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -896,8 +1051,8 @@
    "id": "r14",
    "kind": "chart",
    "chart": "series",
-   "title": "Años secos de cada sector (LSWI de Landsat en verano, 1985-2025)",
-   "caption": "LSWI de cada verano (y su anomalía z frente a toda la serie en la tabla). En 2011 la z fue −2,3 en Gerês y −2,2 en la Mourela; en 2025, −1,6 en Castro Laboreiro, −2,2 en Gerês y −1,8 en Peneda-Soajo. Las z no quitan la tendencia ascendente: los años de los 80 salen más negativos por eso.",
+   "title": "Dry years of each sector (summer Landsat LSWI, 1985-2025)",
+   "caption": "LSWI of each summer (and its z anomaly against the whole series in the table). In 2011 the z was −2.3 in Gerês and −2.2 in the Mourela; in 2025, −1.6 in Castro Laboreiro, −2.2 in Gerês and −1.8 in Peneda-Soajo. The z values do not remove the rising trend: the years of the 1980s come out more negative because of that.",
    "tool": "anomalies",
    "csv": "data/anomalies_LSWI_Landsat_annual_1985-01-01_2025-12-31.csv",
    "png": "files/anomalies_LSWI_Landsat_annual_1985-01-01_2025-12-31.png",
@@ -940,6 +1095,19 @@
     20,
     24
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -1039,8 +1207,8 @@
    "id": "r15",
    "kind": "chart",
    "chart": "comparison",
-   "title": "El verano seco de 2025 frente a 2017-2025 (LSWI de Sentinel-2, por mes)",
-   "caption": "Media de cada mes de junio a septiembre de 2017-2025 y de 2025 y su diferencia (elige el sector): de −0,07 a −0,10 de julio a septiembre en Castro Laboreiro y de −0,06 a −0,07 en agosto-septiembre en Peneda-Soajo.",
+   "title": "The dry summer of 2025 against 2017-2025 (Sentinel-2 LSWI, per month)",
+   "caption": "Mean of each month from June to September of 2017-2025 and of 2025 and their difference (choose the sector): from −0.07 to −0.10 from July to September in Castro Laboreiro and from −0.06 to −0.07 in August-September in Peneda-Soajo.",
    "tool": "compare_series",
    "csv": "data/comparison_LSWI_Sentinel-2_2017-01-01_2025-12-31_2025-01-01_2025-12-31.csv",
    "png": "files/comparison_LSWI_Sentinel-2_2017-01-01_2025-12-31_2025-01-01_2025-12-31.png",
@@ -1080,6 +1248,19 @@
     17,
     24
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -1093,8 +1274,8 @@
    "id": "r16",
    "kind": "chart",
    "chart": "comparison",
-   "title": "El verano seco de 2017 frente a 2017-2025 (LSWI de Sentinel-2, por mes)",
-   "caption": "De −0,01 a −0,05 en junio-septiembre en Castro Laboreiro y la Mourela, y de −0,04 a −0,05 en julio-septiembre en Sierra Nevada.",
+   "title": "The dry summer of 2017 against 2017-2025 (Sentinel-2 LSWI, per month)",
+   "caption": "From −0.01 to −0.05 in June-September in Castro Laboreiro and the Mourela, and from −0.04 to −0.05 in July-September in Sierra Nevada.",
    "tool": "compare_series",
    "csv": "data/comparison_LSWI_Sentinel-2_2017-01-01_2025-12-31_2017-01-01_2017-12-31.csv",
    "png": "files/comparison_LSWI_Sentinel-2_2017-01-01_2025-12-31_2017-01-01_2017-12-31.png",
@@ -1134,6 +1315,19 @@
     17,
     24
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "LSWI",
@@ -1147,8 +1341,8 @@
    "id": "r17",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del déficit hídrico de verano de cada sector (CWD de TerraClimate, 1985-2024)",
-   "caption": "Sube en los cinco sectores con dato (de +0,29 a +0,41 mm al mes por año), de forma significativa en la Mourela (p = 0,047). Píxeles de 4,6 km: contexto, no un valor local.",
+   "title": "Trend of the summer water deficit of each sector (TerraClimate CWD, 1985-2024)",
+   "caption": "It rises in the five sectors with data (from +0.29 to +0.41 mm per month per year), significantly in the Mourela (p = 0.047). Pixels of 4.6 km: context, not a local value.",
    "tool": "trend_table",
    "csv": "data/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
    "png": "files/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
@@ -1187,6 +1381,19 @@
     16,
     21
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "CWD",
@@ -1200,8 +1407,8 @@
    "id": "r18",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia de la humedad del suelo de verano de cada sector (SOILM de TerraClimate, 1985-2024)",
-   "caption": "Baja de forma significativa solo en Sierra Nevada (−0,10 mm por año, p = 0,020).",
+   "title": "Trend of the summer soil moisture of each sector (TerraClimate SOILM, 1985-2024)",
+   "caption": "It falls significantly only in Sierra Nevada (−0.10 mm per year, p = 0.020).",
    "tool": "trend_table",
    "csv": "data/trend_SOILM_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
    "png": "files/trend_SOILM_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
@@ -1240,6 +1447,19 @@
     16,
     21
    ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   },
    "manual": [
     {
      "variable": "SOILM",
@@ -1253,8 +1473,8 @@
    "id": "r19",
    "kind": "chart",
    "chart": "burn_severity",
-   "title": "¿Se quemó alguna turbera en 2025? (dNBR de Sentinel-2, clases del USGS)",
-   "caption": "Hectáreas de cada clase del dNBR de cada turbera entre el verano y el otoño de 2025 (elige la turbera). PG_GE_17 tuvo el 97,5 % por encima de 0,27 (nada en 2024): probablemente ardió. En Castro Laboreiro, lo que supera 0,27 es menos que en 2024 (25,7 frente a 89,2 ha): la caída de humedad de 2025 es sobre todo sequía. Sin un control ni un perímetro oficial, es una alerta. Solo la tabla: el GeoTIFF no se publica por su tamaño.",
+   "title": "Did any peatland burn in 2025? (Sentinel-2 dNBR, USGS classes)",
+   "caption": "Hectares of each dNBR class of each peatland between summer and autumn 2025 (choose the peatland). PG_GE_17 had 97.5 % above 0.27 (none in 2024): it probably burned. In Castro Laboreiro, the area above 0.27 is smaller than in 2024 (25.7 against 89.2 ha): the drop in moisture of 2025 is mostly drought. Without a control or an official perimeter, it is an alert. Only the table: the GeoTIFF is not published because of its size.",
    "tool": "burn_severity",
    "csv": "data/burn_severity_Sentinel-2_2025-06-15_2025-07-31_2025-09-01_2025-10-15.csv",
    "png": null,
@@ -1338,247 +1558,260 @@
     16,
     17,
     18
-   ]
+   ],
+   "region_labels": {
+    "CL": "Castro Laboreiro",
+    "GE": "Gerês/Amarela",
+    "MO": "Mourela",
+    "PE": "Comeya-Fuenfría",
+    "PS": "Peneda-Soajo",
+    "SN": "Sierra Nevada",
+    "PE_COMEYA": "Turbera de Comeya",
+    "PE_FUENFRIA": "Fuenfría",
+    "affected": "Peatlands",
+    "control": "Control ring",
+    "affected - control": "Peatlands − ring"
+   }
   }
  ],
  "files": [
   {
-   "path": "data/turberas_prioritarias.csv",
-   "title": "Table (CSV): Turberas que conviene visitar primero, por parque",
+   "path": "data/turberas_indice_degradacion.csv",
+   "title": "Table (CSV): Peatlands with the most signs of drying, per park (relative degradation index)",
    "type": "CSV",
-   "bytes": 1394
+   "bytes": 1374
   },
   {
    "path": "data/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
-   "title": "Table (CSV): Tendencia de la humedad de verano de cada turbera (LSWI de Landsat armonizado, 1985-2025)",
+   "title": "Table (CSV): Trend of the summer moisture of each peatland (harmonized Landsat LSWI, 1985-2025)",
    "type": "CSV",
    "bytes": 27524
   },
   {
    "path": "files/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
-   "title": "Chart (PNG): Tendencia de la humedad de verano de cada turbera (LSWI de Landsat armonizado, 1985-2025)",
+   "title": "Chart (PNG): Trend of the summer moisture of each peatland (harmonized Landsat LSWI, 1985-2025)",
    "type": "PNG",
    "bytes": 331378
   },
   {
    "path": "data/trend_MSI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
-   "title": "Table (CSV): Tendencia del estrés hídrico de verano de cada turbera (MSI de Landsat armonizado, 1985-2025)",
+   "title": "Table (CSV): Trend of the summer water stress of each peatland (harmonized Landsat MSI, 1985-2025)",
    "type": "CSV",
    "bytes": 27369
   },
   {
    "path": "files/trend_MSI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
-   "title": "Chart (PNG): Tendencia del estrés hídrico de verano de cada turbera (MSI de Landsat armonizado, 1985-2025)",
+   "title": "Chart (PNG): Trend of the summer water stress of each peatland (harmonized Landsat MSI, 1985-2025)",
    "type": "PNG",
    "bytes": 310661
   },
   {
    "path": "data/areas_LSWI_Landsat_trend_1985-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Qué parte de cada turbera de la Serra do Gerês/Amarela se seca (LSWI de Landsat, 1985-2025)",
+   "title": "Table (CSV): Which part of each peatland of the Serra do Gerês/Amarela dries out (Landsat LSWI, 1985-2025)",
    "type": "CSV",
    "bytes": 9589
   },
   {
    "path": "files/areas_LSWI_Landsat_trend_1985-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Qué parte de cada turbera de la Serra do Gerês/Amarela se seca (LSWI de Landsat, 1985-2025)",
+   "title": "Chart (PNG): Which part of each peatland of the Serra do Gerês/Amarela dries out (Landsat LSWI, 1985-2025)",
    "type": "PNG",
    "bytes": 87159
   },
   {
    "path": "data/areas_LSWI_Landsat_trend_1985-01-01_2025-12-31-2.csv",
-   "title": "Table (CSV): Qué parte de cada borreguil aproximado de Sierra Nevada se seca (LSWI de Landsat, 1985-2025)",
+   "title": "Table (CSV): Which part of each approximate borreguil of Sierra Nevada dries out (Landsat LSWI, 1985-2025)",
    "type": "CSV",
    "bytes": 18576
   },
   {
    "path": "files/areas_LSWI_Landsat_trend_1985-01-01_2025-12-31-2.png",
-   "title": "Chart (PNG): Qué parte de cada borreguil aproximado de Sierra Nevada se seca (LSWI de Landsat, 1985-2025)",
+   "title": "Chart (PNG): Which part of each approximate borreguil of Sierra Nevada dries out (Landsat LSWI, 1985-2025)",
    "type": "PNG",
    "bytes": 84858
   },
   {
    "path": "files/trend_LSWI_Landsat_annual_slope_hamed-rao.png",
-   "title": "Figure (PNG): Mapa de la tendencia de la humedad de verano en Castro Laboreiro (LSWI de Landsat, 1985-2025)",
+   "title": "Figure (PNG): Map of the trend of summer moisture in Castro Laboreiro (Landsat LSWI, 1985-2025)",
    "type": "PNG",
    "bytes": 357131
   },
   {
    "path": "data/LSWI_Landsat_annual_median_1985-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Turberas de la Mourela frente a su entorno (LSWI de Landsat, verano, 1985-2025)",
+   "title": "Table (CSV): Peatlands of the Mourela against their surroundings (Landsat LSWI, summer, 1985-2025)",
    "type": "CSV",
    "bytes": 10754
   },
   {
    "path": "files/LSWI_Landsat_annual_median_1985-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Turberas de la Mourela frente a su entorno (LSWI de Landsat, verano, 1985-2025)",
+   "title": "Chart (PNG): Peatlands of the Mourela against their surroundings (Landsat LSWI, summer, 1985-2025)",
    "type": "PNG",
    "bytes": 144890
   },
   {
    "path": "data/LSWI_Landsat_annual_median_1985-01-01_2025-12-31-2.csv",
-   "title": "Table (CSV): Turberas de Castro Laboreiro frente a su entorno (LSWI de Landsat, verano, 1985-2025)",
+   "title": "Table (CSV): Peatlands of Castro Laboreiro against their surroundings (Landsat LSWI, summer, 1985-2025)",
    "type": "CSV",
    "bytes": 10746
   },
   {
    "path": "files/LSWI_Landsat_annual_median_1985-01-01_2025-12-31-2.png",
-   "title": "Chart (PNG): Turberas de Castro Laboreiro frente a su entorno (LSWI de Landsat, verano, 1985-2025)",
+   "title": "Chart (PNG): Peatlands of Castro Laboreiro against their surroundings (Landsat LSWI, summer, 1985-2025)",
    "type": "PNG",
    "bytes": 146638
   },
   {
    "path": "data/LSWI_Landsat_annual_median_1985-01-01_2025-12-31-3.csv",
-   "title": "Table (CSV): Borreguiles aproximados de Sierra Nevada frente a su entorno de cumbre (LSWI de Landsat, verano, 1985-2025)",
+   "title": "Table (CSV): Approximate borreguiles of Sierra Nevada against their summit surroundings (Landsat LSWI, summer, 1985-2025)",
    "type": "CSV",
    "bytes": 10776
   },
   {
    "path": "files/LSWI_Landsat_annual_median_1985-01-01_2025-12-31-3.png",
-   "title": "Chart (PNG): Borreguiles aproximados de Sierra Nevada frente a su entorno de cumbre (LSWI de Landsat, verano, 1985-2025)",
+   "title": "Chart (PNG): Approximate borreguiles of Sierra Nevada against their summit surroundings (Landsat LSWI, summer, 1985-2025)",
    "type": "PNG",
    "bytes": 154209
   },
   {
    "path": "data/baci_sectores.csv",
-   "title": "Table (CSV): Turbera frente a su anillo de control en cada sector (BACI)",
+   "title": "Table (CSV): Peatland against its control ring in each sector (BACI)",
    "type": "CSV",
-   "bytes": 2383
+   "bytes": 2380
   },
   {
    "path": "data/NDVI_Landsat_annual_median_1985-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Verdor de final de invierno de las turberas de Castro Laboreiro y de su entorno (NDVI de Landsat, 1985-2025)",
+   "title": "Table (CSV): Late-winter greenness of the peatlands of Castro Laboreiro and of their surroundings (Landsat NDVI, 1985-2025)",
    "type": "CSV",
    "bytes": 9671
   },
   {
    "path": "files/NDVI_Landsat_annual_median_1985-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Verdor de final de invierno de las turberas de Castro Laboreiro y de su entorno (NDVI de Landsat, 1985-2025)",
+   "title": "Chart (PNG): Late-winter greenness of the peatlands of Castro Laboreiro and of their surroundings (Landsat NDVI, 1985-2025)",
    "type": "PNG",
    "bytes": 98791
   },
   {
    "path": "data/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.csv",
-   "title": "Table (CSV): Tendencia de la humedad de verano de cada sector (LSWI de Landsat armonizado, 1985-2025)",
+   "title": "Table (CSV): Trend of the summer moisture of each sector (harmonized Landsat LSWI, 1985-2025)",
    "type": "CSV",
    "bytes": 1358
   },
   {
    "path": "files/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.png",
-   "title": "Chart (PNG): Tendencia de la humedad de verano de cada sector (LSWI de Landsat armonizado, 1985-2025)",
+   "title": "Chart (PNG): Trend of the summer moisture of each sector (harmonized Landsat LSWI, 1985-2025)",
    "type": "PNG",
    "bytes": 73985
   },
   {
    "path": "data/trend_LSWI_Sentinel-2_annual_2017-01-01_2025-12-31_hamed-rao.csv",
-   "title": "Table (CSV): Tendencia de la humedad de verano de cada turbera en los últimos 9 años (LSWI de Sentinel-2, 2017-2025)",
+   "title": "Table (CSV): Trend of the summer moisture of each peatland over the last 9 years (Sentinel-2 LSWI, 2017-2025)",
    "type": "CSV",
    "bytes": 26736
   },
   {
    "path": "files/trend_LSWI_Sentinel-2_annual_2017-01-01_2025-12-31_hamed-rao.png",
-   "title": "Chart (PNG): Tendencia de la humedad de verano de cada turbera en los últimos 9 años (LSWI de Sentinel-2, 2017-2025)",
+   "title": "Chart (PNG): Trend of the summer moisture of each peatland over the last 9 years (Sentinel-2 LSWI, 2017-2025)",
    "type": "PNG",
    "bytes": 285143
   },
   {
    "path": "data/anomalies_LSWI_Landsat_annual_1985-01-01_2025-12-31.csv",
-   "title": "Table (CSV): Años secos de cada sector (LSWI de Landsat en verano, 1985-2025)",
+   "title": "Table (CSV): Dry years of each sector (summer Landsat LSWI, 1985-2025)",
    "type": "CSV",
    "bytes": 40212
   },
   {
    "path": "files/anomalies_LSWI_Landsat_annual_1985-01-01_2025-12-31.png",
-   "title": "Chart (PNG): Años secos de cada sector (LSWI de Landsat en verano, 1985-2025)",
+   "title": "Chart (PNG): Dry years of each sector (summer Landsat LSWI, 1985-2025)",
    "type": "PNG",
    "bytes": 65122
   },
   {
    "path": "data/comparison_LSWI_Sentinel-2_2017-01-01_2025-12-31_2025-01-01_2025-12-31.csv",
-   "title": "Table (CSV): El verano seco de 2025 frente a 2017-2025 (LSWI de Sentinel-2, por mes)",
+   "title": "Table (CSV): The dry summer of 2025 against 2017-2025 (Sentinel-2 LSWI, per month)",
    "type": "CSV",
    "bytes": 4151
   },
   {
    "path": "files/comparison_LSWI_Sentinel-2_2017-01-01_2025-12-31_2025-01-01_2025-12-31.png",
-   "title": "Chart (PNG): El verano seco de 2025 frente a 2017-2025 (LSWI de Sentinel-2, por mes)",
+   "title": "Chart (PNG): The dry summer of 2025 against 2017-2025 (Sentinel-2 LSWI, per month)",
    "type": "PNG",
    "bytes": 152581
   },
   {
    "path": "data/comparison_LSWI_Sentinel-2_2017-01-01_2025-12-31_2017-01-01_2017-12-31.csv",
-   "title": "Table (CSV): El verano seco de 2017 frente a 2017-2025 (LSWI de Sentinel-2, por mes)",
+   "title": "Table (CSV): The dry summer of 2017 against 2017-2025 (Sentinel-2 LSWI, per month)",
    "type": "CSV",
    "bytes": 4153
   },
   {
    "path": "files/comparison_LSWI_Sentinel-2_2017-01-01_2025-12-31_2017-01-01_2017-12-31.png",
-   "title": "Chart (PNG): El verano seco de 2017 frente a 2017-2025 (LSWI de Sentinel-2, por mes)",
+   "title": "Chart (PNG): The dry summer of 2017 against 2017-2025 (Sentinel-2 LSWI, per month)",
    "type": "PNG",
    "bytes": 153298
   },
   {
    "path": "data/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
-   "title": "Table (CSV): Tendencia del déficit hídrico de verano de cada sector (CWD de TerraClimate, 1985-2024)",
+   "title": "Table (CSV): Trend of the summer water deficit of each sector (TerraClimate CWD, 1985-2024)",
    "type": "CSV",
    "bytes": 1361
   },
   {
    "path": "files/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
-   "title": "Chart (PNG): Tendencia del déficit hídrico de verano de cada sector (CWD de TerraClimate, 1985-2024)",
+   "title": "Chart (PNG): Trend of the summer water deficit of each sector (TerraClimate CWD, 1985-2024)",
    "type": "PNG",
    "bytes": 60979
   },
   {
    "path": "data/trend_SOILM_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
-   "title": "Table (CSV): Tendencia de la humedad del suelo de verano de cada sector (SOILM de TerraClimate, 1985-2024)",
+   "title": "Table (CSV): Trend of the summer soil moisture of each sector (TerraClimate SOILM, 1985-2024)",
    "type": "CSV",
    "bytes": 1320
   },
   {
    "path": "files/trend_SOILM_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
-   "title": "Chart (PNG): Tendencia de la humedad del suelo de verano de cada sector (SOILM de TerraClimate, 1985-2024)",
+   "title": "Chart (PNG): Trend of the summer soil moisture of each sector (TerraClimate SOILM, 1985-2024)",
    "type": "PNG",
    "bytes": 56658
   },
   {
    "path": "data/burn_severity_Sentinel-2_2025-06-15_2025-07-31_2025-09-01_2025-10-15.csv",
-   "title": "Table (CSV): ¿Se quemó alguna turbera en 2025? (dNBR de Sentinel-2, clases del USGS)",
+   "title": "Table (CSV): Did any peatland burn in 2025? (Sentinel-2 dNBR, USGS classes)",
    "type": "CSV",
    "bytes": 108850
   },
   {
    "path": "files/tabla_turberas.csv",
-   "title": "Las 134 turberas con sus tendencias de cada índice, la superficie que se seca y el índice de prioridad (CSV)",
+   "title": "The 134 peatlands with their trends of each index, the area that dries out and the relative degradation index (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 54124
   },
   {
    "path": "files/dnbr_2025_vs_2024.csv",
-   "title": "Superficie de cada turbera con un dNBR mayor de 0,27 en 2025 y en 2024 (CSV)",
+   "title": "Area of each peatland with a dNBR above 0.27 in 2025 and in 2024 (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 4635
   },
   {
    "path": "files/clima_correlacion.csv",
-   "title": "Correlación del LSWI de verano con la humedad del suelo y el déficit hídrico, por sector (CSV)",
+   "title": "Correlation of the summer LSWI with soil moisture and water deficit, per sector (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 257
   },
   {
    "path": "files/clima_sequia.csv",
-   "title": "Veranos más secos de cada sector, con su humedad del suelo, déficit hídrico y anomalía del LSWI (CSV)",
+   "title": "Driest summers of each sector, with their soil moisture, water deficit and LSWI anomaly (CSV, column names in Spanish)",
    "type": "CSV",
    "bytes": 1206
   },
   {
    "path": "files/turberas.gpkg",
-   "title": "Las 134 turberas y pastos húmedos usados (GeoPackage)",
+   "title": "The 134 peatlands and wet pastures used (GeoPackage)",
    "type": "GPKG",
    "bytes": 266240
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {

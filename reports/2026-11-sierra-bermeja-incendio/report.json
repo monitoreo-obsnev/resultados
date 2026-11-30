@@ -1,9 +1,10 @@
 {
  "schema": 1,
  "id": "2026-11-sierra-bermeja-incendio",
+ "lang": "en",
  "title": "How severe was the Sierra Bermeja fire of 2021, and how has the vegetation recovered since?",
  "question": null,
- "summary": "The fire of September 2021 burned 8,816 ha (dNBR), 62 % of them with moderate-high or high severity. Five summers later the burned area has 74 % of the greenness it had before (summer NDVI 0.45 against 0.60), while its unburned surroundings are as before.",
+ "summary": "Main results. The fire of September 2021 left a burn signal (dNBR of Sentinel-2) on 8,816 ha of its perimeter of 9,360 ha, 62 % of them with moderate-high or high severity (2,679 and 2,768 ha). The official figure is 8,401 ha (Junta de Andalucía) and Copernicus EMS gives about 9,500 ha. Nine months later, in June 2022, the fire of Pujerra burned 4,817 ha next to it, 59 % of them with moderate-high or high severity.\n\nFive summers later, the area burned in 2021 has 74 % of the greenness it had before the fire (mean NDVI of summer 0.45 in 2026 against 0.60): it has recovered 43 % of what it lost, and the summer of 2026 was no greener than that of 2025. Its unburned surroundings stayed at 0.58–0.62 all these years, so the loss is due to the fire and not to the weather. The deficit grows with the severity of the fire (a median of −0.05 of NDVI where it was low and −0.24 where it was high), and it is smallest from February to May and biggest at the end of the dry season. The area of Pujerra follows the same path one year behind.\n\nCaveats: the perimeters come from the dNBR and have not been checked in the field or against the official perimeters, and the low severity class includes some changes that are not due to fire (grass, leaves of the chestnut trees). Recovery here is greenness (NDVI and EVI), not the structure of the forest or the species that come back.",
  "answer": "Inside the perimeter of the fire (9,360 ha), the dNBR of Sentinel-2 and the scale of the USGS (Key and Benson, 2006) give 8,816 ha with a burn signal (dNBR ≥ 0.10): 1,186 ha of low severity, 2,184 of moderate-low, 2,679 of moderate-high and 2,768 of high severity. The official figure is 8,401 ha (Junta de Andalucía) and Copernicus EMS gives about 9,500 ha. One year later, the RdNBR of Miller and Thode (2007), which weighs the change by the vegetation there was before, gives almost the same high severity: 2,733 ha, with 4,449 ha of moderate and 1,791 of low severity.\n\nNine months later, on 8 June 2022, the fire of Pujerra burned the eastern slopes of the same mountains, next to the area of 2021 but hardly inside it (they share 30 ha): 4,817 ha with a burn signal, 59 % of them with moderate-high or high severity.\n\nBefore the fire, the mean NDVI of summer (June to August) of the burned area was 0.59–0.62, the same as in its unburned surroundings. It fell to 0.27 in October 2021 and was 0.33 in the summer of 2022; since then it has risen to 0.39 (2023), 0.40 (2024), 0.45 (2025) and 0.45 (2026). Five summers after the fire it has 74 % of its former greenness: it has recovered 43 % of what it lost, and the summer of 2026 was no greener than that of 2025. The surroundings stayed at 0.58–0.62 all these years, so the loss is due to the fire and not to the weather. The area of Pujerra follows the same path one year behind (0.27 in the summer of 2022, 0.46 in 2026).\n\nThe deficit is smallest from February to May (−0.09 to −0.11 of NDVI, September 2025–August 2026 against 2018–2021), when herbs and resprouting shrubs are green, and biggest at the end of the dry season (−0.19 in September and −0.21 in October), which suggests that the green of the wet season has come back sooner than the evergreen cover of trees and shrubs. On the map of the summer NDVI, 2026 minus 2021, 66 % of the burned area is still more than 0.1 below, and the deficit grows with the severity of the fire: a median of −0.05 where it was low, −0.11 moderate-low, −0.15 moderate-high and −0.24 high.\n\nThe 20 years of MODIS before the fire show a stable vegetation, slowly greener (annual EVI of 0.28 in 2001 and 0.33 in 2020). In 2025, the annual EVI of the area burned in 2021 was 81 % of its mean of 2016–2020, that of Pujerra 85 % and that of the surroundings 97 %.",
  "method": "Data: Sentinel-2 (20 m the severity, the pixel of its band B12; 10 m the NDVI) and MODIS (250 m). MCP tools: burn_severity, time_series, compare_series and download_comparison; 7 minutes of computation in Google Earth Engine (and 4 more for two preliminary runs of burn_severity, at 10 m, which drew the perimeters). Per-pixel filters of MonitorEO: clouds and shadows (Cloud Score+ in Sentinel-2, quality band in MODIS), water and snow.\n\nRegions: the perimeter of each fire is the biggest patch of pixels with dNBR ≥ 0.10 in a preliminary run of burn_severity over a rectangle around it (patches under 20 ha removed, gaps under 60 m closed, holes under 25 ha filled): 9,360 ha for the fire of 2021 (without the 30 ha that burned again in 2022) and 5,016 ha for that of Pujerra. The reference is a ring from 1 to 3 km around the fire of 2021, without the area of Pujerra and other patches with a burn signal (9,271 ha). The GeoJSON of the regions (and a copy with the fire of 2022 first, for its severity) and the script that makes them are in the downloads.\n\nSeverity: dNBR = NBR before − NBR after (median of the images of each period), with the classes of the USGS (Key and Benson, 2006). Fire of 2021: 1 June–7 September 2021 against 16 September–30 November 2021. Fire of Pujerra: 1 April–7 June 2022 against 20 June–15 August 2022. RdNBR = dNBR / √|NBR before| (Miller and Thode, 2007), one year after the fire and in the same season: 1 June–7 September 2021 against 1 June–7 September 2022, with the classes of the article and without the offset of the unburned area.\n\nRecovery: mean NDVI of each month from 2018 to October 2026 (Sentinel-2) and mean EVI of each year from 2001 to 2025 (MODIS) in each region; comparison of each month of September 2025–August 2026 with 2018–August 2021; map of the difference of the median NDVI of June to August, 2026 minus 2021. The NDVI of summer of the text is the mean of the values of June, July and August of the series. The series and the comparison of Sentinel-2 use only the pixels with vegetation before the fire (median NDVI of 1 June–7 September 2021 ≥ 0.25): 98 % of each burned area and 94 % of the surroundings. The deficit by severity class crosses the map of the NDVI difference with that of the dNBR.",
  "sections": [
@@ -139,6 +140,9 @@
   "post-fire recovery",
   "Sierra Bermeja",
   "Málaga"
+ ],
+ "tags": [
+  "draft"
  ],
  "license": {
   "id": "CC-BY-4.0",
@@ -354,6 +358,7 @@
     1158
    ],
    "resolution": 20.0,
+   "basemap": "osm",
    "references": [
     2,
     3,
@@ -692,6 +697,7 @@
     1158
    ],
    "resolution": 20.0,
+   "basemap": "osm",
    "references": [
     2,
     4,
@@ -1000,6 +1006,7 @@
     1158
    ],
    "resolution": 20.0,
+   "basemap": "osm",
    "references": [
     2,
     3,
@@ -1386,6 +1393,7 @@
     2315
    ],
    "resolution": 10.0,
+   "basemap": "osm",
    "references": [
     2,
     4,
@@ -1516,13 +1524,13 @@
    "path": "data/EVI_Modis_annual_mean_2001-01-01_2025-12-31.csv",
    "title": "Table (CSV): Mean EVI of each year since 2001 (MODIS)",
    "type": "CSV",
-   "bytes": 7909
+   "bytes": 7945
   },
   {
    "path": "files/EVI_Modis_annual_mean_2001-01-01_2025-12-31.png",
    "title": "Chart (PNG): Mean EVI of each year since 2001 (MODIS)",
    "type": "PNG",
-   "bytes": 106071
+   "bytes": 111934
   },
   {
    "path": "files/sierra_bermeja_fires.geojson",
@@ -1544,7 +1552,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.77"
+  "monitoreo": "0.3.105"
  },
  "references": [
   {
@@ -1619,8 +1627,5 @@
   "Contains modified Copernicus Sentinel data 2022",
   "Contains modified Copernicus Sentinel data 2018-2026",
   "Contains modified Copernicus Sentinel data 2021-2026"
- ],
- "tags": [
-  "borrador"
  ]
 }
