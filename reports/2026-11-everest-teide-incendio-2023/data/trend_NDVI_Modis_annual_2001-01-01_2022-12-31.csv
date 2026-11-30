@@ -1,3 +1,0 @@
-region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
-afectada,all,year,22,-0.16883116883116883,-1.099719261575614,0.2714544597337576,False,-0.0006182219883289717,0.3052642195910149,2001,2022,,,NDVI,Modis,annual,mean,mean,mk,1,year-1,250.0
-control,all,year,22,0.15151515151515152,0.9869275424396535,0.32367816090701645,False,0.00019908911682598937,0.16969806876274723,2001,2022,,,NDVI,Modis,annual,mean,mean,mk,1,year-1,250.0

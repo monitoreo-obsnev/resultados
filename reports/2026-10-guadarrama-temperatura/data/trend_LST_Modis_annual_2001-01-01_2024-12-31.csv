@@ -1,2 +1,0 @@
-region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
-Sierra de Guadarrama,all,year,24,0.014492753623188406,0.09921761202783169,0.9209654914792308,False,0.004017175767093871,29.172032695097286,2001,2024,,,LST,Modis,annual,mean,mean,mk,degC,degC year-1,1000.0
