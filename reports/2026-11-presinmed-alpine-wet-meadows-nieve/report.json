@@ -87,7 +87,7 @@
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+  "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
  },
  "thumbnail": "thumbnail.png",
  "results": [
@@ -232,7 +232,7 @@
    "bands": [
     {
      "name": "difference",
-     "label": "Difference (1 Oct 2014 - 31 Jul 2025 − 1 Oct 1984 - 31 Jul 1995)",
+     "label": "Difference (2014-15 to 2024-25 minus 1984-85 to 1994-95, October to July)",
      "unit": "%",
      "legend": {
       "type": "continuous",
@@ -264,7 +264,7 @@
     },
     {
      "name": "reference",
-     "label": "Reference period (1 Oct 1984 - 31 Jul 1995)",
+     "label": "Reference period (1984-85 to 1994-95, October to July)",
      "unit": "%",
      "legend": {
       "type": "continuous",
@@ -281,7 +281,7 @@
        "#08519c",
        "#08306b"
       ],
-      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+      "how": "stretched from the lower of the two periods' 1st percentiles to the higher of their 99th percentiles"
      },
      "stats": {
       "min": 7.291666507720947,
@@ -294,7 +294,7 @@
     },
     {
      "name": "other",
-     "label": "Other period (1 Oct 2014 - 31 Jul 2025)",
+     "label": "Comparison period (2014-15 to 2024-25, October to July)",
      "unit": "%",
      "legend": {
       "type": "continuous",
@@ -311,7 +311,7 @@
        "#08519c",
        "#08306b"
       ],
-      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+      "how": "stretched from the lower of the two periods' 1st percentiles to the higher of their 99th percentiles"
      },
      "stats": {
       "min": 1.0695186853408813,
@@ -433,7 +433,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.106"
+  "monitoreo": "0.3.107"
  },
  "references": [
   {

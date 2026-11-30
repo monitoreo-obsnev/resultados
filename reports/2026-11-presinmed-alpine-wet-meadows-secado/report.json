@@ -104,7 +104,7 @@
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+  "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
  },
  "thumbnail": "thumbnail.png",
  "results": [
@@ -296,7 +296,7 @@
    "bands": [
     {
      "name": "difference",
-     "label": "Difference (1 Jun 2023 - 30 Sep 2025 − 1 Jun 2017 - 30 Sep 2019)",
+     "label": "Difference (2023-2025 minus 2017-2019, June to September)",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -315,7 +315,7 @@
        "#1a9850",
        "#006837"
       ],
-      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the difference in the file"
+      "how": "symmetric around 0, up to the larger absolute value of the 1st and 99th percentiles of the difference"
      },
      "stats": {
       "min": -0.3506854176521301,
@@ -328,7 +328,7 @@
     },
     {
      "name": "reference",
-     "label": "Reference period (1 Jun 2017 - 30 Sep 2019)",
+     "label": "Reference period (2017-2019, June to September)",
      "unit": "",
      "legend": {
       "type": "breaks",
@@ -362,7 +362,7 @@
     },
     {
      "name": "other",
-     "label": "Other period (1 Jun 2023 - 30 Sep 2025)",
+     "label": "Comparison period (2023-2025, June to September)",
      "unit": "",
      "legend": {
       "type": "breaks",
@@ -508,7 +508,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.106"
+  "monitoreo": "0.3.107"
  },
  "references": [
   {
