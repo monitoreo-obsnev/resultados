@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-30T11:49:36",
+ "updated": "2026-11-30T18:46:04",
  "software": {
-  "monitoreo": "0.3.105"
+  "monitoreo": "0.3.106"
  },
  "about": {
   "name": "MonitorEO-OBSNEV",
