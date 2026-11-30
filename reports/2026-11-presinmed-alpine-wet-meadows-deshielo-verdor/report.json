@@ -212,7 +212,7 @@
    "kind": "chart",
    "chart": "series_two",
    "title": "Melt-out day and moisture (LSWI) of the following summer, 1985-2025",
-   "caption": "Melt-out day on the left axis; mean July-September LSWI on the right (Landsat; from 2013, Landsat 8 and 9 give slightly higher values).",
+   "caption": "Melt-out day on the left axis; mean July-September LSWI on the right (Landsat; from 2013, Landsat 8 and 9 give slightly higher values). The blue line is the same as in the chart above; only the index on the right changes. The two charts look alike because the greener summers were also the moister ones (Pearson r = 0.89 between NDVI and LSWI over the 40 summers).",
    "tool": null,
    "csv": "data/d_smod_lswi_landsat.csv",
    "png": null,
