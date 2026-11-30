@@ -99,7 +99,7 @@
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+  "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
  },
  "thumbnail": "thumbnail.png",
  "results": [
@@ -236,7 +236,7 @@
    "bands": [
     {
      "name": "difference",
-     "label": "Difference (2016-2025 − 1985-1994)",
+     "label": "Difference (2016-2025 minus 1985-1994, July to September)",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -255,7 +255,7 @@
        "#1a9850",
        "#006837"
       ],
-      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the difference in the file"
+      "how": "symmetric around 0, up to the larger absolute value of the 1st and 99th percentiles of the difference"
      },
      "stats": {
       "min": -0.12417846918106079,
@@ -268,7 +268,7 @@
     },
     {
      "name": "reference",
-     "label": "Reference period (1985-1994)",
+     "label": "Reference period (1985-1994, July to September)",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -292,7 +292,7 @@
        "#011d01",
        "#011301"
       ],
-      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+      "how": "stretched from the lower of the two periods' 1st percentiles to the higher of their 99th percentiles"
      },
      "stats": {
       "min": 0.017736949026584625,
@@ -305,7 +305,7 @@
     },
     {
      "name": "other",
-     "label": "Other period (2016-2025)",
+     "label": "Comparison period (2016-2025, July to September)",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -329,7 +329,7 @@
        "#011d01",
        "#011301"
       ],
-      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+      "how": "stretched from the lower of the two periods' 1st percentiles to the higher of their 99th percentiles"
      },
      "stats": {
       "min": -0.13403071463108063,
@@ -443,7 +443,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.106"
+  "monitoreo": "0.3.107"
  },
  "references": [
   {

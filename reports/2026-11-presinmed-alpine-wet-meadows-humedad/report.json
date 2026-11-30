@@ -95,7 +95,7 @@
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+  "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
  },
  "thumbnail": "thumbnail.png",
  "results": [
@@ -135,7 +135,7 @@
        "#011d01",
        "#011301"
       ],
-      "how": "stretched between the percentiles 1 and 99 of the values of the file"
+      "how": "stretched between the 1st and 99th percentiles of the values in the map"
      },
      "stats": {
       "min": -0.3722109794616699,
@@ -414,7 +414,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.106"
+  "monitoreo": "0.3.107"
  },
  "references": [
   {

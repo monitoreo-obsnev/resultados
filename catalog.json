@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-30T19:14:28",
+ "updated": "2026-11-30T19:36:27",
  "software": {
-  "monitoreo": "0.3.106"
+  "monitoreo": "0.3.107"
  },
  "about": {
   "name": "MonitorEO-OBSNEV",
@@ -25,7 +25,7 @@
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+  "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
  },
  "analyses": {
   "series": "Time series",
@@ -85,7 +85,7 @@
    "id": "CC-BY-4.0",
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-   "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
   },
   "es": {
    "id": "CC-BY-4.0",
@@ -212,7 +212,7 @@
     "id": "CC-BY-4.0",
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+    "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
    },
    "path": "reports/2026-11-presinmed-alpine-wet-meadows-secado/report.json",
    "thumbnail": "reports/2026-11-presinmed-alpine-wet-meadows-secado/thumbnail.png",
@@ -295,7 +295,7 @@
     "id": "CC-BY-4.0",
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+    "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
    },
    "path": "reports/2026-11-presinmed-alpine-wet-meadows-nieve/report.json",
    "thumbnail": "reports/2026-11-presinmed-alpine-wet-meadows-nieve/thumbnail.png",
@@ -383,7 +383,7 @@
     "id": "CC-BY-4.0",
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+    "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
    },
    "path": "reports/2026-11-presinmed-sierra-nevada-clima/report.json",
    "thumbnail": "reports/2026-11-presinmed-sierra-nevada-clima/thumbnail.png",
@@ -470,7 +470,7 @@
     "id": "CC-BY-4.0",
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+    "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
    },
    "path": "reports/2026-11-presinmed-alpine-wet-meadows-humedad/report.json",
    "thumbnail": "reports/2026-11-presinmed-alpine-wet-meadows-humedad/thumbnail.png",
@@ -561,7 +561,7 @@
     "id": "CC-BY-4.0",
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+    "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
    },
    "path": "reports/2026-11-presinmed-alpine-wet-meadows-deshielo-verdor/report.json",
    "thumbnail": "reports/2026-11-presinmed-alpine-wet-meadows-deshielo-verdor/thumbnail.png",
@@ -648,7 +648,7 @@
     "id": "CC-BY-4.0",
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+    "text": "they can be copied, redistributed and adapted for any purpose, even commercially, provided the source is credited."
    },
    "path": "reports/2026-11-presinmed-alpine-wet-meadows-verdor-40-anos/report.json",
    "thumbnail": "reports/2026-11-presinmed-alpine-wet-meadows-verdor-40-anos/thumbnail.png",
