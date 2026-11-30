@@ -1,19 +1,20 @@
 {
  "schema": 1,
  "id": "2026-11-presinmed-alpine-wet-meadows-secado",
+ "lang": "en",
  "title": "Are the alpine wet meadows of Sierra Nevada drying out?",
  "question": null,
- "summary": "Not over the last 40 years. The late-summer moisture of the alpine wet meadows (July-September LSWI) shows no trend from 1985 to 2025 (p = 0.31), nor with Landsat 5 and 7 alone. What varies is moisture from year to year: the summers of 1999, 2008, 1995 and 2005 were drier than any recent one, and the share of the meadow area in the wet class has shown no trend since 2017.",
- "answer": "The mean July-September LSWI of the alpine wet meadows was 0.10 in 1985-1994, 0.095 in 2000-2011 and 0.11 in\n2013-2025. Over the 40 summers the trend is +0.004 per decade (Mann-Kendall p = 0.31); with Landsat 5 and 7 alone\n(1985-2011) it is −0.001 per decade (p = 0.88), and with Landsat 8 and 9 alone (2013-2025) +0.02 per decade, also\nnot significant (p = 0.18). The driest summers were 1999 (LSWI 0.03), 2008 (0.03, from two images), 1995 and 2005\n(0.04) and 1994 (0.05); the wettest were 2010 (0.18), 2018 (0.16) and 1998, 2013 and 2004 (0.14 to 0.15). The dry\nsummers of recent years, 2017 (0.08) and 2022 (0.09), were less dry than those of the 1990s and of 2005.\n\nSeason by season since 2017 (Sentinel-2, June to October), the greenness and moisture of the alpine wet meadows\nare moderately correlated (Pearson r = 0.61): both were lowest in 2017 (NDVI 0.40, LSWI 0.07); moisture peaked\nin 2018 (LSWI 0.19), when the snow lasted into June, and greenness in 2025 (NDVI 0.46).\n\nHabitat condition shows no trend either. Classing each pixel by its June-September LSWI as wet (0.10 or more, the\nthreshold used for the types in the alpine wet meadow map), intermediate or dry (below 0.05), the wet share of\nthe meadows was 46 % in 2017 and 56 % in 2022 (with 26 % and 18 % dry), 86 % in 2018 and 68 to 74 % in the other\nsummers, with no trend (Mann-Kendall p = 0.68). Between the maps of 2017-2019 and 2023-2025, 75 % of the pixels\nstay in the same class, 13 % move to a drier class and 12 % to a moister one: individual meadows change from one\nperiod to the other, but the meadows as a whole do not.\n\nHow the moisture of each summer depends on the snow of the preceding spring is the subject of the snowmelt\nreport.",
- "method": "Data: LSWI (also called NDMI) from Landsat 5, 7 (until May 2003), 8 and 9 (Collection 2, Level 2 surface\nreflectance, 30 m), mean of the clear images of July to September each year, 1985-2025 (2012 has no images), and\nfrom Sentinel-2 (Level-2A, 20 m), 2017-2025. Study area: the patches of 0.1 ha or more in the alpine wet meadow\nmap of the Espacio Natural Sierra Nevada above 2000 m (B. P. Cazorla, October 2026, unpublished; 873 of its\n1,006 ha). Python, monitoreo.services: time_series, trend_table, area_by_class and download_comparison; about 40\nminutes of computation in Google Earth Engine.\n\nTrends: Mann-Kendall test (significant if p < 0.05) and Sen's slope. Greenness and moisture by season: two\ntime_series of the alpine wet meadows (June-October mean of each year, Sentinel-2), joined in one table. Habitat\ncondition: the wet share of each summer, from nine area_by_class runs on June-September of 2017 to 2025, one per\nsummer (the table is among the downloads), and maps of mean June-September LSWI in 2017-2019 and 2023-2025\n(download_comparison), drawn in the same classes.",
+ "summary": "Not over the last 40 years. The late-summer moisture of the alpine wet meadows (July-September LSWI) shows no trend over 1985-2025 (p = 0.31), nor over 1985-2011 with Landsat 5 and 7 alone. What does vary is moisture, from one year to the next: the summers of 1999, 2008, 1995 and 2005 were drier than any recent one, and the share of the meadow area in the wet class has shown no trend since 2017.",
+ "answer": "The mean July-September LSWI of the alpine wet meadows was 0.10 in 1985-1994, 0.095 in 2000-2011 and 0.11 in\n2013-2025. Over the 40 summers the trend is +0.004 per decade (Mann-Kendall p = 0.31); with Landsat 5 and 7 alone\n(1985-2011) it is −0.001 per decade (p = 0.88), and with Landsat 8 and 9 alone (2013-2025) +0.02 per decade, also\nnot significant (p = 0.18). The driest summers were 1999 (LSWI 0.03), 2008 (0.03, from two images), 1995 and 2005\n(0.04) and 1994 (0.05); the moistest were 2010 (0.18), 2018 (0.16) and 1998, 2013 and 2004 (0.14 to 0.15). The dry\nsummers of recent years, 2017 (0.08) and 2022 (0.09), were less dry than those of the 1990s, 2005 and 2008.\n\nSeason by season since 2017 (Sentinel-2, June to October), the greenness and moisture of the alpine wet meadows\nare moderately correlated (Pearson r = 0.61, p = 0.08: not significant with nine seasons): both were lowest in 2017 (NDVI 0.40, LSWI 0.07); moisture peaked\nin 2018 (LSWI 0.19), when the snow lasted into June, and greenness in 2025 (NDVI 0.46).\n\nHabitat condition shows no trend either. When each pixel is classed by its June-September LSWI as wet (0.10 or more, the threshold that separates meadow types in the alpine wet meadow map), intermediate (0.05 to below 0.10) or dry (below 0.05), the wet share of the meadows was 46 % in 2017 and 56 % in 2022 (with 26 % and 18 % dry), 86 % in 2018 and 68 to 74 % in the other\nsummers, with no trend (Mann-Kendall p = 0.68). Between the maps of 2017-2019 and 2023-2025, 75 % of the pixels\nstay in the same class, 13 % move to a drier class and 12 % to a wetter one: individual meadows change from one\nperiod to the other, but the meadows as a whole do not.\n\nHow the moisture of each summer depends on the snow of the preceding spring is the subject of the report “Does earlier snowmelt make the alpine wet meadows of Sierra Nevada greener or browner?”",
+ "method": "Data: LSWI (also called NDMI) from Landsat 5, 7 (until May 2003), 8 and 9 (Collection 2, Level 2 surface\nreflectance, 30 m), mean of the clear images of July to September each year, 1985-2025 (2012 has no images), and\nfrom Sentinel-2 (Level-2A, 20 m), 2017-2025. Study area: the patches of 0.1 ha or more in the alpine wet meadow\nmap of the Espacio Natural Sierra Nevada above 2000 m (B. P. Cazorla, October 2026, unpublished; 873 of its\n1006 ha). Python, monitoreo.services: time_series, trend_table, area_by_class and download_comparison; about 40\nminutes of computation in Google Earth Engine.\n\nTrends: Mann-Kendall test (significant if p < 0.05) and Sen's slope. Greenness and moisture by season: two time_series runs for the alpine wet meadows (June-October mean of each year, Sentinel-2), joined in one table. Habitat\ncondition: the wet share of each summer, from nine area_by_class runs, one for June-September of each year from 2017 to 2025 (the table is among the downloads), and maps of mean June-September LSWI in 2017-2019 and 2023-2025\n(download_comparison), drawn in the same classes.",
  "sections": [
   {
    "title": "Why it matters for PRESINMED",
-   "text": "PRESINMED expects less snow and more summer drought to dry out the alpine wet meadows. In Sierra Nevada their snow cover frequency is falling by 3.7 percentage points per decade and the climatic water deficit is rising, yet the moisture they keep in late summer has not declined over the last 40 years. This resilience, which may come from meadows fed by springs and groundwater, needs to be checked in the field and monitored; these series provide its baseline."
+   "text": "PRESINMED expects less snow and more summer drought to dry out the alpine wet meadows. In Sierra Nevada their snow cover frequency is falling by 3.7 percentage points per decade and the climatic water deficit is rising, yet the moisture they keep in late summer has not declined over the last 40 years. This resilience, which may be because many meadows are fed by springs and groundwater, needs to be checked in the field and monitored; these series provide the baseline for that monitoring."
   },
   {
    "title": "Caveats",
-   "text": "LSWI measures the water in vegetation and at the soil surface, not deeper soil moisture, and it has not been calibrated against field measurements in these meadows; the 0.10 threshold comes from the meadow types of the alpine wet meadow map and has not yet been validated in the field. MonitorEO merges Landsat 5, 7, 8 and 9 without cross-calibrating them, which is why the trend is also given for Landsat 5 and 7 alone. Nine Sentinel-2 summers are too few for per-pixel trends."
+   "text": "LSWI measures the water in vegetation and at the soil surface, not deeper soil moisture, and it has not been calibrated against field measurements in these alpine wet meadows; the 0.10 threshold comes from the meadow types of the alpine wet meadow map and has not yet been validated in the field. MonitorEO merges Landsat 5, 7, 8 and 9 without cross-calibrating them, which is why the trend is also given for Landsat 5 and 7 alone. Nine Sentinel-2 summers are too few for per-pixel trends."
   }
  ],
  "region": {
@@ -77,7 +78,7 @@
   1985,
   2025
  ],
- "published": "2026-11-29",
+ "published": "2026-11-30",
  "authors": [
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
@@ -177,8 +178,8 @@
    "id": "r2",
    "kind": "chart",
    "chart": "trends",
-   "title": "Trend in late-summer moisture, 1985-2025",
-   "caption": "Mann-Kendall test and Sen's slope over the 40 summers.",
+   "title": "Trend in late-summer moisture (LSWI) of the alpine wet meadows, 1985-2025",
+   "caption": "Mann-Kendall test and Sen's slope over the 40 summers; the slope is per year (the text gives it per decade).",
    "tool": "trend_table",
    "csv": "data/b_seca_tendencia.csv",
    "png": "files/b_seca_tendencia.png",
@@ -255,15 +256,15 @@
    "id": "r4",
    "kind": "chart",
    "chart": "series",
-   "title": "Share of the alpine wet meadows in the wet class each summer, 2017-2025",
-   "caption": "Area of alpine wet meadow with a mean June-September LSWI of 0.10 or more (the wet class), as a % of the total; from nine area_by_class runs, one per summer (Sentinel-2), with Sen's line through the nine values.",
+   "title": "Share of the alpine wet meadow area in the wet class, June-September 2017-2025",
+   "caption": "Area of alpine wet meadow with a mean June-September LSWI of 0.10 or more (the wet class), as a percentage of the total area; from nine area_by_class runs, one per summer (Sentinel-2), with Sen's line through the nine values.",
    "tool": null,
    "csv": "data/b_estado_anual.csv",
    "png": null,
    "unit": "%",
    "step": "annual",
    "call": null,
-   "ylabel": "Alpine wet meadows in the wet class (% of their area)",
+   "ylabel": "Alpine wet meadow area in the wet class (%)",
    "references": [
     10
    ],
@@ -288,7 +289,7 @@
    "id": "r5",
    "kind": "map",
    "title": "Condition of the alpine wet meadows in 2017-2019 and 2023-2025",
-   "caption": "Mean June-September LSWI in classes. The map shows 2023-2025; choose 2017-2019 under “Compare with (left)” and move the “Line” slider to compare the two periods. 20 m pixels; the map opens where the meadows are densest.",
+   "caption": "Mean June-September LSWI, grouped into three classes (dry, intermediate, wet). The map shows 2023-2025; choose 2017-2019 under “Compare with (left)” and move the “Line” slider to compare the two periods. 20 m pixels. The map opens where the alpine wet meadows are densest; the ⤢ button shows them all.",
    "tool": "download_comparison",
    "cog": "maps/b_estado_mapa.tif",
    "nodata": -9999,
@@ -341,7 +342,7 @@
         "color": "#ecab4e"
        },
        {
-        "label": "Intermediate (0.05 to 0.10)",
+        "label": "Intermediate (0.05 to below 0.10)",
         "color": "#529400"
        },
        {
@@ -375,7 +376,7 @@
         "color": "#ecab4e"
        },
        {
-        "label": "Intermediate (0.05 to 0.10)",
+        "label": "Intermediate (0.05 to below 0.10)",
         "color": "#529400"
        },
        {
@@ -477,13 +478,13 @@
   },
   {
    "path": "data/b_seca_tendencia.csv",
-   "title": "Table (CSV): Trend in late-summer moisture, 1985-2025",
+   "title": "Table (CSV): Trend in late-summer moisture (LSWI) of the alpine wet meadows, 1985-2025",
    "type": "CSV",
    "bytes": 379
   },
   {
    "path": "files/b_seca_tendencia.png",
-   "title": "Chart (PNG): Trend in late-summer moisture, 1985-2025",
+   "title": "Chart (PNG): Trend in late-summer moisture (LSWI) of the alpine wet meadows, 1985-2025",
    "type": "PNG",
    "bytes": 48664
   },
@@ -495,7 +496,7 @@
   },
   {
    "path": "data/b_estado_anual.csv",
-   "title": "Table (CSV): Share of the alpine wet meadows in the wet class each summer, 2017-2025",
+   "title": "Table (CSV): Share of the alpine wet meadow area in the wet class, June-September 2017-2025",
    "type": "CSV",
    "bytes": 609
   },
@@ -507,7 +508,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.106"
  },
  "references": [
   {

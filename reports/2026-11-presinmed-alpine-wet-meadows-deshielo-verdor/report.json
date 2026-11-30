@@ -1,35 +1,36 @@
 {
  "schema": 1,
  "id": "2026-11-presinmed-alpine-wet-meadows-deshielo-verdor",
- "title": "Does an earlier snowmelt make the alpine wet meadows of Sierra Nevada greener or browner?",
+ "lang": "en",
+ "title": "Does earlier snowmelt make the alpine wet meadows of Sierra Nevada greener or browner?",
  "question": null,
- "summary": "Browner and drier. From 1985 to 2025, the earlier the snow melted from the alpine wet meadows, the less green and the less moist they were in July-September (Pearson r of the melt-out day = 0.58 with greenness, NDVI, and 0.55 with moisture, LSWI): they behave as water-limited meadows, not temperature-limited ones. Summer rain partly makes up for it.",
- "answer": "On average over 1985-2025 (Landsat), the snow melted from the alpine wet meadows on day 139 (19 May). The\nearliest melts were on day 67 (8 March) in 1995 and day 78 (19 March) in 2023, and the latest at the end of June\n(day 182) in 2004. It now melts earlier: on 27 May on average in 1985-1994 and on 6 May in 2016-2025, 6.1 days\nearlier per decade, although the trend falls just short of significance (Mann-Kendall p = 0.06; Sen's line from\n31 May in 1985 to 7 May in 2025).\n\nYears with an earlier snowmelt were followed by browner, drier summers. The correlation between the melt-out day\nand the July-September mean of the alpine wet meadows is Pearson r = +0.58 for greenness (NDVI) and +0.55 for\nmoisture (LSWI); 40 summers, p < 0.001. The early melts of 1995 (day 67), 2008 (108) and 2005 (112) were\nfollowed by three of the four driest summers of the 40 (LSWI 0.03 to 0.04; NDVI 0.28 to 0.29). The late melts of\n2004 (day 182), 2013 and 2018 (172), 1996 (169) and 2010 (167) were followed by moist summers (LSWI 0.13 to 0.18,\nhighest in 2010); only the late melt of 1985 (day 177, from seven images) was followed by a dry summer.\n\nThis is how water-limited meadows respond. An earlier snowmelt lengthens their growing season, but it also takes\naway the meltwater sooner, just as the summer drought begins. Temperature-limited meadows, such as many\ngrasslands in the Alps, respond the other way: an earlier snowmelt gives them more growth (Choler, 2015,\nhttps://doi.org/10.5194/bg-12-3885-2015).\n\nSummer rain matters too. Together, in a linear model, the melt-out day and May-August precipitation (mostly rain;\nERA5-Land) explain half of the year-to-year variation in NDVI and 39 % of that in LSWI. The melt-out day has a\nslightly larger effect than rain on NDVI (standardised coefficients +0.51 and +0.42) and almost twice as large an\neffect on LSWI (+0.51 and +0.29). The clearest case is 2023: the second-earliest snowmelt of the 40 years, yet a\nsummer of normal greenness and moisture after the wettest May-August of the series (306 mm, compared with a\nmedian of 121 mm). Excluding 2023, r rises to 0.64 with NDVI and 0.62 with LSWI.",
- "method": "Data: MonitorEO's snow melt-out day (SMOD), computed from the Landsat 5, 7 (until May 2003), 8 and 9 snow maps\n(Collection 2, 30 m; with the terrain-shadow rule) for 1 January to 31 August of each year, 1985-2025. In each\npixel it is the date of the first clear snow-free image after the last snowy one; the values are averaged over\nthe alpine wet meadows. The same was computed with Sentinel-2 (20 m, 2017-2025) as a check. Greenness (NDVI) and\nmoisture (LSWI, also called NDMI) for July to September of each year, from Landsat and Sentinel-2 (2012 has no\nLandsat images). May-August precipitation (mostly rain): ERA5-Land (about 11 km), averaged over the high\nmountains above 2000 m. Study area: the patches of 0.1 ha or more in the alpine wet meadow map of the Espacio\nNatural Sierra Nevada above 2000 m (B. P. Cazorla, October 2026, unpublished; 873 of its 1,006 ha), taken\ntogether and in three bands of mean patch elevation (Copernicus DEM): 2000-2400 m (182 ha), 2400-2700 m (485 ha)\nand above 2700 m (207 ha). MODIS is not used: its 500 m pixels are much larger than the alpine wet meadows.\nPython, monitoreo.services: time_series and download_image; about three hours of computation in Google Earth\nEngine.\n\nYear-to-year correlations (Pearson r) use anomalies: the value of each year minus the mean of its Landsat era\n(1985-2011, Landsat 5 and 7; 2013-2025, Landsat 8 and 9), because Landsat 8 gives higher NDVI and LSWI than\nLandsat 5 and 7 (see the 40-year greenness report); with the raw values, r = 0.36 with NDVI and 0.48 with LSWI.\nModel of melt-out day and rain: a linear regression of the same anomalies, with each variable standardised.\nTrend of the melt-out day: Mann-Kendall test and Sen's slope. Map: mean melt-out day of 2017-2025 in each 20 m\npixel (Sentinel-2), computed in 39 blocks of 4 × 4 km around the alpine wet meadows (download_image) and clipped\nto the pixels the meadows touch, because Earth Engine ran out of memory with their 2,315 patches as the region.",
+ "summary": "Browner and drier. From 1985 to 2025, the earlier the snow melted from the alpine wet meadows, the less green and the less moist they were in July-September: the melt-out day correlates with greenness (NDVI; Pearson r = 0.58) and with moisture (LSWI; r = 0.55), using anomalies within each Landsat era. They behave as water-limited meadows, not temperature-limited ones. Summer rain partly makes up for an early melt.",
+ "answer": "On average over 1985-2025 (Landsat), the snow melted from the alpine wet meadows on day 139 (19 May). The\nearliest melts were on day 67 (8 March) in 1995 and day 78 (19 March) in 2023, and the latest at the end of June\n(day 182) in 2004. The snow now melts earlier: on 27 May on average in 1985-1994 and on 6 May in 2016-2025, 6.1 days\nearlier per decade, although the trend falls just short of significance (Mann-Kendall p = 0.06; Sen's line from\n31 May in 1985 to 7 May in 2025).\n\nYears with earlier snowmelt were followed by browner, drier summers. The correlation between the melt-out day and the July-September mean greenness (NDVI) of the alpine wet meadows is Pearson r = +0.58, and with their mean moisture (LSWI) +0.55 (40 summers, p < 0.001; anomalies within each Landsat era, see Method). The early melts of 1995 (day 67), 2008 (108) and 2005 (112) were\nfollowed by three of the four driest summers of the 40 (LSWI 0.03 to 0.04; NDVI 0.28 to 0.29). The late melts of\n2004 (day 182), 2013 and 2018 (172), 1996 (169) and 2010 (167) were followed by moist summers (LSWI 0.13 to 0.18,\nhighest in 2010); only the late melt of 1985 (day 177, from seven images) was followed by a dry summer.\n\nThis is how water-limited meadows respond. Earlier snowmelt lengthens their growing season, but it also cuts off the meltwater supply sooner, just as the summer drought begins. Temperature-limited meadows, such as many\ngrasslands in the Alps, respond the other way: earlier snowmelt boosts their growth (Choler, 2015,\nhttps://doi.org/10.5194/bg-12-3885-2015).\n\nSummer rain matters too. Together, in a linear model, the melt-out day and May-August precipitation (mostly rain;\nERA5-Land) explain half of the year-to-year variation in NDVI and 39 % of that in LSWI. The melt-out day has a\nslightly larger effect than rain on NDVI (standardised coefficients +0.51 and +0.42) and almost twice as large an\neffect on LSWI (+0.51 and +0.29). The clearest example of rain making up for early melt is 2023: the second-earliest snowmelt of the 40 years, yet a summer of normal greenness and moisture, thanks to the rainiest May-August of the series (306 mm, compared with a\nmedian of 121 mm). Excluding 2023, r rises to 0.64 with NDVI and 0.62 with LSWI.",
+ "method": "Data: MonitorEO's snow melt-out day (SMOD), computed from the Landsat 5, 7 (until May 2003), 8 and 9 snow maps\n(Collection 2, 30 m; with the terrain-shadow rule) for 1 January to 31 August of each year, 1985-2025. In each\npixel it is the date of the first clear snow-free image after the last snowy one; the values are averaged over\nthe alpine wet meadows. The same was computed with Sentinel-2 (20 m, 2017-2025) as a check. Greenness (NDVI) and\nmoisture (LSWI, also called NDMI) for July to September of each year, from Landsat and Sentinel-2 (2012 has no\nLandsat images). May-August precipitation (mostly rain): ERA5-Land (about 11 km), averaged over the high\nmountains above 2000 m. Study area: the patches of 0.1 ha or more in the alpine wet meadow map of the Espacio\nNatural Sierra Nevada above 2000 m (B. P. Cazorla, October 2026, unpublished; 873 of its 1006 ha), taken\ntogether and in three bands of mean patch elevation (Copernicus DEM): 2000-2400 m (182 ha), 2400-2700 m (485 ha)\nand above 2700 m (207 ha). MODIS is not used: its 500 m pixels are much larger than the alpine wet meadows.\nPython, monitoreo.services: time_series and download_image; about three hours of computation in Google Earth\nEngine.\n\nYear-to-year correlations (Pearson r) use anomalies: the value of each year minus the mean of its Landsat era\n(1985-2011, Landsat 5 and 7; 2013-2025, Landsat 8 and 9), because Landsat 8 gives higher NDVI and LSWI than\nLandsat 5 and 7 (see the report “Has the summer greenness of the alpine wet meadows of Sierra Nevada changed over the last 40 years?”); with the raw values, r = 0.36 with NDVI and 0.48 with LSWI.\nModel of melt-out day and rain: a linear regression of the same anomalies, with each variable standardised.\nTrend of the melt-out day: Mann-Kendall test and Sen's slope. Map: mean melt-out day of 2017-2025 in each 20 m\npixel (Sentinel-2), computed in 39 blocks of 4 × 4 km around the alpine wet meadows (download_image) and clipped\nto the pixels the meadows touch, because Earth Engine ran out of memory with their 2315 patches as the region.",
  "sections": [
   {
    "title": "By elevation",
-   "text": "The answer is the same at every elevation. The snow melts from the alpine wet meadows below 2400 m on day 114 on average (24 April), from those between 2400 and 2700 m on day 138 and from those above 2700 m on day 162 (11 June). In all three bands an earlier snowmelt goes with a browner summer (r = 0.53, 0.52 and 0.51 with NDVI) and a drier one (r = 0.47, 0.45 and 0.64 with LSWI), so even the highest meadows, with the shortest snow-free season, are limited more by water than by temperature. In the map of all the alpine wet meadows (Sentinel-2, 2017-2025), the median pixel becomes free of snow on 27 April (day 117), and snowmelt comes 8.8 days later for every 100 m of elevation: day 96 (6 April) below 2400 m, 116 between 2400 and 2700 m, 139 between 2700 and 3000 m and 154 (3 June) above 3000 m. That is earlier than the Landsat mean (day 139, 19 May) because the snow has melted earlier in the last decade (6 May on average in 2016-2025) and because Landsat, with one image every 8 to 16 days, detects the melt about a week later than Sentinel-2 (see Robustness checks)."
+   "text": "The answer is the same at every elevation. The snow melts from the alpine wet meadows below 2400 m on day 114 on average (24 April), from those between 2400 and 2700 m on day 138 and from those above 2700 m on day 162 (11 June). In all three bands earlier snowmelt goes with a browner summer (r = 0.53, 0.52 and 0.51 with NDVI) and a drier one (r = 0.47, 0.45 and 0.64 with LSWI), so even the highest meadows, with the shortest snow-free season, are limited more by water than by temperature. In the map of all the alpine wet meadows (Sentinel-2, 2017-2025), the median pixel becomes free of snow on 27 April (day 117), and snowmelt comes 8.8 days later for every 100 m of elevation: day 96 (6 April) below 2400 m, 116 between 2400 and 2700 m, 139 between 2700 and 3000 m and 154 (3 June) above 3000 m. That is earlier than the Landsat mean (day 139, 19 May) because the snow has melted earlier in the last decade (6 May on average in 2016-2025) and because Landsat, with one image every 8 to 16 days, detects the melt about a week later than Sentinel-2 (see Robustness checks)."
   },
   {
    "title": "Robustness checks",
-   "text": "Landsat revisits each site every 16 days (every 8 in 1999-2003 and since 2022), so its melt-out day can be up to two weeks late, and later still with clouds. Sentinel-2, with an image every 2 to 5 days, provides a check: from 2017 to 2025 the Landsat melt-out day tracks the Sentinel-2 one from year to year (r = 0.77; 0.91 above 2700 m) and comes 7 days later on average, ranging from 27 days earlier (2020) to 30 days later (2021). Errors like these weaken correlations rather than strengthen them. The relationship holds without the five years with fewer than eight Landsat images from January to August (1985, 2006, 2008, 2011 and 2013: r = 0.59 with NDVI and 0.61 with LSWI), within Landsat 5 and 7 alone (1985-2011: r = 0.63 and 0.59), and when any single year is left out (r no lower than 0.53 and 0.51, the minimum when 1995 is left out). With Landsat 8 and 9 alone (2013-2025) it is weaker and not significant (r = 0.44 and 0.48; 13 summers, including 2023). Snow missed by the quality bands in July, in years of late melt, would raise the LSWI of those summers; using only August and September, when the snow has left every alpine wet meadow, the relationship is about the same (r = 0.57 and 0.52). Sentinel-2 alone, with its nine summers, gives the same sign (r = 0.36 with NDVI and 0.41 with LSWI), but the correlations are not significant because of 2023; without 2023, r = 0.69 and 0.78."
+   "text": "Landsat revisits each site every 16 days (every 8 in 1999-2003 and since 2022), so its melt-out day can be up to two weeks late, and later still with clouds. Sentinel-2, with an image every 2 to 5 days, provides a check: from 2017 to 2025 the Landsat melt-out day tracks the Sentinel-2 one from year to year (r = 0.77; 0.91 above 2700 m) and comes 7 days later on average, ranging from 27 days earlier (2020) to 30 days later (2021). Errors like these tend to weaken correlations rather than strengthen them. The relationship holds when the five years with fewer than eight Landsat images from January to August are left out (1985, 2006, 2008, 2011 and 2013: r = 0.59 with NDVI and 0.61 with LSWI), within Landsat 5 and 7 alone (1985-2011: r = 0.63 and 0.59), and when any single year is left out (r never falls below 0.53 and 0.51, the lowest values, reached when 1995 is left out). With Landsat 8 and 9 alone (2013-2025) it is weaker and not significant (r = 0.44 and 0.48; 13 summers, including 2023). Snow missed by the quality bands in July, in years of late melt, would raise the LSWI of those summers; using only August and September, when the snow has left every alpine wet meadow, the relationship is about the same (r = 0.57 and 0.52). Sentinel-2 alone, with its nine summers, gives the same sign (r = 0.36 with NDVI and 0.41 with LSWI), but with nine summers the correlations are not significant (p = 0.34 and 0.27), mainly because of 2023; without it, r = 0.69 and 0.78 (p = 0.06 and 0.02, eight summers)."
   },
   {
    "title": "Compared with snow cover frequency",
-   "text": "The share of the October-July period under snow (snow cover frequency from Landsat; see the snow cover report) is only weakly related to moisture in the following summer (r = 0.11, p = 0.49, 1985-2025; 0.19 on the anomalies within each Landsat era). The melt-out day is: what matters for the meadows in summer is when the snow disappears rather than how much of the season it covers."
+   "text": "The share of the October-July period under snow (snow cover frequency from Landsat; see the report “Are the alpine wet meadows of Sierra Nevada spending less time under snow?”) is not significantly related to moisture in the following summer (r = 0.11, p = 0.49, 1985-2025; 0.19 using anomalies within each Landsat era). The melt-out day, by contrast, is strongly related: what matters for the alpine wet meadows in summer is when the snow disappears rather than how much of the season it covers."
   },
   {
    "title": "Why it matters for PRESINMED",
-   "text": "PRESINMED expects less snow and more drought to dry out the alpine wet meadows. This report shows the mechanism: in Sierra Nevada these meadows are water-limited, so a spring in which the snow melts early tends to bring a browner, drier summer unless it rains. Snowmelt is coming earlier (by three weeks between 1985-1994 and 2016-2025, although the trend falls just short of significance) and snow cover is becoming less frequent (−3.7 percentage points per decade since 1984). The yearly melt-out day is therefore a candidate essential variable for monitoring the meadows, and those whose moisture depends least on it (fed by springs or groundwater) are the refuges to look for in the field."
+   "text": "PRESINMED expects less snow and more drought to dry out the alpine wet meadows. This report points to a likely mechanism: in Sierra Nevada these meadows are water-limited, so a spring in which the snow melts early tends to bring a browner, drier summer unless it rains. Snowmelt is coming earlier (by three weeks between 1985-1994 and 2016-2025, although the trend falls just short of significance) and snow cover is becoming less frequent (−3.7 percentage points per decade since 1984). The yearly melt-out day is therefore a candidate essential variable for monitoring the meadows, and those whose moisture depends least on it (fed by springs or groundwater) are the refuges to look for in the field."
   },
   {
    "title": "Caveats",
-   "text": "These are correlations between years, not an experiment: other factors that vary with snowmelt (spring temperature, rain) may contribute, and the model with rain accounts for only the most obvious one. The Landsat melt-out day is uncertain by up to two weeks, and the trend may partly reflect the more frequent Landsat revisits since 2022 (with two satellites), which bring forward the date of the first snow-free image. LSWI measures the water in vegetation and at the soil surface, not deeper soil moisture, and it has not been calibrated in the field. The ERA5-Land precipitation is for cells about 11 km wide. The melt-out day is counted from 1 January: an alpine wet meadow with no snow after January gets an early day. In the map, a 20 m pixel at the edge of a small alpine wet meadow also includes the surrounding land."
+   "text": "These are correlations between years, not an experiment: other factors that vary with snowmelt (spring temperature, rain) may contribute, and the model with rain accounts for only the most obvious one. The Landsat melt-out day is uncertain by up to two weeks in clear years and by more with clouds (it differed from Sentinel-2 by between 27 days earlier and 30 days later), and the trend may partly reflect the more frequent Landsat revisits since 2022 (with two satellites), which bring forward the date of the first snow-free image. LSWI measures the water in vegetation and at the soil surface, not deeper soil moisture, and it has not been calibrated in the field. ERA5-Land precipitation is averaged over cells about 11 km wide. The melt-out day is counted from 1 January: an alpine wet meadow with no snow after January is assigned a very early melt-out day. In the map, a 20 m pixel at the edge of a small alpine wet meadow also includes the surrounding land."
   },
   {
    "title": "Photo",
-   "text": "The image of this report in the catalogue is a crop of “Agua y nieve en los borreguiles”, by Granadaruralsur (Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Agua_y_nieve_en_los_borreguiles.jpg), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); the crop is shared under the same licence."
+   "text": "The catalogue image for this report is a crop of “Agua y nieve en los borreguiles”, by Granadaruralsur (Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Agua_y_nieve_en_los_borreguiles.jpg), licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); the crop is shared under the same licence."
   }
  ],
  "region": {
@@ -81,7 +82,7 @@
   1985,
   2025
  ],
- "published": "2026-11-29",
+ "published": "2026-11-30",
  "authors": [
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
@@ -142,7 +143,7 @@
     },
     "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"SMOD\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-08-31\", step=\"annual\", metric=\"melt\", scale=30)"
    },
-   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "ylabel": "Snow melt-out day (SMOD, day of year)",
    "references": [
     1,
     2,
@@ -189,14 +190,14 @@
    "kind": "chart",
    "chart": "series_two",
    "title": "Melt-out day and greenness (NDVI) of the following summer, 1985-2025",
-   "caption": "Melt-out day on the left axis; mean July-September NDVI on the right (Landsat; from 2013, Landsat 8 and 9 give higher values; see the 40-year greenness report).",
+   "caption": "Melt-out day on the left axis; mean July-September NDVI on the right (Landsat; from 2013, Landsat 8 and 9 give higher values; see the report “Has the summer greenness of the alpine wet meadows of Sierra Nevada changed over the last 40 years?”).",
    "tool": null,
    "csv": "data/d_smod_ndvi_landsat.csv",
    "png": null,
    "unit": "",
    "step": "annual",
    "call": null,
-   "ylabel": "Melt-out day, day of year",
+   "ylabel": "Melt-out day (day of year)",
    "variables": [
     "Melt-out day",
     "July-September NDVI"
@@ -218,7 +219,7 @@
    "unit": "",
    "step": "annual",
    "call": null,
-   "ylabel": "Melt-out day, day of year",
+   "ylabel": "Melt-out day (day of year)",
    "variables": [
     "Melt-out day",
     "July-September LSWI"
@@ -233,7 +234,7 @@
    "kind": "chart",
    "chart": "table",
    "title": "Melt-out day of the alpine wet meadows by elevation band and its correlation with summer greenness and moisture, 1985-2025",
-   "caption": "Mean melt-out day of each elevation band (Landsat 1985-2025, Sentinel-2 2017-2025) and its Pearson correlation with July-September Landsat NDVI and LSWI (39 or 40 summers; anomalies within each Landsat era).",
+   "caption": "Mean melt-out day of each elevation band (Landsat 1985-2025, Sentinel-2 2017-2025) and its Pearson correlation with July-September Landsat NDVI and LSWI (40 summers below 2400 m and 39 in the other two bands; anomalies within each Landsat era).",
    "tool": null,
    "csv": "data/d_tabla_altitud.csv",
    "png": null,
@@ -248,7 +249,7 @@
    "id": "r5",
    "kind": "map",
    "title": "Mean melt-out day of the alpine wet meadows, 2017-2025 (Sentinel-2)",
-   "caption": "Day of the year on which each 20 m pixel becomes free of snow, averaged over the nine years, in all the alpine wet meadows: light colours, early melt; dark blue, late melt. The map opens where the meadows are densest (around the Veleta and the headwaters of the Dílar); the ⤢ button shows them all.",
+   "caption": "Day of the year on which each 20 m pixel becomes free of snow, averaged over the nine years, in all the alpine wet meadows: light colours, early melt; dark blue, late melt. The map opens where the alpine wet meadows are densest (around the Veleta and the headwaters of the Dílar); the ⤢ button shows them all.",
    "tool": "download_image",
    "cog": "maps/d_smod_mapa_humedales.tif",
    "nodata": -9999,
@@ -382,7 +383,7 @@
    "path": "data/d_tabla_altitud.csv",
    "title": "Table (CSV): Melt-out day of the alpine wet meadows by elevation band and its correlation with summer greenness and moisture, 1985-2025",
    "type": "CSV",
-   "bytes": 349
+   "bytes": 360
   },
   {
    "path": "maps/d_smod_mapa_humedales.tif",
@@ -392,7 +393,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.106"
  },
  "references": [
   {

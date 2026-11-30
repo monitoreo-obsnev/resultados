@@ -1,19 +1,20 @@
 {
  "schema": 1,
  "id": "2026-11-presinmed-alpine-wet-meadows-nieve",
+ "lang": "en",
  "title": "Are the alpine wet meadows of Sierra Nevada spending less time under snow?",
  "question": null,
- "summary": "Yes. Since 1984 the share of the October-July period that the alpine wet meadows spend under snow has fallen from about 48 % to 34 % along Sen's line (Landsat; −3.7 percentage points per decade, p = 0.01). The decline has been faster in the last decade and in the lower- and middle-elevation meadows, and 98 % of all meadow pixels have less snow in 2014-2025 than in 1984-1995.",
- "answer": "Snow cover frequency in the alpine wet meadows (the share of clear Landsat observations from October to July that\nshow snow) averaged 44.5 % in the seasons 1984-85 to 1994-95 and 38.6 % in 2014-15 to 2024-25. The trend is\n−3.7 percentage points per decade (Mann-Kendall p = 0.01), with Sen's line falling from 48 % in 1984-85 to 34 %\nin 2024-25. With Landsat 5 and 7 alone (1984-85 to 2010-11) the trend is −2.5 points per decade and not\nsignificant (p = 0.37); with Landsat 8 and 9 alone (2013-14 to 2024-25) it is −11.0 points per decade\n(p = 0.04), which suggests that the loss has accelerated in the last decade. The seasons with the least snow were\n1994-95 (15 %), 1998-99 (23 %) and 2022-23 (28 %); the snowiest were 1991-92 (67 %) and 1995-96 (57 %).\n\nThe higher the meadow, the longer it stays under snow: on average 26 % of the time below 2400 m, 41 % between\n2400 and 2700 m and 57 % above 2700 m. The lower and middle meadows are losing snow fastest: −3.4 points per\ndecade below 2400 m (p = 0.02; from 33 % to 20 % along Sen's line, a loss of two-fifths) and −4.1 between 2400\nand 2700 m (p = 0.01; from 49 % to 33 %). Above 2700 m the trend, −2.8 points per decade, is not significant\n(p = 0.08).\n\nIn the map comparing the two decades, the median pixel was under snow 44 % of the time in 1984-85 to 1994-95 and\n34 % in 2014-15 to 2024-25; the map counts every 30 m pixel that a meadow touches, so its values differ somewhat\nfrom the regional means above. The median change per pixel is −7.5 points: 98 % of the pixels have less snow\nnow, 74 % have lost more than 5 points and only 0.05 % have gained more than 5.\n\nExpressed in days, the mean snow cover frequency of the 41 seasons (42 %) amounts to about 126 days with snow on\nthe ground between October and July (not days of snowfall). Sentinel-2, with an image every 2 to 5 days, gives\ncomparable values in the area that Earth Engine could process: 153 days per season from 2017-18 to 2024-25 in the\nhigh alpine wet meadows around the Veleta and the headwaters of the Dílar.",
- "method": "Data: Landsat 5, 7 (until May 2003), 8 and 9 (Collection 2), October-July seasons from 1984-85 to 2024-25. Snow\ncover frequency (SCF) as computed by MonitorEO: in sunlit terrain, a pixel is classed as snow if NDSI ≥ 0.35,\ngreen > 0.1 and NIR > 0.1 (surface reflectance); in terrain shadow above 1500 m, if NDSI ≥ 0.35 and green ≥ 0.08\n(top-of-atmosphere reflectance); clouds are masked, and the value of each season is the mean of its clear\nimages. Study area: the patches of 0.1 ha or more in the alpine wet meadow map of the Espacio Natural Sierra\nNevada above 2000 m (B. P. Cazorla, October 2026, unpublished; 873 of its 1,006 ha), taken together and in three\nbands of mean patch elevation (Copernicus DEM): 2000-2400 m (182 ha), 2400-2700 m (485 ha) and above 2700 m\n(207 ha). MODIS is not used: its 500 m pixels are much larger than the alpine wet meadows. Python,\nmonitoreo.services: time_series and download_comparison; about an hour of computation in Google Earth Engine.\n\nTrends: Mann-Kendall test (significant if p < 0.05) and Sen's slope. Map: mean snow cover frequency of the\nseasons 1984-85 to 1994-95 and 2014-15 to 2024-25 (side by side with the swipe) and their difference. It was\ncomputed in 39 blocks of 4 × 4 km around the alpine wet meadows and then clipped to the pixels they touch,\nbecause Earth Engine ran out of memory with their 2,315 patches as the region. Sentinel-2 days: the snow cover\ndays (SCD) of the alpine wet meadows around the Veleta and the headwaters of the Dílar; over all the meadows,\nEarth Engine ran out of memory.",
+ "summary": "Yes. Since 1984 the share of the October-July period that the alpine wet meadows spend under snow has fallen from about 48 % to 34 % (Sen's line; Landsat; −3.7 percentage points per decade, p = 0.01). The decline has been faster over the last decade and in the lower- and middle-elevation meadows than in the highest ones, and 98 % of all meadow pixels had less snow in 2014-2025 than in 1984-1995.",
+ "answer": "Snow cover frequency in the alpine wet meadows (the share of clear Landsat observations from October to July that\nshow snow) averaged 44.5 % in the seasons 1984-85 to 1994-95 and 38.6 % in 2014-15 to 2024-25. The trend is\n−3.7 percentage points per decade (Mann-Kendall p = 0.01), with Sen's line falling from 48 % in 1984-85 to 34 %\nin 2024-25. With Landsat 5 and 7 alone (1984-85 to 2010-11) the trend is −2.5 points per decade and not\nsignificant (p = 0.37); with Landsat 8 and 9 alone (2013-14 to 2024-25) it is −11.0 points per decade\n(p = 0.04), which suggests that the loss has accelerated in the last decade. The seasons with the least snow were\n1994-95 (15 %), 1998-99 (23 %) and 2022-23 (28 %); the snowiest were 1991-92 (67 %) and 1995-96 (57 %).\n\nThe higher the meadow, the longer it stays under snow: on average 26 % of the time below 2400 m, 41 % between\n2400 and 2700 m and 57 % above 2700 m. The lower and middle meadows are losing snow faster than the highest ones: −3.4 points per\ndecade below 2400 m (p = 0.02; from 33 % to 20 % on Sen's line, a loss of two-fifths) and −4.1 between 2400\nand 2700 m (p = 0.01; from 49 % to 33 %). Above 2700 m the trend, −2.8 points per decade, is not significant\n(p = 0.08).\n\nIn the map comparing the two decades, the median pixel was under snow 44 % of the time in 1984-85 to 1994-95 and\n34 % in 2014-15 to 2024-25; the map counts every 30 m pixel that a meadow touches, so its values differ somewhat\nfrom the regional means above. The median change per pixel is −7.5 points: 98 % of the pixels have less snow\nnow, 74 % have lost more than 5 points and only 0.05 % have gained more than 5.\n\nExpressed in days, the mean snow cover frequency of the 41 seasons (42 %) amounts to about 126 days with snow on\nthe ground between October and July (not days of snowfall). Sentinel-2, with an image every 2 to 5 days, could only be computed for part of the meadows (see Method): 153 days per season from 2017-18 to 2024-25 in the higher-elevation alpine wet meadows around the Veleta and the headwaters of the Dílar, more than the Landsat figure for all the meadows, as expected at that elevation.",
+ "method": "Data: Landsat 5, 7 (until May 2003), 8 and 9 (Collection 2), October-July seasons from 1984-85 to 2024-25. Snow\ncover frequency (SCF) as computed by MonitorEO: in sunlit terrain, a pixel is classed as snow if NDSI ≥ 0.35,\ngreen > 0.1 and NIR > 0.1 (surface reflectance); in terrain shadow above 1500 m, if NDSI ≥ 0.35 and green ≥ 0.08\n(top-of-atmosphere reflectance); clouds are masked, and the value of each season is the mean of its clear\nimages. Study area: the patches of 0.1 ha or more in the alpine wet meadow map of the Espacio Natural Sierra\nNevada above 2000 m (B. P. Cazorla, October 2026, unpublished; 873 of its 1006 ha), taken together and in three\nbands of mean patch elevation (Copernicus DEM): 2000-2400 m (182 ha), 2400-2700 m (485 ha) and above 2700 m\n(207 ha). MODIS is not used: its 500 m pixels are much larger than the alpine wet meadows. Python,\nmonitoreo.services: time_series and download_comparison; about an hour of computation in Google Earth Engine.\n\nTrends: Mann-Kendall test (significant if p < 0.05) and Sen's slope. Map: mean snow cover frequency of the\nseasons 1984-85 to 1994-95 and 2014-15 to 2024-25 (compared side by side with the swipe tool) and their difference. It was\ncomputed in 39 blocks of 4 × 4 km around the alpine wet meadows and then clipped to the pixels they touch,\nbecause Earth Engine ran out of memory with their 2315 patches as the region. Sentinel-2 days: the snow cover\ndays (SCD) of the alpine wet meadows around the Veleta and the headwaters of the Dílar; over all the meadows,\nEarth Engine ran out of memory.",
  "sections": [
   {
    "title": "Why it matters for PRESINMED",
-   "text": "Snowmelt feeds the alpine wet meadows in spring and summer. Less snow means less water and an earlier start to the summer drought, which the PRESINMED hypothesis identifies as the main threat to these meadows. The timing of snowmelt, and what it means for the meadows in summer, is covered in the snowmelt report."
+   "text": "Snowmelt feeds the alpine wet meadows in spring and summer. Less snow means less water and an earlier start to the summer drought, which the PRESINMED hypothesis identifies as the main threat to these meadows. The timing of snowmelt, and what it means for the alpine wet meadows in summer, is covered in the report “Does earlier snowmelt make the alpine wet meadows of Sierra Nevada greener or browner?”"
   },
   {
    "title": "Caveats",
-   "text": "Landsat revisits each site every 16 days (every 8 days in 1999-2003 and since 2022), so some seasons have few clear images (two in 2011-12; five in each of 2005-06, 2007-08 and 2012-13), and their values are uncertain. There are no images from November 2011 to March 2013, between Landsat 5 and Landsat 8. The thresholds of the snow rule were set for Sierra Nevada and have not been checked specifically in the alpine wet meadows. Snow cover days are not computed from Landsat itself: with one image every 8 to 16 days they would be too uncertain."
+   "text": "Landsat revisits each site every 16 days (every 8 days in 1999-2003 and since 2022), so some seasons have few clear images (two in 2011-12; five in each of 2005-06, 2007-08 and 2012-13), and their values are uncertain. There are no images from November 2011 to March 2013, between Landsat 5 and Landsat 8. The thresholds of the snow rule were set for Sierra Nevada and have not been checked specifically in the alpine wet meadows. Snow cover days are not computed from Landsat: with one image every 8 to 16 days they would be too uncertain."
   }
  ],
  "region": {
@@ -63,7 +64,7 @@
   1984,
   2025
  ],
- "published": "2026-11-29",
+ "published": "2026-11-30",
  "authors": [
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
@@ -122,7 +123,7 @@
     },
     "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"SCF\", sensor=\"Landsat\", start=\"1984-10-01\", end=\"2025-07-31\", step=\"annual\", metric=\"mean\", season=[\"10-01\", \"07-31\"], scale=30)"
    },
-   "ylabel": "Snow Cover Frequency (SCF) [%]",
+   "ylabel": "Snow cover frequency (SCF, %)",
    "references": [
     1,
     2,
@@ -168,7 +169,7 @@
    "kind": "chart",
    "chart": "series",
    "title": "Snow cover frequency of the alpine wet meadows by elevation, 1984-85 to 2024-25 (Landsat)",
-   "caption": "As above, for the meadows below 2400 m, between 2400 and 2700 m and above 2700 m (by mean patch elevation).",
+   "caption": "As above, for the alpine wet meadows below 2400 m, between 2400 and 2700 m and above 2700 m (by mean patch elevation).",
    "tool": "time_series",
    "csv": "data/n_scf_todos_alt.csv",
    "png": "files/n_scf_todos_alt.png",
@@ -195,7 +196,7 @@
     },
     "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_altitud.geojson\", \"name_field\": \"name\"}, variable=\"SCF\", sensor=\"Landsat\", start=\"1984-10-01\", end=\"2025-07-31\", step=\"annual\", metric=\"mean\", season=[\"10-01\", \"07-31\"], scale=30)"
    },
-   "ylabel": "Snow Cover Frequency (SCF) [%]",
+   "ylabel": "Snow cover frequency (SCF, %)",
    "references": [
     1,
     2,
@@ -224,7 +225,7 @@
    "id": "r3",
    "kind": "map",
    "title": "Change in snow cover frequency of the alpine wet meadows between 1984-1995 and 2014-2025",
-   "caption": "Snow cover frequency (share of the October-July period with snow on the ground) in 2014-15 to 2024-25 minus that in 1984-85 to 1994-95, in percentage points; 30 m pixels. Red: less snow now (−10 means that the share of time with snow on the ground fell by 10 percentage points, e.g. from 44 % to 34 %); white: no change; blue: more snow. To see both decades side by side, choose one under “Layer” and the other under “Compare with (left)”, then move the “Line” slider. The map opens where the meadows are densest; the ⤢ button shows them all.",
+   "caption": "Snow cover frequency (share of the October-July period with snow on the ground) in 2014-15 to 2024-25 minus that in 1984-85 to 1994-95, in percentage points; 30 m pixels. Red: less snow now (−10 means that the share of time with snow on the ground fell by 10 percentage points, e.g. from 44 % to 34 %); white: no change; blue: more snow. To see both decades side by side, choose one under “Layer” and the other under “Compare with (left)”, then move the “Line” slider. The map opens where the alpine wet meadows are densest; the ⤢ button shows them all.",
    "tool": "download_comparison",
    "cog": "maps/n_scf_mapa_humedales.tif",
    "nodata": -9999,
@@ -432,7 +433,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.106"
  },
  "references": [
   {

@@ -1,11 +1,12 @@
 {
  "schema": 1,
  "id": "2026-11-presinmed-alpine-wet-meadows-humedad",
+ "lang": "en",
  "title": "Do the alpine wet meadows of Sierra Nevada stay green and moist through the summer drought?",
  "question": null,
- "summary": "Yes. In July and August the alpine wet meadows keep a mean NDVI of 0.45 and a mean LSWI of 0.12, about twice the NDVI and three times the LSWI of the surrounding land. Their greenness peaks in June, after snowmelt, and declines in August and September.",
- "answer": "In the summer map of the moisture index LSWI (July and August, 2017-2025), the median pixel has a value of 0.11,\nand the meadows are drier the higher they are: 0.13 below 2400 m, 0.10 between 2400 and 2700 m, 0.08 between\n2700 and 3000 m and 0.07 above 3000 m.\n\nDuring their snow-free season, from June to October, the alpine wet meadows are greenest in June (NDVI 0.47 to\n0.57) and lose part of that greenness in August and September. Two years differed: in 2018 the snow lasted into\nJune and greenness peaked in August, and in 2025 it peaked in July. In July and August of 2017-2025 their mean\nNDVI is 0.45 and their mean LSWI 0.12. Their year-to-year variation is covered in the drying report.\n\nIn July and August, the alpine wet meadows of 0.5 ha or more have about twice the NDVI of the surrounding land 40\nto 100 m from them (0.46 vs 0.21) and three times its LSWI (0.12 vs 0.04): islands of moisture in a dry\nlandscape.",
- "method": "Data: Sentinel-2 NDVI (10 m) and LSWI (20 m) from Level-2A surface reflectance, June to October of 2017-2025,\nwith MonitorEO's pixel filters. June to October is the snow-free season of the alpine wet meadows. Their snow\nmelts between April and June, later at higher elevations (27 April in the median pixel, from 6 April below 2400 m\nto 3 June above 3000 m; Sentinel-2, 2017-2025; see the snowmelt report), and the first snow falls in November.\nIn the other months the satellite sees snow, not meadow. Study area: the alpine wet meadow map of the Espacio\nNatural Sierra Nevada above 2000 m (B. P. Cazorla, October 2026, unpublished; a random forest classification\nwith 14 predictors from Sentinel-2 2017-2025 and the Copernicus DEM, 10 m, probability threshold 0.55,\n1,006 ha), using its patches of 0.1 ha or more (873 ha, 87 %). The comparison with the surroundings uses the\npatches of 0.5 ha or more (625 ha) and the land 40 to 100 m from them that the same map does not class as alpine\nwet meadow (1,952 ha); with all the patches and their surroundings, Earth Engine took more than an hour. Python,\nmonitoreo.services: download_image and time_series (one line per year); about an hour of computation in Google\nEarth Engine.\n\nMap: median LSWI of all clear images of July and August 2017-2025, in the pixels of the alpine wet meadows; it\nopens on the 8 × 4 km area with the most meadows (around the Veleta and the headwaters of the Dílar: 199 ha).\nSeries: monthly means averaged over the alpine wet meadows, on 20 m pixels.",
+ "summary": "Yes. In July and August the alpine wet meadows have a mean NDVI of 0.45 and a mean LSWI of 0.12, and the larger ones (0.5 ha or more) have about twice the NDVI and three times the LSWI of the surrounding land. Their greenness peaks in June, after snowmelt, and declines in August and September.",
+ "answer": "In the midsummer map of the moisture index LSWI (July and August, 2017-2025), the median pixel has a value of 0.11,\nand the higher the alpine wet meadows, the drier they are: 0.13 below 2400 m, 0.10 between 2400 and 2700 m, 0.08 between\n2700 and 3000 m and 0.07 above 3000 m.\n\nDuring their snow-free season, from June to October, the alpine wet meadows are greenest in June (NDVI 0.47 to\n0.57) and lose part of that greenness in August and September. Two years differed: in 2018 the snow lasted into\nJune and greenness peaked in August, and in 2025 it peaked in July. In July and August of 2017-2025 their mean\nNDVI is 0.45 and their mean LSWI 0.12. Their year-to-year variation is covered in the report “Are the alpine wet meadows of Sierra Nevada drying out?”\n\nIn July and August, the alpine wet meadows of 0.5 ha or more have about twice the NDVI of the surrounding land 40\nto 100 m from them (0.46 vs 0.21) and three times its LSWI (0.12 vs 0.04): islands of moisture in a dry\nlandscape.",
+ "method": "Data: Sentinel-2 NDVI and LSWI (20 m) from Level-2A surface reflectance, June to October of 2017-2025,\nwith MonitorEO's pixel filters. June to October are the months in which (almost) all the alpine wet meadows are free of snow. Their snow\nmelts between April and June, later at higher elevations (27 April in the median pixel, from 6 April below 2400 m\nto 3 June above 3000 m; Sentinel-2, 2017-2025; see the report “Does earlier snowmelt make the alpine wet meadows of Sierra Nevada greener or browner?”), and the first snow falls in November.\nIn the other months the satellite sees snow, not meadow. Study area: the alpine wet meadow map of the Espacio\nNatural Sierra Nevada above 2000 m (B. P. Cazorla, October 2026, unpublished; a random forest classification\nwith 14 predictors from Sentinel-2 2017-2025 and the Copernicus DEM, 10 m, probability threshold 0.55,\n1006 ha), using its patches of 0.1 ha or more (873 ha, 87 %). The comparison with the surroundings uses the\npatches of 0.5 ha or more (625 ha) and the land 40 to 100 m from them that the same map does not class as alpine\nwet meadow (1952 ha); the smaller patches were left out because, with all of them and their surroundings, the Earth Engine computation took more than an hour. Python,\nmonitoreo.services: download_image and time_series (one line per year); about an hour of computation in Google\nEarth Engine.\n\nMap: median LSWI of all clear images of July and August 2017-2025, in the pixels of the alpine wet meadows; it\nopens on the 8 × 4 km area with the most meadows (around the Veleta and the headwaters of the Dílar: 199 ha).\nSeries: monthly means averaged over the alpine wet meadows, on 20 m pixels.",
  "sections": [
   {
    "title": "Why it matters for PRESINMED",
@@ -13,11 +14,11 @@
   },
   {
    "title": "Caveats",
-   "text": "LSWI (also called NDMI) measures the water in vegetation and at the soil surface, not deeper soil moisture, and it has not been calibrated against field measurements in these meadows. A 20 m pixel over a small alpine wet meadow also includes its edge. Nine summers are not enough to detect a trend."
+   "text": "LSWI (also called NDMI) measures the water in vegetation and at the soil surface, not deeper soil moisture, and it has not been calibrated against field measurements in these alpine wet meadows. A 20 m pixel over a small alpine wet meadow also includes its edge. Nine summers are too few to detect any but a strong trend."
   },
   {
    "title": "Photo",
-   "text": "The image of this report in the catalogue is a crop of “Borreguil en el Cerro del Caballo”, by Granadaruralsur (Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Borreguil_en_el_Cerro_del_Caballo.jpg), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); the crop is shared under the same licence."
+   "text": "The catalogue image for this report is a crop of “Borreguil en el Cerro del Caballo”, by Granadaruralsur (Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Borreguil_en_el_Cerro_del_Caballo.jpg), licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); the crop is shared under the same licence."
   }
  ],
  "region": {
@@ -69,7 +70,7 @@
   2017,
   2025
  ],
- "published": "2026-11-29",
+ "published": "2026-11-30",
  "authors": [
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
@@ -101,8 +102,8 @@
   {
    "id": "r1",
    "kind": "map",
-   "title": "Summer moisture (LSWI) of the alpine wet meadows, July-August 2017-2025",
-   "caption": "Median LSWI of the clear Sentinel-2 images of July and August over nine years, 20 m pixels. The map opens where the meadows are densest; the ⤢ button shows them all.",
+   "title": "Midsummer moisture (LSWI) of the alpine wet meadows, July-August 2017-2025",
+   "caption": "Median LSWI of the clear Sentinel-2 images of July and August over nine years, 20 m pixels. The map opens where the alpine wet meadows are densest; the ⤢ button shows them all.",
    "tool": "download_image",
    "cog": "maps/b_humedad_mapa.tif",
    "nodata": -9999,
@@ -216,7 +217,7 @@
    "kind": "chart",
    "chart": "doy",
    "title": "Greenness (NDVI) of the alpine wet meadows from June to October, one line per year",
-   "caption": "Monthly mean NDVI of the snow-free months of 2017-2025 in the alpine wet meadows of 0.1 ha or more.",
+   "caption": "Monthly mean NDVI of the snow-free months of 2017-2025 in alpine wet meadow patches of 0.1 ha or more.",
    "tool": "time_series",
    "csv": "data/b_ndvi_activa.csv",
    "png": "files/b_ndvi_activa.png",
@@ -243,7 +244,7 @@
     },
     "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"NDVI\", sensor=\"Sentinel-2\", start=\"2017-06-01\", end=\"2025-10-31\", step=\"monthly\", season=[\"06-01\", \"10-31\"], doy=True, scale=20)"
    },
-   "ylabel": "[unitless]",
+   "ylabel": "NDVI",
    "ylim": null,
    "references": [
     1,
@@ -268,7 +269,7 @@
    "kind": "chart",
    "chart": "doy",
    "title": "Moisture (LSWI) of the alpine wet meadows from June to October, one line per year",
-   "caption": "Monthly mean LSWI of the snow-free months of 2017-2025 in the alpine wet meadows of 0.1 ha or more.",
+   "caption": "Monthly mean LSWI of the snow-free months of 2017-2025 in alpine wet meadow patches of 0.1 ha or more.",
    "tool": "time_series",
    "csv": "data/b_lswi_activa.csv",
    "png": "files/b_lswi_activa.png",
@@ -295,7 +296,7 @@
     },
     "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_01ha.geojson\", \"name_field\": \"name\"}, variable=\"LSWI\", sensor=\"Sentinel-2\", start=\"2017-06-01\", end=\"2025-10-31\", step=\"monthly\", season=[\"06-01\", \"10-31\"], doy=True, scale=20)"
    },
-   "ylabel": "[unitless]",
+   "ylabel": "LSWI",
    "ylim": null,
    "references": [
     1,
@@ -320,7 +321,7 @@
    "kind": "chart",
    "chart": "doy",
    "title": "Moisture (LSWI) of the alpine wet meadows and the surrounding land, June to October",
-   "caption": "Monthly mean LSWI in the alpine wet meadows of 0.5 ha or more and in the surrounding land 40 to 100 m from them (choose either under “Region”).",
+   "caption": "Monthly mean LSWI in alpine wet meadow patches of 0.5 ha or more and in the surrounding land 40 to 100 m from them (choose either under “Region”).",
    "tool": "time_series",
    "csv": "data/b_lswi_alrededor_activa.csv",
    "png": "files/b_lswi_alrededor_activa.png",
@@ -347,7 +348,7 @@
     },
     "python": "mo.time_series(region={\"file\": \"regiones/borreguiles_y_alrededores.geojson\", \"name_field\": \"name\"}, variable=\"LSWI\", sensor=\"Sentinel-2\", start=\"2017-06-01\", end=\"2025-10-31\", step=\"monthly\", season=[\"06-01\", \"10-31\"], doy=True, scale=20)"
    },
-   "ylabel": "[unitless]",
+   "ylabel": "LSWI",
    "ylim": null,
    "references": [
     1,
@@ -371,7 +372,7 @@
  "files": [
   {
    "path": "maps/b_humedad_mapa.tif",
-   "title": "Map (GeoTIFF): Summer moisture (LSWI) of the alpine wet meadows, July-August 2017-2025",
+   "title": "Map (GeoTIFF): Midsummer moisture (LSWI) of the alpine wet meadows, July-August 2017-2025",
    "type": "GeoTIFF",
    "bytes": 496804
   },
@@ -413,7 +414,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.101"
+  "monitoreo": "0.3.106"
  },
  "references": [
   {
